@@ -1,15 +1,15 @@
-# Raport skanu naborów PUP – 21.11.2026
+# Raport skanu naborów PUP – 22.11.2026
 
-Ostatni skan: 2026-11-21T14:33:50+00:00. Plik danych: `dane/nabory-2026.json`.
+Ostatni skan: 2026-11-22T14:28:45+00:00. Plik danych: `dane/nabory-2026.json`.
 
 ## Podsumowanie
 
 - **Aktywne nabory dziś (trwają, zapowiedziane albo do weryfikacji): 29**
 - Wszystkie wykryte wpisy o naborach na działalność w 2026 r. (w stanie monitora): 586
 - Statusy: zakończony: 288, prawdopodobnie nieaktualny: 165, zakończenie/wyniki: 104, do weryfikacji (brak dat): 13, zapowiedziany: 7, trwa: 5, trwa (do wyczerpania środków): 4
-- Zielona Linia: 46 wpisów z kategorii „Informacje z regionów” od 2026-11-16
+- Zielona Linia: 26 wpisów z kategorii „Informacje z regionów” od 2026-11-18
 - Strony PUP: sprawdzono 341, poprawnie 341, wpisów na listach 4521; dociągnięte ogłoszenia: 37/40
-- Nowe wpisy w tym skanie: 108, w tym do alertu: 2
+- Nowe wpisy w tym skanie: 1, w tym do alertu: 0
 - Zapytania HTTP: 382, błędy: 0, zablokowane przez robots.txt: 0
 
 ## Aktywne nabory dziś
@@ -18,10 +18,10 @@ Ostatni skan: 2026-11-21T14:33:50+00:00. Plik danych: `dane/nabory-2026.json`.
 
 | Urząd | Ogłoszenie | Termin | Ile zostało | Kwota | Źródło | Status | Opublikowano |
 |---|---|---|---|---|---|---|---|
-| Powiatowy Urząd Pracy w Lwówku Śląskim | [NABÓR WNIOSKÓW O PRZYZNANIE JEDNORAZOWYCH ŚRODKÓW NA PODJĘCIE DZIAŁALNOŚCI GOSPODARCZEJ DL](https://lwowekslaski.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-o-przyznanie-jednorazowych-srodkow-na-podjecie-dzialalnosci-gospodarczej-dla-jednej-osoby-powyzej-30-roku-zycia?p_r_p_assetEntryId=71017778) | 18.11.2026 – 25.11.2026 | zostały 4 dni | pula naboru: 30 000 zł (limit na osobę w ogłoszeniu) | EFS+ | trwa | 2026-11-17 (pup) |
-| Powiatowy Urząd Pracy w Legnicy | [NABÓR WNIOSKÓW O DOFINANSOWANIE PODJĘCIA DZIAŁALNOŚCI GOSPODARCZEJ](https://legnica.praca.gov.pl/-/nabor-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-1) | 23.11.2026 – 30.11.2026 | start za 2 dni | do 28 000 zł | EFS+, FP | zapowiedziany | 2026-11-16 (pup) |
-| Powiatowy Urząd Pracy w Dzierżoniowie | [Dotacje na usługi rozwojowe dla dolnośląskich firm](https://dzierzoniow.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/dotacje-na-uslugi-rozwojowe-dla-dolnoslaskich-firm-1?p_r_p_assetEntryId=70184020) | do 07.04.2027 | zostało 137 dni | – | EFS+ | trwa | 2026-10-19 (pup) |
-| Powiatowy Urząd Pracy w Miliczu | [Informacja o projekcie „Dotacje na usługi rozwojowe dla dolnośląskich firm”](https://milicz.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/informacja-o-projekcie-dotacje-na-uslugi-rozwojowe-dla-dolnoslaskich-firm?p_r_p_assetEntryId=69898561) | do 07.04.2027 | zostało 137 dni | – | EFS+ | trwa | 2026-10-09 (pup) |
+| Powiatowy Urząd Pracy w Lwówku Śląskim | [NABÓR WNIOSKÓW O PRZYZNANIE JEDNORAZOWYCH ŚRODKÓW NA PODJĘCIE DZIAŁALNOŚCI GOSPODARCZEJ DL](https://lwowekslaski.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-o-przyznanie-jednorazowych-srodkow-na-podjecie-dzialalnosci-gospodarczej-dla-jednej-osoby-powyzej-30-roku-zycia?p_r_p_assetEntryId=71017778) | 18.11.2026 – 25.11.2026 | zostały 3 dni | pula naboru: 30 000 zł (limit na osobę w ogłoszeniu) | EFS+ | trwa | 2026-11-17 (pup) |
+| Powiatowy Urząd Pracy w Legnicy | [NABÓR WNIOSKÓW O DOFINANSOWANIE PODJĘCIA DZIAŁALNOŚCI GOSPODARCZEJ](https://legnica.praca.gov.pl/-/nabor-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-1) | 23.11.2026 – 30.11.2026 | start jutro | do 28 000 zł | EFS+, FP | zapowiedziany | 2026-11-16 (pup) |
+| Powiatowy Urząd Pracy w Dzierżoniowie | [Dotacje na usługi rozwojowe dla dolnośląskich firm](https://dzierzoniow.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/dotacje-na-uslugi-rozwojowe-dla-dolnoslaskich-firm-1?p_r_p_assetEntryId=70184020) | do 07.04.2027 | zostało 136 dni | – | EFS+ | trwa | 2026-10-19 (pup) |
+| Powiatowy Urząd Pracy w Miliczu | [Informacja o projekcie „Dotacje na usługi rozwojowe dla dolnośląskich firm”](https://milicz.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/informacja-o-projekcie-dotacje-na-uslugi-rozwojowe-dla-dolnoslaskich-firm?p_r_p_assetEntryId=69898561) | do 07.04.2027 | zostało 136 dni | – | EFS+ | trwa | 2026-10-09 (pup) |
 | Powiatowy Urząd Pracy w Kłodzku | [Nabór wniosków dla osób posiadających orzeczenie o stopniu niepełnosprawności,](https://klodzko.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/otwarcie-naboru-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej.-2?p_r_p_assetEntryId=70878666) | od 16.11.2026 do wyczerpania środków | do wyczerpania środków: liczy się kolejność | do 30 000 zł | FP, PFRON | trwa (do wyczerpania środków) | 2026-11-12 (pup) |
 | Powiatowy Urząd Pracy w Oławie | [Dofinansowanie na podjęcie działalności gospodarczej – nadal można składać wnioski !](https://olawa.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/dofinansowanie-na-podjecie-dzialalnosci-gospodarczej-nadal-mozna-skladac-wnioski-?p_r_p_assetEntryId=71015585) | sprawdź w ogłoszeniu | termin do sprawdzenia w ogłoszeniu | – | EFS+, FP | do weryfikacji (brak dat) | 2026-11-17 (pup) |
 
@@ -29,16 +29,16 @@ Ostatni skan: 2026-11-21T14:33:50+00:00. Plik danych: `dane/nabory-2026.json`.
 
 | Urząd | Ogłoszenie | Termin | Ile zostało | Kwota | Źródło | Status | Opublikowano |
 |---|---|---|---|---|---|---|---|
-| Powiatowy Urząd Pracy w Golubiu-Dobrzyniu | [16-22 listopada 2026 roku zapraszamy na Światowy Tydzień Przedsiębiorczości](https://golub-dobrzyn.praca.gov.pl/-/16-22-listopada-2026-roku-zapraszamy-na-swiatowy-tydzien-przedsiebiorczosci) | 16.11.2026 – 22.11.2026 | został 1 dzień (jutro ostatni dzień) | – | – | trwa | 2026-11-10 (pup) |
-| Powiatowy Urząd Pracy w Radziejowie | [Nabór uzupełniający wniosków o dofinansowanie podjęcia działalności gospodarczej ze środkó](https://radziejow.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/powiatowy-urzad-pracy-w-radziejowie-oglasza-nabor-uzupelniajacy-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-ze-srodkow-funduszu-pracy.-wnioski-przyjmowane-beda-od-dnia-23.11.2026-r.-do-dnia-24.11.2026-r.?p_r_p_assetEntryId=71090391) | 23.11.2026 – 24.11.2026 | start za 2 dni | do 22 000 zł | FP | zapowiedziany | 2026-11-19 (pup) |
+| Powiatowy Urząd Pracy w Golubiu-Dobrzyniu | [16-22 listopada 2026 roku zapraszamy na Światowy Tydzień Przedsiębiorczości](https://golub-dobrzyn.praca.gov.pl/-/16-22-listopada-2026-roku-zapraszamy-na-swiatowy-tydzien-przedsiebiorczosci) | 16.11.2026 – 22.11.2026 | dziś ostatni dzień | – | – | trwa | 2026-11-10 (pup) |
+| Powiatowy Urząd Pracy w Radziejowie | [Nabór uzupełniający wniosków o dofinansowanie podjęcia działalności gospodarczej ze środkó](https://radziejow.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/powiatowy-urzad-pracy-w-radziejowie-oglasza-nabor-uzupelniajacy-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-ze-srodkow-funduszu-pracy.-wnioski-przyjmowane-beda-od-dnia-23.11.2026-r.-do-dnia-24.11.2026-r.?p_r_p_assetEntryId=71090391) | 23.11.2026 – 24.11.2026 | start jutro | do 22 000 zł | FP | zapowiedziany | 2026-11-19 (pup) |
 | Powiatowy Urząd Pracy dla Miasta Torunia | [Program Preinkubacji „Wybieram Toruń” - wsparcie dla osób planujących rozpoczęcie działaln](https://muptorun.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/program-preinkubacji-wybieram-torun-wsparcie-dla-osob-planujacych-rozpoczecie-dzialalnosci-gospodarczej?p_r_p_assetEntryId=70984443) | sprawdź w ogłoszeniu | termin do sprawdzenia w ogłoszeniu | – | – | do weryfikacji (brak dat) | 2026-11-16 (pup) |
 
 ### mazowieckie (3)
 
 | Urząd | Ogłoszenie | Termin | Ile zostało | Kwota | Źródło | Status | Opublikowano |
 |---|---|---|---|---|---|---|---|
-| Powiatowy Urząd Pracy w Nowym Dworze Mazowieckim | [Rezerwa Ministra - nabór wniosków na udzielenie wsparcia w postaci dofinansowania podjęcia](https://ndm.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/rezerwa-ministra-nabor-wnioskowna-udzielenie-wsparcia-w-postacidofinansowania-podjecia-dzialalnosci-gospodarczej?p_r_p_assetEntryId=70912433) | 16.11.2026 – 27.11.2026 | zostało 6 dni | – | EFS+, FP | trwa | 2026-11-13 (pup, zielonalinia) |
-| Powiatowy Urząd Pracy w Przasnyszu | [Nabór wniosków o dofinansowanie podjęcia działalności gospodarczej](https://przasnysz.praca.gov.pl/-/nabor-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej) | 24.11.2026 – 27.11.2026 | start za 3 dni | – | – | zapowiedziany | 2026-11-12 (pup, zielonalinia) |
+| Powiatowy Urząd Pracy w Nowym Dworze Mazowieckim | [Rezerwa Ministra - nabór wniosków na udzielenie wsparcia w postaci dofinansowania podjęcia](https://ndm.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/rezerwa-ministra-nabor-wnioskowna-udzielenie-wsparcia-w-postacidofinansowania-podjecia-dzialalnosci-gospodarczej?p_r_p_assetEntryId=70912433) | 16.11.2026 – 27.11.2026 | zostało 5 dni | – | EFS+, FP | trwa | 2026-11-13 (pup, zielonalinia) |
+| Powiatowy Urząd Pracy w Przasnyszu | [Nabór wniosków o dofinansowanie podjęcia działalności gospodarczej](https://przasnysz.praca.gov.pl/-/nabor-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej) | 24.11.2026 – 27.11.2026 | start za 2 dni | – | – | zapowiedziany | 2026-11-12 (pup, zielonalinia) |
 | Powiatowy Urząd Pracy w Sochaczewie | [Informacja o zamieszczeniu aktualnie obowiązujących Zasad przyznawania dofinansowania na p](https://sochaczew.praca.gov.pl/-/informacja-o-zamieszczeniu-aktualnie-obowiazujacych-zasad-przyznawania-dofinasowania-na-podjecie-dzialalnosci-gospodarczej) | sprawdź w ogłoszeniu | termin do sprawdzenia w ogłoszeniu | – | EFS+ | do weryfikacji (brak dat) | 2026-11-19 (pup) |
 
 ### małopolskie (3)
@@ -53,13 +53,13 @@ Ostatni skan: 2026-11-21T14:33:50+00:00. Plik danych: `dane/nabory-2026.json`.
 
 | Urząd | Ogłoszenie | Termin | Ile zostało | Kwota | Źródło | Status | Opublikowano |
 |---|---|---|---|---|---|---|---|
-| Powiatowy Urząd Pracy w Brzegu | [NABÓR WNIOSKÓW O PRZYZNANIE JEDNORAZOWYCH ŚRODKÓW NA PODJĘCIE DZIAŁALNOŚCI GOSPODARCZEJ 23](https://brzeg.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-o-przyznanie-jednorazowych-srodkow-na-podjecie-dzialalnosci-gospodarczej-18.xi.2026?p_r_p_assetEntryId=71060634) | tylko 23.11.2026 | start za 2 dni | do 35 000 zł | EFS+ | zapowiedziany | 2026-11-18 (pup) |
+| Powiatowy Urząd Pracy w Brzegu | [NABÓR WNIOSKÓW O PRZYZNANIE JEDNORAZOWYCH ŚRODKÓW NA PODJĘCIE DZIAŁALNOŚCI GOSPODARCZEJ 23](https://brzeg.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-o-przyznanie-jednorazowych-srodkow-na-podjecie-dzialalnosci-gospodarczej-18.xi.2026?p_r_p_assetEntryId=71060634) | tylko 23.11.2026 | start jutro | do 35 000 zł | EFS+ | zapowiedziany | 2026-11-18 (pup) |
 
 ### podkarpackie (1)
 
 | Urząd | Ogłoszenie | Termin | Ile zostało | Kwota | Źródło | Status | Opublikowano |
 |---|---|---|---|---|---|---|---|
-| Powiatowy Urząd Pracy w Dębicy | [Nabór wniosków na dotacje ze środków Funduszu Pracy](https://debica.praca.gov.pl/-/nabor-wnioskow-na-dotacje-ze-srodkow-funduszu-pracy) | 24.11.2026 – 25.11.2026 | start za 3 dni | do 25 000 zł | FP | zapowiedziany | 2026-11-17 (pup, zielonalinia) |
+| Powiatowy Urząd Pracy w Dębicy | [Nabór wniosków na dotacje ze środków Funduszu Pracy](https://debica.praca.gov.pl/-/nabor-wnioskow-na-dotacje-ze-srodkow-funduszu-pracy) | 24.11.2026 – 25.11.2026 | start za 2 dni | do 25 000 zł | FP | zapowiedziany | 2026-11-17 (pup, zielonalinia) |
 
 ### pomorskie (1)
 
@@ -71,7 +71,7 @@ Ostatni skan: 2026-11-21T14:33:50+00:00. Plik danych: `dane/nabory-2026.json`.
 
 | Urząd | Ogłoszenie | Termin | Ile zostało | Kwota | Źródło | Status | Opublikowano |
 |---|---|---|---|---|---|---|---|
-| Powiatowy Urząd Pracy w Nowym Mieście Lubawskim | [KOMUNIKAT PUP: Dotyczy naboru wniosków o przyznanie osobie niepełnosprawnej środków na pod](https://nowemiastolubawskie.praca.gov.pl/-/komunikat-pup-dotyczy-naboru-wnioskow-o-przyznanie-osobie-niepelnosprawnej-srodkow-na-podjecie-dzialalnosci-gospodarczej-finansowanych-ze-srodkow-panstwowego-funduszu-rehabilitacji-osob-niepelnosprawnych-pfron-) | 30.11.2026 – 02.12.2026 | start za 9 dni | do 50 000 zł | PFRON | zapowiedziany | 2026-11-19 (pup) |
+| Powiatowy Urząd Pracy w Nowym Mieście Lubawskim | [KOMUNIKAT PUP: Dotyczy naboru wniosków o przyznanie osobie niepełnosprawnej środków na pod](https://nowemiastolubawskie.praca.gov.pl/-/komunikat-pup-dotyczy-naboru-wnioskow-o-przyznanie-osobie-niepelnosprawnej-srodkow-na-podjecie-dzialalnosci-gospodarczej-finansowanych-ze-srodkow-panstwowego-funduszu-rehabilitacji-osob-niepelnosprawnych-pfron-) | 30.11.2026 – 02.12.2026 | start za 8 dni | do 50 000 zł | PFRON | zapowiedziany | 2026-11-19 (pup) |
 
 ### zachodniopomorskie (1)
 
@@ -90,7 +90,7 @@ Ostatni skan: 2026-11-21T14:33:50+00:00. Plik danych: `dane/nabory-2026.json`.
 
 | Urząd | Ogłoszenie | Termin | Ile zostało | Kwota | Źródło | Status | Opublikowano |
 |---|---|---|---|---|---|---|---|
-| Powiatowy Urząd Pracy w Lublińcu | [Nabór wniosków w sprawie przyznania jednorazowych środków na podjęcie działalności gospoda](https://lubliniec.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-w-sprawie-przyznania-jednorazowych-srodkow-na-podjecie-dzialalnosci-gospodarczej-1?p_r_p_assetEntryId=71048992) | 25.11.2026 – 27.11.2026 | start za 4 dni | do 15 000 zł | FP | zapowiedziany | 2026-11-18 (pup) |
+| Powiatowy Urząd Pracy w Lublińcu | [Nabór wniosków w sprawie przyznania jednorazowych środków na podjęcie działalności gospoda](https://lubliniec.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-w-sprawie-przyznania-jednorazowych-srodkow-na-podjecie-dzialalnosci-gospodarczej-1?p_r_p_assetEntryId=71048992) | 25.11.2026 – 27.11.2026 | start za 3 dni | do 15 000 zł | FP | zapowiedziany | 2026-11-18 (pup) |
 | Powiatowy Urząd Pracy w Będzinie | [Nabór wniosków o przyznanie jednorazowych środków na podjęcie działalności gospodarczej](https://bedzin.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-o-przyznanie-jednorazowych-srodkow-na-podjecie-dzialalnosci-gospodarczej?p_r_p_assetEntryId=70887193) | sprawdź w ogłoszeniu | termin do sprawdzenia w ogłoszeniu | – | EFS+, FP | do weryfikacji (brak dat) | 2026-11-12 (pup) |
 | Powiatowy Urząd Pracy w Mikołowie z siedzibą w Łaziskach Górnych | [Fundusze Europejskie dla osób fizycznych – rozwój kompetencji i wsparcie na start własnego](https://mikolow.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/fundusze-europejskie-dla-osob-fizycznych-rozwoj-kompetencji-i-wsparcie-na-start-wlasnego-biznesu?p_r_p_assetEntryId=71061726) | sprawdź w ogłoszeniu | termin do sprawdzenia w ogłoszeniu | – | EFS+ | do weryfikacji (brak dat) | 2026-11-18 (pup) |
 | Powiatowy Urząd Pracy w Sosnowcu | [JUŻ DZIŚ KOLEJNY INSTRUKTAŻ DLA STARAJĄCYCH SIĘ O DOTACJĘ!](https://sosnowiec.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/juz-dzis-kolejny-instruktaz-dla-starajacych-sie-o-dotacje-?p_r_p_assetEntryId=70919551) | sprawdź w ogłoszeniu | termin do sprawdzenia w ogłoszeniu | – | – | do weryfikacji (brak dat) | 2026-11-17 (pup) |
@@ -109,11 +109,11 @@ Ostatni skan: 2026-11-21T14:33:50+00:00. Plik danych: `dane/nabory-2026.json`.
 
 | Kategoria | Liczba |
 |---|---|
-| inne | 2683 |
-| inne_formy_wsparcia | 1488 |
-| dotacja_dzialalnosc | 247 |
+| inne | 2676 |
+| inne_formy_wsparcia | 1478 |
+| dotacja_dzialalnosc | 246 |
 | zakonczenie_naboru | 78 |
-| spotkanie_informacyjne | 40 |
-| dotacja_dzialalnosc_pfron | 30 |
+| spotkanie_informacyjne | 39 |
+| dotacja_dzialalnosc_pfron | 29 |
 | zapowiedz_naboru | 1 |
 
