@@ -1,10 +1,1213 @@
 {
- "wygenerowano": "2026-11-22T14:35:26+00:00",
- "dzis": "2026-11-22",
+ "wygenerowano": "2026-11-27T15:05:02+00:00",
+ "dzis": "2026-11-27",
  "opis": "Nabory wniosków o środki na podjęcie działalności gospodarczej (PUP) wykryte przez monitor alerty/",
- "liczba_wszystkich": 586,
- "liczba_aktywnych_dzis": 29,
+ "liczba_wszystkich": 625,
+ "liczba_aktywnych_dzis": 41,
  "nabory": [
+  {
+   "zrodlo": "pup",
+   "tytul": "Nabór wniosków na dotację na podjęcie własnej działalności gospodarczej dla osób bezrobotnych - nabór zakończony",
+   "url": "https://krasnystaw.praca.gov.pl/strona-glowna/-/asset_publisher/Qat7ebECUfDp/content/nabor-wnioskow-na-dotacje-na-podjecie-wlasnej-dzialalnosci-gospodarczej-dla-osob-bezrobotnych-2?p_r_p_assetEntryId=71169629",
+   "data_publikacji": "2026-11-27",
+   "pup_id": "krasnystaw",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Krasnymstawie",
+   "wojewodztwo": "lubelskie",
+   "tresc": "Nabór zakończony 23.11.2026 o godz. 11:30 Powiatowy Urząd Pracy w Krasnymstawie ogłasza nabór wniosków o przyznanie dofinansowania na podjęcie działalności gospodarczej ze środków projektu „Aktywizacja zawodowa osób bezrobotnych w powiecie krasnostawskim (IV)” realizowanego w ramach Priorytetu IX Zaspokajanie potrzeb rynku pracy, Działanie 9.1 Aktywizacja zawodowa – projekty PUP Programu Fundusze Europejskie dla Lubelskiego 2021-2027 współfinansowanego ze środków Europejskiego Funduszu Społecznego Plus Wnioski bę dą przyjmowanie w terminie: od 23.11.2026r. Maksymalna kwota dofinansowania – 35 000,00 zł. Przed wypełnieniem wniosku należy zapoznać się z „Zasadami przyznawania jednorazowo środków na podjęcie działalności gospodarczej z Funduszu Pracy i Europejskiego Funduszu Społecznego Plus” UWAGA: POSIADAMY ŚRODKI TYLKO NA JEDNĄ DOTACJĘ Wnioskodawca na dzień złożenia wniosku musi figurować w ewidencji osób bezrobotnych co najmniej 14 dni od daty ostatniej rejestracji. OBOWIĄZUJE WERSJA ZASAD z dnia 08.06.2026r. oraz WZÓR WNIOSKU nr 01/2026 pliki dostępne do pobrania na stronie internetowej krasnystaw.praca.gov.pl lub w pok. 111 Powiatowego Urzędu Pracy w Krasnymstawie Przed złożeniem wniosku prosimy o zgłoszenie się do doradcy zawodowego w celu uzyskania opinii dotyczącej motywacji i predyspozycji do prowadzenia działalności gospodarczej Kontakt telefoniczny z Doradcą zawodowym: 82 576-69-17 wew. 269 lub 82 544 42 98 pokój nr 7.",
+   "url_urzedu": "",
+   "kategoria": "zakonczenie_naboru",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-11-23",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": 35000,
+   "kwota_opis": "do 35 000 zł",
+   "zrodla_finansowania": [
+    "FP",
+    "EFS+"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "krasnystaw.praca.gov.pl#71169629",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "zielonalinia",
+   "tytul": "PUP Kępno – Nabór wniosków o przyznanie jednorazowo środków na podjęcie działalności gospodarczej",
+   "url": "https://zielonalinia.gov.pl/pup-kepno-nabor-wnioskow-o-przyznanie-jednorazowo-srodkow-na-podjecie-dzialalnosci-gospodarczej-2/",
+   "data_publikacji": "2026-11-27",
+   "pup_id": "kepno",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Kępnie",
+   "wojewodztwo": "wielkopolskie",
+   "tresc": "Powiatowy Urząd Pracy w Kępnie informuje o naborze wniosków o przyznanie jednorazowo środków na podjęcie działalności gospodarczej. Nabór prowadzony będzie do 30.11.2026 r. do godziny 11.00. Planowana liczba dotacji w ramach naboru – 1 Maksymalna kwota dofinansowania – 21 289,17 zł Więcej informacji znajduje się na stronie urzędu. Źródło: Powiatowy Urząd Pracy w Kępnie",
+   "url_urzedu": "https://kepno.praca.gov.pl/-/nabor-wnioskow-o-przyznanie-jednorazowo-srodkow-na-podjecie-dzialalnosci-gospodarczej-ze-srodkow-europejskiego-funduszu-spolecznego-1",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "",
+   "nabor_do": "2026-11-30",
+   "tryb": "terminowy",
+   "kwota_max_zl": 21289,
+   "kwota_opis": "do 21 289 zł",
+   "zrodla_finansowania": [],
+   "liczba_miejsc": 1,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "zl#pup-kepno-nabor-wnioskow-o-przyznanie-jednorazowo-srodkow-na-podjecie-dzialalnosci-gospodarczej-2",
+   "zrodla": [
+    "zielonalinia"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "trwa",
+   "dni_do_konca": 3
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Dotacje na rozpoczęcie działalności - wyniki komisji z 26 listopada",
+   "url": "https://ilawa.praca.gov.pl/-/dotacje-na-rozpoczecie-dzialalnosci-wyniki-komisji-26-listopada",
+   "data_publikacji": "2026-11-27",
+   "pup_id": "ilawa",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Iławie",
+   "wojewodztwo": "warmińsko-mazurskie",
+   "tresc": "Prezentujemy wyniki posiedzenia komisji PUP Iława w sprawie przyznania dotacji na rozpoczęcie działalności gospodarczej. Szczegółu w załączonych plikach. ​​ Załączniki Wyniki komisja 26 listopada .pdf 798 KB Wyniki komisja 26 listopada Rezerwa FP zwolnienia grupowe.pdf 808 KB",
+   "url_urzedu": "",
+   "kategoria": "zakonczenie_naboru",
+   "pewnosc": "wysoka",
+   "nabor_od": "",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [
+    "FP"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "https://ilawa.praca.gov.pl/-/dotacje-na-rozpoczecie-dzialalnosci-wyniki-komisji-26-listopada",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Wznowienie naboru wniosków o przyznanie dofinansowania działalności gospodarczej",
+   "url": "https://zwolen.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/wznowienie-naboru-wnioskow-o-przyznanie-dofinansowania-dzialalnosci-gospodarczej?p_r_p_assetEntryId=71283522",
+   "data_publikacji": "2026-11-26",
+   "pup_id": "zwolen",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Zwoleniu",
+   "wojewodztwo": "mazowieckie",
+   "tresc": "Powiatowy Urząd Pracy w Zwoleniu informuje, że z dniem 26 listopada 2026 r. zostaje wznowiony nabór wniosków o przyznanie dofinansowania działalności gospodarczej. Posiadamy środki finansowe na jedną, ostatnią już dotację w tym roku kalendarzowym.",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "średnia",
+   "nabor_od": "2026-11-26",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "zwolen.praca.gov.pl#71283522",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "do weryfikacji (brak dat)",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Nabór wniosków o dofinansowanie podjęcia działalności gospodarczej w ramach rezerwy",
+   "url": "https://zabkowiceslaskie.praca.gov.pl/-/nabor-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-w-ramach-rezerwy-1",
+   "data_publikacji": "2026-11-26",
+   "pup_id": "zabkowiceslaskie",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Ząbkowicach Śląskich",
+   "wojewodztwo": "dolnośląskie",
+   "tresc": "Nabór wniosków o dofinansowanie podjęcia działalności gospodarczej w ramach rezerwy",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "https://zabkowiceslaskie.praca.gov.pl/-/nabor-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-w-ramach-rezerwy-1",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "do weryfikacji (brak dat)",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Nabór wniosków o dofinansowanie podjęcia działalności gospodarczej w ramach EFS+",
+   "url": "https://zabkowiceslaskie.praca.gov.pl/-/nabor-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-w-ramach-efs-3",
+   "data_publikacji": "2026-11-26",
+   "pup_id": "zabkowiceslaskie",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Ząbkowicach Śląskich",
+   "wojewodztwo": "dolnośląskie",
+   "tresc": "Nabór wniosków o dofinansowanie podjęcia działalności gospodarczej w ramach EFS+",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [
+    "EFS+"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "https://zabkowiceslaskie.praca.gov.pl/-/nabor-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-w-ramach-efs-3",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "do weryfikacji (brak dat)",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "OGŁOSZENIE O NABORZE WNIOSKÓW dotyczące przyznania środków na podjęcie działalności gospodarczej lub rolniczej przez osoby niepełnosprawne",
+   "url": "https://torun.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/ogloszenie-o-naborze-wnioskow-dotyczace-przyznania-srodkow-na-podjecie-dzialalnosci-gospodarczej-lub-rolniczej-przez-osoby-niepelnosprawne-1?p_r_p_assetEntryId=71297192",
+   "data_publikacji": "2026-11-26",
+   "pup_id": "torun",
+   "pup_nazwa": "Powiatowy Urząd Pracy dla Powiatu Toruńskiego",
+   "wojewodztwo": "kujawsko-pomorskie",
+   "tresc": "Powiatowy Urząd Pracy dla Powiatu Toruńskiego w Toruniu ogłasza nabór wniosków o przyznanie środków finansowych na podjęcie działalności gospodarczej lub rolniczej pochodzących z Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych (PFRON) w ramach projektu „Programu wyrównywania różnic między regionami III” w obszarze G. Nazwa projektu: Wsparcie bez barier – dotacje na start dla osób z niepełnosprawnościami w Powiecie Toruńskim. Szczegóły naboru: Adresaci: Osoby niepełnosprawne zarejestrowane w Powiatowym Urzędzie Pracy dla Powiatu Toruńskiego jako bezrobotne lub poszukujące pracy niepozostające w zatrudnieniu. Termin i miejsce składania dokumentów: do 4 grudnia 2026 r. do godz. 13:00 w Powiatowym Urzędzie Pracy dla Powiatu Toruńskiego w Ośrodku Zamiejscowym w Chełmży przy ul. Św. Jana 18. Wysokość wsparcia: Do 6-krotności przeciętnego wynagrodzenia, w przypadku zobowiązania do prowadzenia działalności nieprzerwalnie przez okres co najmniej 12 miesięcy. Od 6-krotności do 15-krotności przeciętnego wynagrodzenia, w przypadku zobowiązania do prowadzenia działalności przez okres co najmniej 24 miesięcy. Ostateczna kwota dotacji ustalana zostanie w drodze przeprowadzonych negocjacji, uwzględniających celowość wydatków i szanse na utrzymanie firmy na rynku. Planowana liczba osób z niepełnosprawnościami, których dotyczy projekt: 2. Przyznana kwota dofinansowania: 112 500,00. Dokumentacja: Formularze wniosków wraz z załącznikami dostępne w serwisie internetowym Urzędu: www.pupdlapowiatutorunskiego.pl . Szczegółowe informacje: Karolina Skoczek: tel. 572 061 580, e-mail: k.skoczek@pupdlapowiatutorunskiego.pl . Podstawa prawna: art. 12a ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych. ZAPRASZAMY OSOBY UPRAWNIONE DO SKŁADANIA DOKUMENTÓW Załączniki Wn-0 Edytowalny Wniosek osoby niepełnosprawnej dotyczący środków na podjęcie działalności gospodarczej.pdf 381 KB Załączniki_do_wniosku.zip 2857 KB WYKAZ ZAŁĄCZNIKÓW.pdf 59 KB REGULAMIN DOTACJE 2026.pdf 100 KB",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc_pfron",
+   "pewnosc": "wysoka",
+   "nabor_od": "",
+   "nabor_do": "2026-12-04",
+   "tryb": "terminowy",
+   "kwota_max_zl": null,
+   "kwota_opis": "do 6-krotności przeciętnego wynagrodzenia",
+   "zrodla_finansowania": [
+    "EFS+",
+    "PFRON"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [
+    "osoby z niepełnosprawnością"
+   ],
+   "wstrzymany": "",
+   "klucz": "torun.praca.gov.pl#71297192",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "trwa",
+   "dni_do_konca": 7
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "WSPARCIE BEZ BARIER dotacje na start dla osób z niepełnosprawnościami",
+   "url": "https://torun.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/wsparcie-bez-barier-dotacje-na-start-dla-osob-z-niepelnosprawnosciami?p_r_p_assetEntryId=71297118",
+   "data_publikacji": "2026-11-26",
+   "pup_id": "torun",
+   "pup_nazwa": "Powiatowy Urząd Pracy dla Powiatu Toruńskiego",
+   "wojewodztwo": "kujawsko-pomorskie",
+   "tresc": "Projekt realizowany przez Powiatowy Urząd Pracy dla Powiatu Toruńskiego w Toruniu w ramach „Programu wyrównywania różnic między regionami” (obszar G). Projekt współfinansowany ze środków Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych (PFRON). Wartość dofinansowania ze środków PFRON: 112 500,00 zł Termin realizacji projektu (wydatkowania): do 31.12.2026 r. FORMA WSPARCIA Jednorazowe środki na podjęcie działalności gospodarczej dla osób z niepełnosprawnościami planujących założenie własnej firmy. WARUNKI REKRUTACJI Do projektu zapraszamy osoby z niepełnosprawnościami, które są zarejestrowane w Powiatowym Urzędzie Pracy dla Powiatu Toruńskiego jako: osoby bezrobotne, lub osoby poszukujące pracy niepozostające w zatrudnieniu. WAŻNE TERMINY (HARMONOGRAM) do 04.12.2026 r. – nabór wniosków, 07.12.2026 – 11.12.2026 r. – rozparzenie wniosków, negocjacje i podpisanie umów, 14.12.2026 r. – 31.12.2026 r. – wypłata środków finansowych. INFORMACJE O PROJEKCIE Szczegółowe informacje, regulamin oraz formularze wniosków dostępne są: na stronie internetowej: www.pupdlapowiatutorunskiego.pl oraz Facebook: pupdlapowiatutorunskiego, w Ośrodku Zamiejscowym Powiatowego Urzędu Pracy dla Powiatu Toruńskiego w Chełmży przy ul. Św. Jana 18, pod numerem telefonu: 572 061 580, e-mail: k.skoczek@pupdlapowiatutorunskiego.pl .",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc_pfron",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-12-07",
+   "nabor_do": "2026-12-11",
+   "tryb": "terminowy",
+   "kwota_max_zl": 112500,
+   "kwota_opis": "do 112 500 zł",
+   "zrodla_finansowania": [
+    "PFRON"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [
+    "osoby z niepełnosprawnością"
+   ],
+   "wstrzymany": "",
+   "klucz": "torun.praca.gov.pl#71297118",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zapowiedziany",
+   "dni_do_konca": 14
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Nabór wniosków – Dotacje EFS PLUS (IV edycja)",
+   "url": "https://swidnik.praca.gov.pl/-/nabor-wnioskow-dotacje-efs-plus-iv-edycja-",
+   "data_publikacji": "2026-11-26",
+   "pup_id": "swidnik",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Świdniku",
+   "wojewodztwo": "lubelskie",
+   "tresc": "&imagePreview=1 Powiatowy Urząd Pracy w Świdniku informuje, że od dnia 1 grudnia 2026 r. do dnia 2 grudnia 2026 r. będzie prowadzony nabór wniosków o jednorazowe środki na podjęcie działalności gospodarczej w związku z oszczędnościami wygenerowanymi na zadaniu 2 Staże, w ramach projektu pt. „Aktywizacja zawodowa osób bezrobotnych i poszukujących pracy w powiecie świdnickim (IV)”, który jest współfinansowany ze środków Europejskiego Funduszu Społecznego Plus (EFS+) w ramach Programu Fundusze Europejskie dla Lubelskiego 2021-2027, Priorytet IX Zaspokajanie potrzeb rynku pracy, Działanie 9.1 Aktywizacja zawodowa – projekty PUP. Wysokość dostępnych środków wynosi: 103 383,09 zł. Dokumenty i wnioski dostępne są na stronie: swidnik.praca.gov.pl/dokumenty-do-pobrania Dodatkowe informacje można uzyskać od pracowników merytorycznych pod numerem telefonu 81 461 35 18/ 733-900-851 lub osobiście w pokoju nr 18 na III piętrze w siedzibie PUP w Świdniku. Składanie dokumentów: dokumenty w formie papierowej można złożyć: osobiście w siedzibie Powiatowego Urzędu Pracy, parter, pokój numer 2, pocztą lub kurierem wysyłając na adres: Powiatowy Urząd Pracy w Świdniku, Aleja Lotników Polskich 1, 21-045 Świdnik (decyduje data wpływu do urzędu). dokumenty w formie elektronicznej można złożyć: za pośrednictwem portalu: https://www.praca.gov.pl lub na adres do doręczeń elektronicznych: AE:PL-55665-48285-BVHJI-25. Zgodnie z założeniami projektu środki przeznaczone na podjęcie działalności gospodarczej muszą być wydatkowane do końca 2026 r. W przypadku braku możliwości wypłaty środków w w/w terminie wsparcie nie będzie udzielone. Dodatkowo informujemy, że osoba bezrobotna, nie może uczestniczyć jednocześnie w tożsamym wsparciu w innym projekcie z zakresu aktywizacji społeczno-zawodowej dofinansowanym ze środków Europejskiego Funduszu Społecznego Plus (EFS+).",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-12-01",
+   "nabor_do": "2026-12-02",
+   "tryb": "terminowy",
+   "kwota_max_zl": 103383,
+   "kwota_opis": "do 103 383 zł",
+   "zrodla_finansowania": [
+    "EFS+"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "https://swidnik.praca.gov.pl/-/nabor-wnioskow-dotacje-efs-plus-iv-edycja-",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zapowiedziany",
+   "dni_do_konca": 5
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "DOTACJE: NABÓR OTWARTY – SKŁADAJ WNIOSEK! :)",
+   "url": "https://sosnowiec.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/dotacje-nabor-otwarty-skladaj-wniosek-?p_r_p_assetEntryId=71254615",
+   "data_publikacji": "2026-11-26",
+   "pup_id": "sosnowiec",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Sosnowcu",
+   "wojewodztwo": "śląskie",
+   "tresc": "NABÓR OTWARTY – SKŁADAJ WNIOSKI! WŁASNA FIRMA Z DOTACJĄ Z URZĘDU PRACY? TO MOŻLIWE – I TO TERAZ. W naszym Urzędzie mamy nadal otwarty nabór wniosków o jednorazowe środki na podjęcie działalności gospodarczej. To bezzwrotne wsparcie – jeśli spełnisz warunki umowy, nie musisz nic oddawać. Wnioski przyjmujemy do wyczerpania środków, dlatego warto działać już dziś. do 30 000 zł bezzwrotnej dotacji na start 12 miesięcy minimalny okres prowadzenia firmy do 30 dni na rozpatrzenie wniosku DLACZEGO WARTO SKORZYSTAĆ? Start bez kredytu. Dotacja pokrywa wydatki, które zwykle wymagałyby pożyczki z banku – sprzęt, wyposażenie, pierwszy towar. Szybka decyzja. Wniosek rozpatrujemy w ciągu 30 dni, więc nie czekasz miesiącami na odpowiedź. Wsparcie na każdym etapie. Nasze specjalistki pomogą Ci przejść przez wniosek, biznesplan i formalności – bezpłatnie. Praca na własnych zasadach. Sam decydujesz, czym się zajmujesz, kiedy pracujesz i z kim współpracujesz. Ulgi na początek. Nowi przedsiębiorcy mogą skorzystać z ulgi na start i preferencyjnych składek ZUS, co obniża koszty pierwszych miesięcy. KTO MOŻE ZŁOŻYĆ WNIOSEK? O dotację może ubiegać się osoba zarejestrowana w Urzędzie jako bezrobotna, która: ma pomysł na działalność i potrafi go opisać we wniosku, planuje zarejestrować i prowadzić firmę na terenie Sosnowca, jest gotowa prowadzić działalność co najmniej 12 miesięcy, może ustanowić zabezpieczenie zwrotu dotacji (np. poręczenie, weksel z poręczeniem, gwarancja bankowa). Pełna lista warunków i wyłączeń znajduje się w regulaminie dostępnym na stronie urzędu. NA CO MOŻESZ PRZEZNACZYĆ ŚRODKI? Dotacja ma pomóc Ci wystartować, dlatego finansuje przede wszystkim to, czego potrzebujesz, by zacząć działać: Narzędzia i maszyny – specjalistyczny sprzęt i wyposażenie stanowiska pracy. Pierwszy towar i materiały – do 15 000 zł w handlu i do 5 000 zł w usługach. Komputer lub tablet – jeśli jest podstawowym narzędziem pracy (do 4 000 zł lub 1 200 zł). Oprogramowanie – licencje na okres do 12 miesięcy. Reklama – materiały promocyjne do 3 000 zł. Dotacja nie obejmuje m.in. samochodu, telefonu, odzieży roboczej ani bieżących kosztów czynszu i mediów. JAK TO WYGLĄDA KROK PO KROKU? Krok Etap Co robisz 1 Pomysł i konsultacja Przyjdź lub umów się na rozmowę ze specjalistą ds. programów – omówisz pomysł, branżę i planowane zakupy. 2 Wniosek i biznesplan Pobierz regulamin, wniosek i załączniki ze strony urzędu. Opisz działalność, rynek i wydatki. 3 Ocena i umowa Urząd rozpatruje wniosek w ciągu 30 dni. Po pozytywnej ocenie ustanawiasz zabezpieczenie i podpisujesz umowę. 4 Start firmy Rejestrujesz działalność w Sosnowcu, otrzymujesz środki, robisz zakupy i rozliczasz dotację. NIE ODKŁADAJ DECYZJI Środki są ograniczone, a nabór potrwa tylko do ich wyczerpania – im szybciej złożysz kompletny wniosek, tym większa szansa na dofinansowanie. Jeśli od dawna myślisz o własnej firmie, to dobry moment, by zamienić plan w działanie. Nie musisz mieć wszystkiego dopiętego – wystarczy pomysł i chęć, a w resztę pomożemy Ci na konsultacji. MASZ PYTANIA? POROZMAWIAJ Z NAMI Specjalistki ds. programów chętnie pomogą Ci przygotować wniosek i odpowiedzą na pytania: Agnieszka Nieroda – pok. 509, tel. 32 297 87 65 BEZPŁATNE INSTRUKTAŻE JAK WYPEŁNIĆ WNIOSEK Maja Danecka – pok. 508, tel. 32 297 87 66 Aleksandra Derwińska – pok. 511, tel. 32 718 73 40 Regulamin, wniosek i załączniki: TUTAJ",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "",
+   "nabor_do": "",
+   "tryb": "do wyczerpania środków",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "sosnowiec.praca.gov.pl#71254615",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "trwa (do wyczerpania środków)",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Komunikat dotyczący naboru wniosków o dofinansowanie podjęcia działalności gospodarczej z projektu współfinansowanego z EFS+ w 2026 roku",
+   "url": "https://ryki.praca.gov.pl/-/komunikat-dotyczacy-naboru-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-z-projektu-wspolfinansowanego-z-efs-w-2026-roku-1",
+   "data_publikacji": "2026-11-26",
+   "pup_id": "ryki",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Rykach",
+   "wojewodztwo": "lubelskie",
+   "tresc": "KOMUNIKAT Powiatowy Urząd Pracy w Rykach ogłasza nabór wniosków o dofinansowanie podjęcia działalności gospodarczej w ramach projektu „Aktywizacja osób bezrobotnych jako skuteczna droga do pracy realizowana przez powiat rycki IV” współfinansowanego z Europejskiego Funduszu Społecznego PLUS w ramach Programu Fundusze Europejskie dla Lubelskiego 2021-2027. Kompletne i prawidłowo wypełnione wnioski wraz z załącznikami należy składać dnia 3 grudnia 2026 r. w Powiatowym Urzędzie Pracy w Rykach Wsparciem objęte zostaną osoby w wieku 30 lat i więcej zarejestrowane w Powiatowym Urzędzie Pracy w Rykach każdorazowo oznacza również: w tym w Filii w Dęblinie, jako osoby bezrobotne, ze szczególnym uwzględnieniem: - osób odchodzących z rolnictwa, - osób, którym udzielono ochrony czasowej w związku z wojną na Ukrainie, - osób w wieku 55 lat i więcej, - osób z niepełnosprawnościami lub o ograniczonej mobilności, - osób długotrwale bezrobotnych, - osób, którym przysługuje pierwszeństwo w skierowaniu do udziału w formach pomocy (zgodnie z art. 69 ustawy o rynku pracy i służbach zatrudnienia). Proszę o zapoznanie się z „Zasadami przyznawania dofinansowania na podjęcie działalności gospodarczej”. Ponadto informuję, iż osoby bezrobotne, które zamierzają złożyć wniosek o dofinansowanie podjęcia działalności gospodarczej muszą być zarejestrowane w tut. Urzędzie co najmniej 2 miesiące. Do rozpatrzenia będą brane pod uwagę wnioski kompletne, czytelne i poprawnie wypełnione. Druki wniosków dostępne są w siedzibie Powiatowego Urzędu Pracy w Rykach, ul. Rynek Stary 50/55 oraz Filii w Dęblinie, ul. Rynek 12 lub na stronie internetowej ryki.praca.gov.pl w zakładce – „Dokumenty do pobrania\". Szczegółowe informacje można uzyskać w siedzibie urzędu lub pod numerem telefonu: 81 865 33 48, 81 865 33 46. Wnioski nieczytelne, niekompletne, niepodpisane lub nieprawidłowo sporządzone nie będą rozpatrywane. Załączniki Komunikat dotyczący naboru wniosków o dofinansowanie podjęcia działalności gospodarczej z projektu współfinansowanego z EFS+ w 2026 roku .pdf 188 KB",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-12-03",
+   "nabor_do": "2026-12-03",
+   "tryb": "terminowy",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [
+    "EFS+"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [
+    "30+",
+    "długotrwale bezrobotni",
+    "osoby z niepełnosprawnością"
+   ],
+   "wstrzymany": "",
+   "klucz": "https://ryki.praca.gov.pl/-/komunikat-dotyczacy-naboru-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-z-projektu-wspolfinansowanego-z-efs-w-2026-roku-1",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zapowiedziany",
+   "dni_do_konca": 6
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Otwarty nabór wniosków o dofinansowanie podjęcia działalności gospodarczej",
+   "url": "https://krapkowice.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/otwarty-nabor-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-2?p_r_p_assetEntryId=71293149",
+   "data_publikacji": "2026-11-26",
+   "pup_id": "krapkowice",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Krapkowicach",
+   "wojewodztwo": "opolskie",
+   "tresc": "Powiatowy Urząd Pracy w Krapkowicach informuje, że w dniu 1 grudnia 2026 r. prowadzony będzie nabór wniosków o dofinansowanie na podjęcie działalności gospodarczej. Wsparcie finansowane będzie w ramach dodatkowych środków z rezerwy Funduszu Pracy, będącej w dyspozycji Ministry Rodziny, Pracy i Polityki Społecznej na finansowanie kosztów realizacji form pomocy bez EFS+. Liczba miejsc: 1. Dofinansowanie do kwoty 40 000,00 zł. Wniosek należy wypełnić na komputerze i złożyć z wymaganymi załącznikami w siedzibie Urzędu. Prosimy o zapoznanie się z Zasadami udzielania dofinansowania oraz z wnioskiem dostępnymi na stronie: https://krapkowice.praca.gov.pl/dokumenty-do-pobrania/-/asset_publisher/GDeOqyx2ygHX/content/5061613-jednorazowe-srodki-na-podjecie-dzialalnosci-gospodarczej?p_r_p_assetEntryId=5061617 Zachęcamy do składania wniosków w wyznaczonym terminie. Szczegółowych informacji udziela: Justyna Chodurska - Starszy doradca ds. zatrudnienia tel. 601 205 315 email: j.chodurska@krapkowice.praca.gov.pl",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-12-01",
+   "nabor_do": "2026-12-01",
+   "tryb": "ciągły",
+   "kwota_max_zl": 40000,
+   "kwota_opis": "do 40 000 zł",
+   "zrodla_finansowania": [
+    "FP"
+   ],
+   "liczba_miejsc": 1,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "krapkowice.praca.gov.pl#71293149",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zapowiedziany",
+   "dni_do_konca": 4
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Lista rankingowa wniosków o przyznanie dofinansowania na podjęcie działalności gospodarczej - II nabór - rezerwa",
+   "url": "https://bytow.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/lista-rankingowa-wnioskow-o-przyznanie-dofinansowania-na-podjecie-dzialalnosci-gospodarczej-ii-nabor-rezerwa?p_r_p_assetEntryId=71294712",
+   "data_publikacji": "2026-11-26",
+   "pup_id": "bytow",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Bytowie",
+   "wojewodztwo": "pomorskie",
+   "tresc": "Załączniki Lista rankingowa - dotacje - II nabór - rezerwa.pdf 581 KB",
+   "url_urzedu": "",
+   "kategoria": "zakonczenie_naboru",
+   "pewnosc": "wysoka",
+   "nabor_od": "",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "bytow.praca.gov.pl#71294712",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Nabór wniosków o przyznanie dofinansowania podjęcia działalności gospodarczej",
+   "url": "https://wolow.praca.gov.pl/-/nabor-wnioskow-o-przyznanie-dofinansowania-podjecia-dzialalnosci-gospodarczej-3",
+   "data_publikacji": "2026-11-25",
+   "pup_id": "wolow",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Wołowie",
+   "wojewodztwo": "dolnośląskie",
+   "tresc": "POWIATOWY URZĄD PRACY W WOŁOWIE OGŁASZA NABÓR WNIOSKÓW O PRZYZNANIE DOFINANSOWANIA PODJĘCIA DZIAŁANOŚCI GOSPODARCZEJ NABÓR WNIOSKÓW NA DOTACJE ODBĘDZIE SIĘ W TERMINIE: OD 25.11.2026 r. – 03.12.2026 r. WNIOSKI DOSTĘPNE SĄ NA STRONIE INTERNETOWEJ POWIATOWEGO URZĘDU PRACY W WOŁOWIE (wolow.praca.gov.pl) LUB W SIEDZIBIE URZĘDU W WOŁOWIE ORAZ FILII W BRZEGU DOLNYM MAKSYMALNA KWOTA O JAKĄ MOŻE WNIOSKOWAĆ OSOBA BEZROBOTNA WYNOSI 40 000,00 zł WNIOSKI WRAZ Z KOMPLETEM ZAŁĄCZNIKÓW NALEŻY SKŁADAĆ: OSOBIŚCIE TJ. UMIESZCZENIE DOKUMENTÓW W KOPERCIE ZAADRESOWANEJ DO POWIATOWEGO URZĘDU PRACY W WOŁOWIE (BUDYNEK STAROSTWA - SEKRETARIAT POWIATOWEGO URZĘDU PRACY - POK. 47 DO GODZINY 15.00) WSZYSTKIE INFORMACJE UDZIELANE SĄ TELEFONICZNIE WNIOSKI, KTÓRE WPŁYNĄ DO URZĘDU PO OKREŚLONYM TERMINIE NIE BĘDĄ ROZPATRYWANE. Załączniki Regulamin przyznawania dofinansowania podjęcia działalności gospodarczej przez Powiatowy Urząd Pracy w Wołowie 2026 r...doc 183 KB Formularz informacji przedstawianych przy ubieganiu się o pomoc de minimis.docx 57 KB Wniosek o przyznanie dofinansowania podjęcia działalności gospodarczej 2026 r. - 1.docx 197 KB Wniosek zmian specyfikacji zakupów w ramach otrzymaego dofinansowania podjęcia działaności gospodarczej 2026 r..docx 84 KB Wzór zaświadczenia o dochodach.docx 29 KB Wniosek o rozliczenie dofinansowania podjęcia działalności gospodarczej 2026 r..docx 101 KB",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-11-25",
+   "nabor_do": "2026-12-03",
+   "tryb": "terminowy",
+   "kwota_max_zl": 40000,
+   "kwota_opis": "do 40 000 zł",
+   "zrodla_finansowania": [],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "https://wolow.praca.gov.pl/-/nabor-wnioskow-o-przyznanie-dofinansowania-podjecia-dzialalnosci-gospodarczej-3",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "trwa",
+   "dni_do_konca": 6
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Jednorazowe środki na podjęcie działalności gospodarczej z FP (z niskimi kwalifikacjami) - wstrzymanie naboru",
+   "url": "https://swidnica.praca.gov.pl/-/jednorazowe-srodki-na-podjecie-dzialalnosci-gospodarczej-z-fp-z-niskimi-kwalifikacjami-wstrzyma",
+   "data_publikacji": "2026-11-25",
+   "pup_id": "swidnica",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Świdnicy",
+   "wojewodztwo": "dolnośląskie",
+   "tresc": "Powiatowy Urząd Pracy w Świdnicy z dniem 25.11.2026 r. , godz. 12.00 wstrzymuje nabór wniosków o dofinansowanie podjęcia działalności gospodarczej w ramach Programu aktywizacji zawodowej bezrobotnych z niskimi kwalifikacjami (nieposiadających świadectwa dojrzałości) lub bezrobotnych bez kwalifikacji zawodowych w związku ze złożeniem wniosków na kwotę przekraczającą środki przewidziane na finansowanie w/w formy wsparcia dla tej kategorii osób. Szczegółowe informacje na temat dotacji udzielane są w Powiatowym Urzędzie Pracy w Świdnicy, ul. M. Skłodowskiej-Curie 5: pok. 20, tel. 74/64 62 853 lub 74/856 18 21",
+   "url_urzedu": "",
+   "kategoria": "zakonczenie_naboru",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-11-25",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [
+    "FP"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "https://swidnica.praca.gov.pl/-/jednorazowe-srodki-na-podjecie-dzialalnosci-gospodarczej-z-fp-z-niskimi-kwalifikacjami-wstrzyma",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Jednorazowe środki na podjęcie działalności gospodarczej z FP - wstrzymanie naboru",
+   "url": "https://swidnica.praca.gov.pl/-/jednorazowe-srodki-na-podjecie-dzialalnosci-gospodarczej-z-fp-z-niskimi-kwalifikacjami-wstrzymanie-naboru",
+   "data_publikacji": "2026-11-25",
+   "pup_id": "swidnica",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Świdnicy",
+   "wojewodztwo": "dolnośląskie",
+   "tresc": "Powiatowy Urząd Pracy w Świdnicy z dniem 25.11.2026 r. , godz. 12.00 wstrzymuje nabór wniosków o dofinansowanie podjęcia działalności gospodarczej w ramach Programu Funduszu Pracy na finansowanie kosztów realizacji form pomocy bez EFS+ w związku ze złożeniem wniosków na kwotę przekraczającą środki przewidziane na finansowanie w/w formy wsparcia. Szczegółowe informacje na temat dotacji udzielane są w Powiatowym Urzędzie Pracy w Świdnicy, ul. M. Skłodowskiej-Curie 5: pok. 20, tel. 74/64 62 853 lub 74/856 18 21",
+   "url_urzedu": "",
+   "kategoria": "zakonczenie_naboru",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-11-25",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [
+    "FP"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "https://swidnica.praca.gov.pl/-/jednorazowe-srodki-na-podjecie-dzialalnosci-gospodarczej-z-fp-z-niskimi-kwalifikacjami-wstrzymanie-naboru",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Jednorazowe środki na podjęcie działalności gospodarczej z FEDS - wstrzymanie naboru",
+   "url": "https://swidnica.praca.gov.pl/-/jednorazowe-srodki-na-podjecie-dzialalnosci-gospodarczej-z-feds-wstrzymanie-naboru-1",
+   "data_publikacji": "2026-11-25",
+   "pup_id": "swidnica",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Świdnicy",
+   "wojewodztwo": "dolnośląskie",
+   "tresc": "W związku z realizacją projektu niekonkurencyjnego „Kierunek aktywizacja III” Powiatowy Urząd Pracy w Świdnicy wstrzymuje z dniem 25.11.2026 r. , godz. 12.00 nabór wniosków o dofinansowanie podjęcia działalności gospodarczej w związku ze złożeniem wniosków na kwotę przekraczającą środki przewidziane na finansowanie w/w formy wsparcia. #FunduszeEuropejskie Szczegółowe informacje na temat dotacji udzielane są w Powiatowym Urzędzie Pracy w Świdnicy, ul. M. Skłodowskiej-Curie 5: pok. 20, tel. 74/856 18 21, 74/646 28 53",
+   "url_urzedu": "",
+   "kategoria": "zakonczenie_naboru",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-11-25",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [
+    "EFS+"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "https://swidnica.praca.gov.pl/-/jednorazowe-srodki-na-podjecie-dzialalnosci-gospodarczej-z-feds-wstrzymanie-naboru-1",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Aktualizacja - Nabór wniosków na udzielenie wsparcia w postaci dofinansowania podjęcia działalności gospodarczej",
+   "url": "https://ndm.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/aktualizacja-nabor-wnioskow-na-udzielenie-wsparcia-w-postaci-dofinansowania-podjecia-dzialalnosci-gospodarczej?p_r_p_assetEntryId=71243941",
+   "data_publikacji": "2026-11-25",
+   "pup_id": "ndm",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Nowym Dworze Mazowieckim",
+   "wojewodztwo": "mazowieckie",
+   "tresc": "Szanowni Państwo, Z dniem dzsiejszym, zamykamy nabór wniosków na dofinansowanie podjęcia działalności gospodarczej z Funduszu Pracy oraz z Rezerwy Ministra na realizację działań aktywizacyjnych w formie finansowania kosztów realizacji form pomocy bez EFS+. W dalszym ciągu trwa nabór wniosków w ramach dofinansowania podjęcia działalności gospodarczej w ramach projektu pn. „Aktywizacja zawodowa osób bezrobotnych w powiecie nowodworskim (III)\" współfinansowanego przez Unię Europejską ze środków Europejskiego Funduszu Społecznego Plus, w ramach Działania 6.1 Aktywizacja zawodowa osób bezrobotnych w ramach Funduszy Europejskich dla Mazowsza 2021-2027. Szczegółowe informacje na temat realizowanego projektu oraz zasad realizacji form wsparcia a także dot. składania wniosków można uzyskać w siedzibie tut. Urzędu pok. 11 oraz filii Urzędu w Nasielsku lub w trakcie kontaktu telefonicznego bądź mailowego z pracownikami tut. Urzędu: - tel.: 22 775-92-42 (do 44) - e-mail: wano@praca.gov.pl",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [
+    "FP",
+    "EFS+"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "ndm.praca.gov.pl#71243941",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "do weryfikacji (brak dat)",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Nabór wniosków w sprawie zawarcia umów o przyznanie jednorazowych środków na podjęcie działalności gospodarczej",
+   "url": "https://malbork.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-w-sprawie-zawarcia-umow-o-przyznanie-jednorazowych-srodkow-na-podjecie-dzialalnosci-gospodarczej-1?p_r_p_assetEntryId=71256713",
+   "data_publikacji": "2026-11-25",
+   "pup_id": "malbork",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Malborku",
+   "wojewodztwo": "pomorskie",
+   "tresc": "&imagePreview=1 Powiatowy Urząd Pracy w Malborku ogłasza nabór wniosków w sprawie zawarcia umów o przyznanie jednorazowych środków na podjęcie",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "malbork.praca.gov.pl#71256713",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "do weryfikacji (brak dat)",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Nabór wniosków o przyznanie jednorazowych środków na podjęcie działalności gospodarczej",
+   "url": "https://malbork.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-o-przyznanie-jednorazowych-srodkow-na-podjecie-dzialalnosci-gospodarczej-1?p_r_p_assetEntryId=71254921",
+   "data_publikacji": "2026-11-25",
+   "pup_id": "malbork",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Malborku",
+   "wojewodztwo": "pomorskie",
+   "tresc": "Powiatowy Urząd Pracy w Malborku ogłasza nabór wniosków o przyznanie jednorazowych środków na podjęcie działalności gospodarczej. Termin składania wniosków: 26.11.2026",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-11-26",
+   "nabor_do": "2026-11-26",
+   "tryb": "terminowy",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "malbork.praca.gov.pl#71254921",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
+   "dni_do_konca": -1
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "PRZEDŁUŻAMY NABÓR WNIOSKÓW O PRZYZNANIE JEDNORAZOWYCH ŚRODKÓW NA PODJĘCIE DZIAŁALNOŚCI GOSPODARCZEJ DLA JEDNEJ OSOBY POWYŻEJ 30 ROKU ŻYCIA",
+   "url": "https://lwowekslaski.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/przedluzamy-nabor-wnioskow-o-przyznanie-jednorazowych-srodkow-na-podjecie-dzialalnosci-gospodarczej-dla-jednej-osoby-powyzej-30-roku-zycia?p_r_p_assetEntryId=71254555",
+   "data_publikacji": "2026-11-25",
+   "pup_id": "lwowekslaski",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Lwówku Śląskim",
+   "wojewodztwo": "dolnośląskie",
+   "tresc": "PRZEDŁUŻAMY NABÓR WNIOSKÓW O PRZYZNANIE JEDNORAZOWYCH ŚRODKÓW NA PODJĘCIE DZIAŁALNOŚCI GOSPODARCZEJ DLA JEDNEJ OSOBY POWYŻEJ 30 ROKU ŻYCIA Termin składania wniosków do 30.11.2026 r. Urząd dysponuje środkami finansowymi w wysokości 30 000,00 zł. (trzydzieści tysięcy zł). Druki wniosków oraz zasady przyznawania środków na rok 2026 do pobrania na stronie internetowej Powiatowego Urzędu Pracy we Lwówku Śląskim: https://lwowekslaski.praca.gov.pl/-/7279610-dofinansowanie-podjecia-dzialalnosci-gospodarczej-dokumenty-do-pobrania Wsparcie finansowane będzie w ramach środków: Programu Funduszy Europejskich dla Dolnego Śląska 2021-2027 projektu „Aktywizacja osób pozostających bez pracy w powiecie lwóweckim III” współfinansowanego z Europejskiego Funduszu Społecznego Plus Informacja: na witrynie internetowej: https://lwowekslaski.praca.gov.pl/dla-bezrobotnych-i-poszukujacych-pracy/formy-wsparcia/dofinansowanie-podjecia-dzialalnosci-gospodarczej telefoniczna dotycząca jednorazowych środków na podjęcie działalności gospodarczej pod numerem: 75 782 42 24 do 26 wew. 259 #FunduszeEU #FunduszeEuropejskie UWAGA! Wnioski będą rozpatrywane w drodze konkursu – o kolejności realizacji wniosków nie decyduje data wpływu do urzędu. O pozytywnym zaopiniowaniu wniosku będzie decydowała ilość osiągniętych punktów. W przypadku gdy wnioski uzyskają taką samą ilość punktów, kryterium rozstrzygającym będzie spełnienie warunków określonych w art. 69 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia. Przypominamy, że przed złożeniem wniosku należy w rozmowie z doradcą ds. zatrudnienia zaplanować dofinansowanie na otwarcie własnej działalności gospodarczej w Indywidualnym Planie Działania.",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "",
+   "nabor_do": "2026-11-30",
+   "tryb": "terminowy",
+   "kwota_max_zl": null,
+   "kwota_opis": "pula naboru: 30 000 zł (limit na osobę w ogłoszeniu)",
+   "zrodla_finansowania": [
+    "EFS+"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [
+    "do 30 lat",
+    "30+"
+   ],
+   "wstrzymany": "",
+   "klucz": "lwowekslaski.praca.gov.pl#71254555",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "trwa",
+   "dni_do_konca": 3
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Zdobądź dotację na rozpoczęcie działalności gospodarczej! Trwa nabór wniosków w PUP Limanowa",
+   "url": "https://limanowa.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/zdobadz-dotacje-na-rozpoczecie-dzialalnosci-gospodarczej1-trwa-nabor-wnioskow-w-pup-limanowa?p_r_p_assetEntryId=71262818",
+   "data_publikacji": "2026-11-25",
+   "pup_id": "limanowa",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Limanowej",
+   "wojewodztwo": "małopolskie",
+   "tresc": "Powiatowy Urząd Pracy w Limanowej informuje o trwającym naborze wniosków o przyznanie jednorazowych środków na podjęcie działalności gospodarczej. Nabór prowadzony jest w trybie ciągłym, do wyczerpania środków finansowych przeznaczonych na ten cel. Zachęcamy do niezwłocznego składania dokumentów. Środki pochodzą z rezerwy Ministra Rodziny, Pracy i Polityki Społecznej w ramach programu aktywizacji zawodowej bezrobotnych zwolnionych z przyczyn niedotyczących pracowników oraz pracowników objętych zwolnieniami monitorowanymi. Kto może ubiegać się o dotację? Program skierowany jest do osób zarejestrowanych jako bezrobotne w Powiatowym Urzędzie Pracy w Limanowej, które zamierzają uruchomić własną działalność gospodarczą i spełniają jeden z poniższych warunków: Zwolnienia grupowe lub monitorowane: w pierwszej kolejności wsparciem objęte zostaną osoby, z którymi w 2026 roku rozwiązano stosunek pracy w wyniku zwolnień grupowych. Inne przyczyny po stronie pracodawcy: pozostałe osoby bezrobotne, których zwolnienie w 2026 roku nastąpiło z przyczyn niedotyczących pracownika (w tym również na mocy porozumienia stron z przyczyn zakładu pracy, redukcji etatów lub innych przyczyn leżących bezpośrednio po stronie pracodawcy). Ważne terminy realizacji i rozliczenia: Umowa i wypłata środków: Ze względu na zasady rozliczania środków z rezerwy Ministra, podpisanie umowy o dofinansowanie, dopełnienie formalności związanych z poręczeniem oraz wypłata środków z Urzędu muszą nastąpić jeszcze w 2026 roku . Rejestracja firmy: Rejestracja działalności gospodarczej musi nastąpić w okresie 1 miesiąca od dnia podpisania umowy . Rozliczenie wydatków: Złożenie w Urzędzie rozliczenia za zakup poszczególnych towarów i usług ujętych w specyfikacji wydatków następuje w terminie do 2 miesięcy od dnia podjęcia działalności gospodarczej Zasady i sposób składania wniosków: Pobranie dokumentacji: Formularz wniosku dostępny jest na stronie internetowej Powiatowego Urzędu Pracy w Limanowej w zakładce: Dla bezrobotnych i poszukujących pracy / Dokumenty do pobrania . Zapoznanie się z regulaminem: Przed wypełnieniem dokumentów należy zapoznać się z Kryteriami realizacji przez Powiatowy Urząd Pracy w Limanowej aktywnych programów rynku pracy , przyjętymi od dnia 01.01.2026 r. Złożenie wniosku: Kompletny wniosek wraz z wymaganymi załącznikami należy złożyć: osobiście w siedzibie Powiatowego Urzędu Pracy w Limanowej lub w Lokalnym Punkcie Informacyjno-Konsultacyjnym w Mszanie Dolnej, elektronicznie na adres do doręczeń elektronicznych : AE:PL-69812-87458-DRGBS-21 . Zachęcamy do skorzystania ze wsparcia i zapraszamy do kontaktu z pracownikami Urzędu.",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-01-01",
+   "nabor_do": "2026-01-01",
+   "tryb": "do wyczerpania środków",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [
+    "FP"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "limanowa.praca.gov.pl#71262818",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
+   "dni_do_konca": -330
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Nabór wniosków o przyznanie jednorazowo środków na podjęcie działalności gospodarczej ze środków Europejskiego Funduszu Społecznego",
+   "url": "https://kepno.praca.gov.pl/-/nabor-wnioskow-o-przyznanie-jednorazowo-srodkow-na-podjecie-dzialalnosci-gospodarczej-ze-srodkow-europejskiego-funduszu-spolecznego-1",
+   "data_publikacji": "2026-11-25",
+   "pup_id": "kepno",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Kępnie",
+   "wojewodztwo": "wielkopolskie",
+   "tresc": "Dyrektor Powiatowego Urzędu Pracy w Kępnie w terminie od 26.11.2026 r. do 30.11.2026 r. do godziny 11.00 ogłasza NABÓR WNIOSKÓW O PRZYZNANIE JEDNORAZOWO ŚRODKÓW NA PODJĘCIE DZIAŁALNOŚCI GOSPODARCZEJ ZE ŚRODKÓW EUROPEJSKIEGO FUNDUSZU SPOŁECZNEGO w ramach projektu pn. „Aktywizacja zawodowa osób",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-11-26",
+   "nabor_do": "2026-11-30",
+   "tryb": "terminowy",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [
+    "EFS+",
+    "FP"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "https://kepno.praca.gov.pl/-/nabor-wnioskow-o-przyznanie-jednorazowo-srodkow-na-podjecie-dzialalnosci-gospodarczej-ze-srodkow-europejskiego-funduszu-spolecznego-1",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "trwa",
+   "dni_do_konca": 3
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Ogłoszenie o naborze wniosków w sprawie przyznania jednorazowo środków na podjęcie działalności gospodarczej - ostatnie wolne miejsce",
+   "url": "https://kamiennagora.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/ncxEicTXv58N/content/ogloszenie-o-naborze-wnioskow-w-sprawie-przyznania-jednorazowo-srodkow-na-podjecie-dzialalnosci-gospodarczej-skopiuj-1-?p_r_p_assetEntryId=71251322",
+   "data_publikacji": "2026-11-25",
+   "pup_id": "kamiennagora",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Kamiennej Górze",
+   "wojewodztwo": "dolnośląskie",
+   "tresc": "Szanowni Państwo, Powiatowy Urząd Pracy w Kamiennej Górze zaprasza do złożenia wniosku w sprawie przyznania jednorazowo środków na podjęcie działalności gospodarczej. Nabór skierowany jest do osób bezrobotnych z niskimi kwalifikacjami zawodowymi (nieposiadających świadectwa dojrzałości) lub bezrobotnych bez kwalifikacji zawodowych. Maksymalna kwota, o jaką można wnioskować - do 28.000 zł. Liczba dostępnych miejsc: 1 - OSTATNIE MIEJSCE Termin składnia wniosków: do 01.12.2026r. Szczegółowe informacje można uzyskać pod numerem 756456262 Załączniki Zasady dotacji 2026.pdf 669 KB Wniosek o dotację 2026 (2).pdf 1029 KB Wniosek o dotację 2026.doc 288 KB Formularz informacji przedstawianych przy ubieganiu się o pomoc de minimis (12).pdf 923 KB",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "",
+   "nabor_do": "2026-12-01",
+   "tryb": "terminowy",
+   "kwota_max_zl": 28000,
+   "kwota_opis": "do 28 000 zł",
+   "zrodla_finansowania": [],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "kamiennagora.praca.gov.pl#71251322",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "trwa",
+   "dni_do_konca": 4
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Nabór wniosków o przyznanie dofinansowania podjęcia działalności gospodarczej w ramach środków EFS+",
+   "url": "https://zagan.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-o-przyznanie-dofinansowania-podjecia-dzialalnosci-gospodarczej-w-ramach-srodkow-efs-1?p_r_p_assetEntryId=71213622",
+   "data_publikacji": "2026-11-24",
+   "pup_id": "zagan",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Żaganiu",
+   "wojewodztwo": "lubuskie",
+   "tresc": "Powiatowy Urząd Pracy w Żaganiu ogłasza nabór wniosków o dofinansowanie podjęcia działalności gospodarczej dla osoby bezrobotnej w ramach środków EFS+ projektu",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [
+    "EFS+"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "zagan.praca.gov.pl#71213622",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "do weryfikacji (brak dat)",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Wznowienie naboru wniosków o przyznanie dofinansowania na podjęcie działalności gospodarczej ze środków Funduszu Pracy",
+   "url": "https://sochaczew.praca.gov.pl/-/wznowienie-naboru-wnioskow-o-przyznanie-dofinansowania-na-podjecie-dzialalnosci-gospodarczej-ze-srodkow-funduszu-pracy",
+   "data_publikacji": "2026-11-24",
+   "pup_id": "sochaczew",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Sochaczewie",
+   "wojewodztwo": "mazowieckie",
+   "tresc": "Powiatowy Urząd Pracy w Sochaczewie informuje, że od dnia 25.11.2026 r., wznawia nabór wniosków o przyznanie dofinansowania na podjęcie działalności gospodarczej ze środków",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-11-25",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [
+    "FP"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "https://sochaczew.praca.gov.pl/-/wznowienie-naboru-wnioskow-o-przyznanie-dofinansowania-na-podjecie-dzialalnosci-gospodarczej-ze-srodkow-funduszu-pracy",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "do weryfikacji (brak dat)",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Informacja o wstrzymaniu przyjmowania wniosków o przyznanie środków na podjęcie działalności gospodarczej.",
+   "url": "https://sanok.praca.gov.pl/-/informacja-o-wstrzymaniu-przyjmowania-wnioskow-o-przyznanie-srodkow-na-podjecie-dzialalnosci-gospodarczej.",
+   "data_publikacji": "2026-11-24",
+   "pup_id": "sanok",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Sanoku",
+   "wojewodztwo": "podkarpackie",
+   "tresc": "Powiatowy Urząd Pracy w Sanoku informuje, że od dnia 25 listopada 2026r. wstrzymuje przyjmowanie wniosków o przyznanie jednorazowo środków na podjęcie",
+   "url_urzedu": "",
+   "kategoria": "zakonczenie_naboru",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-11-25",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "https://sanok.praca.gov.pl/-/informacja-o-wstrzymaniu-przyjmowania-wnioskow-o-przyznanie-srodkow-na-podjecie-dzialalnosci-gospodarczej.",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Zakończenie naboru wniosków o dofinansowanie podjęcia działalności gospodarczej - Fundusz Pracy",
+   "url": "https://mupplock.praca.gov.pl/-/zakonczenie-naboru-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-fundusz-pracy",
+   "data_publikacji": "2026-11-24",
+   "pup_id": "mupplock",
+   "pup_nazwa": "Miejski Urząd Pracy w Płocku",
+   "wojewodztwo": "mazowieckie",
+   "tresc": "Miejski Urząd Pracy w Płocku informuje, że w dniu 25 listopada 2026 r. o godz. 15:00 zostanie zakończony nabór wniosków o dofinansowanie podjęcia działalności gospodarczej ze",
+   "url_urzedu": "",
+   "kategoria": "zakonczenie_naboru",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-11-25",
+   "nabor_do": "2026-11-25",
+   "tryb": "terminowy",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [
+    "FP"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "https://mupplock.praca.gov.pl/-/zakonczenie-naboru-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-fundusz-pracy",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
+   "dni_do_konca": -2
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Lista rankingowa wniosków",
+   "url": "https://lidzbarkwarminski.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/lista-rankingowa-wnioskow-12?p_r_p_assetEntryId=71221082",
+   "data_publikacji": "2026-11-24",
+   "pup_id": "lidzbarkwarminski",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Lidzbarku Warmińskim",
+   "wojewodztwo": "warmińsko-mazurskie",
+   "tresc": "W dniu dzisiejszym opublikowano listę rankingową wniosków o przyznanie jednorazowo środków o przyznanie środków Krajowego Funduszu Szkoleniowego (KFS) na finansowanie kosztów",
+   "url_urzedu": "",
+   "kategoria": "zakonczenie_naboru",
+   "pewnosc": "średnia",
+   "nabor_od": "",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "lidzbarkwarminski.praca.gov.pl#71221082",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Nabór wniosków o przyznanie jednorazowych środków na podjęcie działalności gospodarczej",
+   "url": "https://kartuzy.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-o-przyznanie-jednorazowych-srodkow-na-podjecie-dzialalnosci-gospodarczej?p_r_p_assetEntryId=71210246",
+   "data_publikacji": "2026-11-24",
+   "pup_id": "kartuzy",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Kartuzach",
+   "wojewodztwo": "pomorskie",
+   "tresc": "Przypominamy o trwającym naborze wniosków o przyznanie jednorazowych środków na podjęcie działalności gospodarczej! Informujemy, że od dnia 16.11.2026 r. trwa",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-11-16",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "kartuzy.praca.gov.pl#71210246",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "do weryfikacji (brak dat)",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Jednorazowe środki na podjęcie działalności gospodarczej z FP (z niskimi kwalifikacjami) - nabór wniosków",
+   "url": "https://swidnica.praca.gov.pl/-/jednorazowe-srodki-na-podjecie-dzialalnosci-gospodarczej-z-fp-nabor-wnioskow-2",
+   "data_publikacji": "2026-11-23",
+   "pup_id": "swidnica",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Świdnicy",
+   "wojewodztwo": "dolnośląskie",
+   "tresc": "Powiatowy Urząd Pracy w Świdnicy z dniem 23.11.2026 r. zaprasza osoby bezrobotne do składania wniosków o dofinansowanie podjęcia działalności",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-11-23",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [
+    "FP"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "2026-11-25",
+   "klucz": "https://swidnica.praca.gov.pl/-/jednorazowe-srodki-na-podjecie-dzialalnosci-gospodarczej-z-fp-nabor-wnioskow-2",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Jednorazowe środki na podjęcie działalności gospodarczej z FP - nabór wniosków",
+   "url": "https://swidnica.praca.gov.pl/-/jednorazowe-srodki-na-podjecie-dzialalnosci-gospodarczej-z-fp-nabor-wnioskow-1",
+   "data_publikacji": "2026-11-23",
+   "pup_id": "swidnica",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Świdnicy",
+   "wojewodztwo": "dolnośląskie",
+   "tresc": "Powiatowy Urząd Pracy w Świdnicy z dniem 23.11.2026 r. zaprasza osoby bezrobotne do składania wniosków o dofinansowanie podjęcia działalności gospodarczej w",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-11-23",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [
+    "FP"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "2026-11-25",
+   "klucz": "https://swidnica.praca.gov.pl/-/jednorazowe-srodki-na-podjecie-dzialalnosci-gospodarczej-z-fp-nabor-wnioskow-1",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Jednorazowe środki na podjęcie działalności gospodarczej z FEDS - nabór wniosków",
+   "url": "https://swidnica.praca.gov.pl/-/jednorazowe-srodki-na-podjecie-dzialalnosci-gospodarczej-z-feds-nabor-wnioskow-1",
+   "data_publikacji": "2026-11-23",
+   "pup_id": "swidnica",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Świdnicy",
+   "wojewodztwo": "dolnośląskie",
+   "tresc": "W związku z realizacją projektu niekonkurencyjnego „Kierunek aktywizacja III” Powiatowy Urząd Pracy w Świdnicy z dniem 23.11.2026 r. zaprasza osoby młode w",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-11-23",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [
+    "EFS+"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "2026-11-25",
+   "klucz": "https://swidnica.praca.gov.pl/-/jednorazowe-srodki-na-podjecie-dzialalnosci-gospodarczej-z-feds-nabor-wnioskow-1",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Nabór wniosków o przyznanie środków na podjęcie działalności gospodarczej",
+   "url": "https://poznan.praca.gov.pl/strona-glowna/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-o-przyznanie-srodkow-na-podjecie-dzialalnosci-gospodarczej-2?p_r_p_assetEntryId=71156410",
+   "data_publikacji": "2026-11-23",
+   "pup_id": "poznan",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Poznaniu",
+   "wojewodztwo": "wielkopolskie",
+   "tresc": "KOMUNIKAT Powiatowy Urząd Pracy w Poznaniu informuje, że od dnia 23.11.2026r. od momentu ukazania się niniejszego komunikatu przystępuje do naboru wniosków o dofinansowanie podjęcia działalności gospodarczej. Nabór dotyczy realizacji środków krajowych Funduszu Pracy i wynika z niepełnego zaangażowania środków z",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-11-23",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [
+    "FP"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "poznan.praca.gov.pl#71156410",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "do weryfikacji (brak dat)",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Ogłoszenie o piątym naborze o przyznanie jednorazowych środków na założenie działalności gospodarczej",
+   "url": "https://police.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/ogloszenie-o-piatym-naborze-o-przyznanie-jednorazowych-srodkow-na-zalozenie-dzialalnosci-gospodarczej?p_r_p_assetEntryId=71190469",
+   "data_publikacji": "2026-11-23",
+   "pup_id": "police",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Policach",
+   "wojewodztwo": "zachodniopomorskie",
+   "tresc": "Powiatowy Urząd Pracy w Policach ogłasza piąty nabór wniosków o przyznanie jednorazowych środków na założenie działalności gospodarczej. Nabór będzie realizowany w",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "police.praca.gov.pl#71190469",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "do weryfikacji (brak dat)",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Nabór wniosków o przyznanie jednorazowo środków na podjęcie działalności gospodarczej w ramach realizowanego ze środków rezerwy Funduszu Pracy „Programu rezerwy Funduszu Pracy na finansowanie kosztów realizacji form pomocy bez EFS +”.",
+   "url": "https://leczna.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-o-przyznanie-jednorazowo-srodkow-na-podjecie-dzialalnosci-gospodarczej-w-ramach-realizowanego-ze-srodkow-rezerwy-funduszu-pracy-programu-rezerwy-funduszu-pracy-na-finansowanie-kosztow-realizacji-form-pomocy-bez-efs-.?p_r_p_assetEntryId=71192350",
+   "data_publikacji": "2026-11-23",
+   "pup_id": "leczna",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Łęcznej",
+   "wojewodztwo": "lubelskie",
+   "tresc": "Powiatowy Urząd Pracy w Łęcznej informuje, że od 24.11.2026 r. od godz. 7:00 do odwołania prowadzi nabór wniosków o przyznanie jednorazowo środków na",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "",
+   "nabor_do": "",
+   "tryb": "ciągły",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [
+    "FP"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "leczna.praca.gov.pl#71192350",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "trwa (do wyczerpania środków)",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Nabór wniosków o przyznanie jednorazowo środków na podjęcie działalności gospodarczej w ramach projektu, pt. „Aktywizacja zawodowa osób bezrobotnych w powiecie łęczyńskim (IV)” realizowanego z programu Fundusze Europejskie dla Lubelskiego współfinansowanego ze środków Europejskiego Funduszu Społecznego Plus",
+   "url": "https://leczna.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-o-przyznanie-jednorazowo-srodkow-na-podjecie-dzialalnosci-gospodarczej-w-ramach-projektu-pt.-aktywizacja-zawodowa-osob-bezrobotnych-w-powiecie-leczynskim-iv-realizowanego-z-programu-fundusze-europejskie-dla-lubelskiego-wspolfinansowanego-ze?p_r_p_assetEntryId=71192220",
+   "data_publikacji": "2026-11-23",
+   "pup_id": "leczna",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Łęcznej",
+   "wojewodztwo": "lubelskie",
+   "tresc": "Powiatowy Urząd Pracy w Łęcznej informuje, że od 24.11.2026 r. od godz. 7:00 do odwołania prowadzi nabór wniosków o przyznanie jednorazowo środków na",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "",
+   "nabor_do": "",
+   "tryb": "ciągły",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [
+    "EFS+"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "leczna.praca.gov.pl#71192220",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "trwa (do wyczerpania środków)",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Bon na zasiedlenie - Nowa praca lub własna firma poza miejscem zamieszkania? Zdobądź 5 000 zł na start!",
+   "url": "https://gorlice.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/bon-na-zasiedlenie-nowa-praca-lub-wlasna-firma-poza-miejscem-zamieszkania-zdobadz-5-000-zl-na-start-?p_r_p_assetEntryId=71191480",
+   "data_publikacji": "2026-11-23",
+   "pup_id": "gorlice",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Gorlicach",
+   "wojewodztwo": "małopolskie",
+   "tresc": "Powiatowy Urząd Pracy w Gorlicach przypomina o trwającym naborze wniosków o bon na zasiedlenie. Jeśli planujesz przeprowadzkę w związku z podjęciem zatrudnienia, innej pracy",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": 5000,
+   "kwota_opis": "do 5 000 zł",
+   "zrodla_finansowania": [],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "gorlice.praca.gov.pl#71191480",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "do weryfikacji (brak dat)",
+   "dni_do_konca": null
+  },
   {
    "zrodlo": "pup",
    "tytul": "Wstrzymanie nabór wniosków o przyznanie jednorazowo środków na podjęcie działalności gospodarczej przez osoby z niepełnosprawnością",
@@ -33,7 +1236,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-21T14:33:50+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -65,7 +1268,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-21T14:33:50+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "do weryfikacji (brak dat)",
    "dni_do_konca": null
   },
@@ -99,7 +1302,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-21T14:33:50+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -131,9 +1334,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-21T14:33:50+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -2
+   "dni_do_konca": -7
   },
   {
    "zrodlo": "pup",
@@ -161,7 +1364,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-21T14:33:50+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "do weryfikacji (brak dat)",
    "dni_do_konca": null
   },
@@ -193,7 +1396,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-21T14:33:50+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -223,7 +1426,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "trwa (do wyczerpania środków)",
    "dni_do_konca": null
   },
@@ -255,7 +1458,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "do weryfikacji (brak dat)",
    "dni_do_konca": null
   },
@@ -289,9 +1492,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -107
+   "dni_do_konca": -112
   },
   {
    "zrodlo": "pup",
@@ -321,9 +1524,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
-   "status": "zapowiedziany",
-   "dni_do_konca": 2
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
+   "dni_do_konca": -3
   },
   {
    "zrodlo": "pup",
@@ -355,9 +1558,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zapowiedziany",
-   "dni_do_konca": 10
+   "dni_do_konca": 5
   },
   {
    "zrodlo": "pup",
@@ -424,9 +1627,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -2
+   "dni_do_konca": -7
   },
   {
    "zrodlo": "pup",
@@ -460,7 +1663,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "trwa (do wyczerpania środków)",
    "dni_do_konca": null
   },
@@ -490,7 +1693,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -524,7 +1727,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "do weryfikacji (brak dat)",
    "dni_do_konca": null
   },
@@ -556,9 +1759,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
-   "status": "zapowiedziany",
-   "dni_do_konca": 5
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "trwa",
+   "dni_do_konca": 0
   },
   {
    "zrodlo": "pup",
@@ -588,9 +1791,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -4
+   "dni_do_konca": -9
   },
   {
    "zrodlo": "pup",
@@ -622,9 +1825,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
-   "status": "zapowiedziany",
-   "dni_do_konca": 1
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
+   "dni_do_konca": -4
   },
   {
    "zrodlo": "pup",
@@ -652,7 +1855,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "do weryfikacji (brak dat)",
    "dni_do_konca": null
   },
@@ -689,9 +1892,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -4
+   "dni_do_konca": -9
   },
   {
    "zrodlo": "pup",
@@ -721,9 +1924,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -4
+   "dni_do_konca": -9
   },
   {
    "zrodlo": "pup",
@@ -754,7 +1957,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "do weryfikacji (brak dat)",
    "dni_do_konca": null
   },
@@ -784,9 +1987,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -20
+   "dni_do_konca": -25
   },
   {
    "zrodlo": "pup",
@@ -816,9 +2019,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -4
+   "dni_do_konca": -9
   },
   {
    "zrodlo": "pup",
@@ -851,9 +2054,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
-   "status": "trwa",
-   "dni_do_konca": 3
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
+   "dni_do_konca": -2
   },
   {
    "zrodlo": "pup",
@@ -887,7 +2090,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -924,7 +2127,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -959,9 +2162,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
-   "status": "zapowiedziany",
-   "dni_do_konca": 3
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
+   "dni_do_konca": -2
   },
   {
    "zrodlo": "pup",
@@ -991,9 +2194,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -6
+   "dni_do_konca": -11
   },
   {
    "zrodlo": "pup",
@@ -1027,7 +2230,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -1057,8 +2260,8 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
-   "status": "do weryfikacji (brak dat)",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
   {
@@ -1094,7 +2297,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -1129,7 +2332,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -1164,7 +2367,7 @@
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
    "ostatni_raz": "2026-11-21T14:33:50+00:00",
-   "status": "do weryfikacji (brak dat)",
+   "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
   {
@@ -1196,9 +2399,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
-   "status": "zapowiedziany",
-   "dni_do_konca": 8
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "trwa",
+   "dni_do_konca": 3
   },
   {
    "zrodlo": "pup",
@@ -1226,8 +2429,40 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
-   "status": "do weryfikacji (brak dat)",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "prawdopodobnie nieaktualny",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Zamknięcie II konkursu wniosków: Środki na podjęcie działalności gospodarczej dla osób bezrobotnych - FP 2026",
+   "url": "https://gryfino.praca.gov.pl/-/ii-konkurs-wnioskow-srodki-na-podjecie-dzialalnosci-gospodarczej-dla-osob-bezrobotnych-fp-2026",
+   "data_publikacji": "2026-11-16",
+   "pup_id": "gryfino",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Gryfinie",
+   "wojewodztwo": "zachodniopomorskie",
+   "tresc": "&imagePreview=1 Powiatowy Urząd Pracy w Gryfinie ogłasza ZAMKNIĘCIE z dniem 16.11.2026 r. (godz. 15:30) II KONKURSU",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-11-16",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [
+    "FP"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "https://gryfino.praca.gov.pl/-/ii-konkurs-wnioskow-srodki-na-podjecie-dzialalnosci-gospodarczej-dla-osob-bezrobotnych-fp-2026",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-11-27T14:56:59+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
   {
@@ -1264,9 +2499,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -5
+   "dni_do_konca": -10
   },
   {
    "zrodlo": "pup",
@@ -1294,9 +2529,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -2
+   "dni_do_konca": -7
   },
   {
    "zrodlo": "pup",
@@ -1330,9 +2565,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "trwa",
-   "dni_do_konca": 5
+   "dni_do_konca": 0
   },
   {
    "zrodlo": "pup",
@@ -1364,7 +2599,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -1396,7 +2631,7 @@
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
    "ostatni_raz": "2026-11-17T14:18:10+00:00",
    "status": "zakończony",
-   "dni_do_konca": -2
+   "dni_do_konca": -7
   },
   {
    "zrodlo": "pup",
@@ -1428,8 +2663,8 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
-   "status": "do weryfikacji (brak dat)",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
    "dni_do_konca": null
   },
   {
@@ -1458,8 +2693,8 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
-   "status": "do weryfikacji (brak dat)",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
   {
@@ -1489,9 +2724,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
-   "status": "zapowiedziany",
-   "dni_do_konca": 5
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "trwa",
+   "dni_do_konca": 0
   },
   {
    "zrodlo": "pup",
@@ -1525,7 +2760,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "trwa (do wyczerpania środków)",
    "dni_do_konca": null
   },
@@ -1560,9 +2795,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -4
+   "dni_do_konca": -9
   },
   {
    "zrodlo": "pup",
@@ -1593,8 +2828,8 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
-   "status": "do weryfikacji (brak dat)",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
   {
@@ -1626,8 +2861,8 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
-   "status": "do weryfikacji (brak dat)",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
   {
@@ -1658,7 +2893,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -1697,7 +2932,7 @@
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -2
+   "dni_do_konca": -7
   },
   {
    "zrodlo": "pup",
@@ -1727,9 +2962,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -10
+   "dni_do_konca": -15
   },
   {
    "zrodlo": "pup",
@@ -1759,9 +2994,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -9
+   "dni_do_konca": -14
   },
   {
    "zrodlo": "pup",
@@ -1791,7 +3026,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -1821,7 +3056,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -1854,9 +3089,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": 8
+   "dni_do_konca": 3
   },
   {
    "zrodlo": "pup",
@@ -1888,9 +3123,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -4
+   "dni_do_konca": -9
   },
   {
    "zrodlo": "pup",
@@ -1918,9 +3153,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
-   "status": "trwa",
-   "dni_do_konca": 0
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
+   "dni_do_konca": -5
   },
   {
    "zrodlo": "pup",
@@ -1952,7 +3187,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -1987,7 +3222,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "trwa (do wyczerpania środków)",
    "dni_do_konca": null
   },
@@ -2022,7 +3257,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -2054,7 +3289,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -2087,9 +3322,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -2
+   "dni_do_konca": -7
   },
   {
    "zrodlo": "pup",
@@ -2117,7 +3352,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -2147,9 +3382,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -3
+   "dni_do_konca": -8
   },
   {
    "zrodlo": "pup",
@@ -2186,9 +3421,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -10
+   "dni_do_konca": -15
   },
   {
    "zrodlo": "pup",
@@ -2223,9 +3458,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -9
+   "dni_do_konca": -14
   },
   {
    "zrodlo": "pup",
@@ -2255,7 +3490,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -2287,7 +3522,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -2347,9 +3582,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-06T14:10:42+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -9
+   "dni_do_konca": -14
   },
   {
    "zrodlo": "pup",
@@ -2379,9 +3614,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-06T14:10:42+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -34
+   "dni_do_konca": -39
   },
   {
    "zrodlo": "pup",
@@ -2409,7 +3644,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-06T14:10:42+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -2441,9 +3676,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-06T14:10:42+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -9
+   "dni_do_konca": -14
   },
   {
    "zrodlo": "pup",
@@ -2475,7 +3710,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-06T14:10:42+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -2507,7 +3742,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-05T14:31:28+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -2539,7 +3774,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-05T14:31:28+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -2569,9 +3804,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-05T14:31:28+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -12
+   "dni_do_konca": -17
   },
   {
    "zrodlo": "pup",
@@ -2607,9 +3842,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-05T14:31:28+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -10
+   "dni_do_konca": -15
   },
   {
    "zrodlo": "pup",
@@ -2641,7 +3876,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-05T14:31:28+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -2681,7 +3916,7 @@
    "pierwszy_raz": "2026-11-04T14:23:29+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -4
+   "dni_do_konca": -9
   },
   {
    "zrodlo": "pup",
@@ -2711,9 +3946,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-04T14:23:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -90
+   "dni_do_konca": -95
   },
   {
    "zrodlo": "pup",
@@ -2749,9 +3984,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-11-04T14:23:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -97
+   "dni_do_konca": -102
   },
   {
    "zrodlo": "pup",
@@ -2779,9 +4014,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-05T14:31:28+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -18
+   "dni_do_konca": -23
   },
   {
    "zrodlo": "pup",
@@ -2811,9 +4046,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-04T14:23:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -9
+   "dni_do_konca": -14
   },
   {
    "zrodlo": "pup",
@@ -2841,9 +4076,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-04T14:23:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -9
+   "dni_do_konca": -14
   },
   {
    "zrodlo": "zielonalinia",
@@ -2883,7 +4118,7 @@
    "pierwszy_raz": "2026-11-04T14:23:29+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -10
+   "dni_do_konca": -15
   },
   {
    "zrodlo": "pup",
@@ -2913,9 +4148,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-04T14:23:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -16
+   "dni_do_konca": -21
   },
   {
    "zrodlo": "pup",
@@ -2945,9 +4180,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -12
+   "dni_do_konca": -17
   },
   {
    "zrodlo": "pup",
@@ -2983,9 +4218,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-04T14:23:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -12
+   "dni_do_konca": -17
   },
   {
    "zrodlo": "zielonalinia",
@@ -3015,7 +4250,7 @@
    "pierwszy_raz": "2026-11-04T14:23:29+00:00",
    "ostatni_raz": "2026-11-13T14:28:48+00:00",
    "status": "zakończony",
-   "dni_do_konca": -12
+   "dni_do_konca": -17
   },
   {
    "zrodlo": "pup",
@@ -3047,9 +4282,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-05T14:31:28+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -24
+   "dni_do_konca": -29
   },
   {
    "zrodlo": "pup",
@@ -3080,9 +4315,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-04T14:23:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -9
+   "dni_do_konca": -14
   },
   {
    "zrodlo": "zielonalinia",
@@ -3119,9 +4354,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -12
+   "dni_do_konca": -17
   },
   {
    "zrodlo": "pup",
@@ -3153,9 +4388,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -5
+   "dni_do_konca": -10
   },
   {
    "zrodlo": "pup",
@@ -3187,9 +4422,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -16
+   "dni_do_konca": -21
   },
   {
    "zrodlo": "pup",
@@ -3213,14 +4448,14 @@
    ],
    "liczba_miejsc": null,
    "grupy_docelowe": [],
-   "wstrzymany": "",
+   "wstrzymany": "2026-11-25",
    "klucz": "https://sanok.praca.gov.pl/-/informacja-o-wznowieniu-przyjmowania-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej.-1",
    "zrodla": [
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
-   "status": "prawdopodobnie nieaktualny",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
+   "status": "zakończony",
    "dni_do_konca": null
   },
   {
@@ -3282,7 +4517,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -3319,9 +4554,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -3
+   "dni_do_konca": -8
   },
   {
    "zrodlo": "pup",
@@ -3352,7 +4587,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -3419,9 +4654,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -25
+   "dni_do_konca": -30
   },
   {
    "zrodlo": "pup",
@@ -3451,7 +4686,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -3487,7 +4722,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -5
+   "dni_do_konca": -10
   },
   {
    "zrodlo": "pup",
@@ -3520,7 +4755,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -3552,7 +4787,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -3590,9 +4825,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -18
+   "dni_do_konca": -23
   },
   {
    "zrodlo": "pup",
@@ -3654,9 +4889,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -10
+   "dni_do_konca": -15
   },
   {
    "zrodlo": "pup",
@@ -3692,7 +4927,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-11-10T14:46:54+00:00",
    "status": "zakończony",
-   "dni_do_konca": -12
+   "dni_do_konca": -17
   },
   {
    "zrodlo": "pup",
@@ -3722,9 +4957,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -30
+   "dni_do_konca": -35
   },
   {
    "zrodlo": "pup",
@@ -3754,9 +4989,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -51
+   "dni_do_konca": -56
   },
   {
    "zrodlo": "zielonalinia",
@@ -3786,7 +5021,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-11-03T14:03:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -16
+   "dni_do_konca": -21
   },
   {
    "zrodlo": "pup",
@@ -3814,7 +5049,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -3848,7 +5083,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -3881,9 +5116,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -2
+   "dni_do_konca": -7
   },
   {
    "zrodlo": "pup",
@@ -3917,7 +5152,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -12
+   "dni_do_konca": -17
   },
   {
    "zrodlo": "pup",
@@ -3948,9 +5183,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -20
+   "dni_do_konca": -25
   },
   {
    "zrodlo": "pup",
@@ -3979,9 +5214,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -13
+   "dni_do_konca": -18
   },
   {
    "zrodlo": "pup",
@@ -4013,7 +5248,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -4078,7 +5313,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -4110,7 +5345,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -4140,7 +5375,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -4172,9 +5407,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -20
+   "dni_do_konca": -25
   },
   {
    "zrodlo": "pup",
@@ -4206,9 +5441,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -41
+   "dni_do_konca": -46
   },
   {
    "zrodlo": "pup",
@@ -4269,9 +5504,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -23
+   "dni_do_konca": -28
   },
   {
    "zrodlo": "pup",
@@ -4299,9 +5534,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -2
+   "dni_do_konca": -7
   },
   {
    "zrodlo": "pup",
@@ -4331,7 +5566,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -4361,7 +5596,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -4393,7 +5628,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -4423,7 +5658,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -4488,9 +5723,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -23
+   "dni_do_konca": -28
   },
   {
    "zrodlo": "zielonalinia",
@@ -4521,7 +5756,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-11-11T14:08:15+00:00",
    "status": "zakończony",
-   "dni_do_konca": -16
+   "dni_do_konca": -21
   },
   {
    "zrodlo": "pup",
@@ -4551,7 +5786,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -4581,7 +5816,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -4613,9 +5848,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -23
+   "dni_do_konca": -28
   },
   {
    "zrodlo": "pup",
@@ -4645,7 +5880,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -4675,7 +5910,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -4707,7 +5942,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-11-17T14:18:10+00:00",
    "status": "zakończony",
-   "dni_do_konca": -23
+   "dni_do_konca": -28
   },
   {
    "zrodlo": "pup",
@@ -4769,7 +6004,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -4831,7 +6066,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-11-13T14:28:48+00:00",
    "status": "zakończony",
-   "dni_do_konca": -30
+   "dni_do_konca": -35
   },
   {
    "zrodlo": "pup",
@@ -4861,9 +6096,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -25
+   "dni_do_konca": -30
   },
   {
    "zrodlo": "pup",
@@ -4891,7 +6126,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -4921,9 +6156,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -16
+   "dni_do_konca": -21
   },
   {
    "zrodlo": "zielonalinia",
@@ -4952,9 +6187,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -23
+   "dni_do_konca": -28
   },
   {
    "zrodlo": "pup",
@@ -5046,7 +6281,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -5078,7 +6313,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -5110,7 +6345,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -31
+   "dni_do_konca": -36
   },
   {
    "zrodlo": "pup",
@@ -5140,9 +6375,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -25
+   "dni_do_konca": -30
   },
   {
    "zrodlo": "pup",
@@ -5202,7 +6437,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -5266,7 +6501,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -5296,7 +6531,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -5328,7 +6563,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -23
+   "dni_do_konca": -28
   },
   {
    "zrodlo": "pup",
@@ -5356,7 +6591,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -5386,7 +6621,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -5420,7 +6655,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -5452,7 +6687,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -5492,9 +6727,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -25
+   "dni_do_konca": -30
   },
   {
    "zrodlo": "pup",
@@ -5522,7 +6757,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -5554,7 +6789,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -5593,7 +6828,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -30
+   "dni_do_konca": -35
   },
   {
    "zrodlo": "pup",
@@ -5624,9 +6859,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -24
+   "dni_do_konca": -29
   },
   {
    "zrodlo": "pup",
@@ -5656,9 +6891,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -5
+   "dni_do_konca": -10
   },
   {
    "zrodlo": "zielonalinia",
@@ -5691,7 +6926,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-06T14:10:42+00:00",
    "status": "zakończony",
-   "dni_do_konca": -34
+   "dni_do_konca": -39
   },
   {
    "zrodlo": "pup",
@@ -5721,9 +6956,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -23
+   "dni_do_konca": -28
   },
   {
    "zrodlo": "pup",
@@ -5755,7 +6990,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-05T14:31:28+00:00",
    "status": "trwa",
-   "dni_do_konca": 136
+   "dni_do_konca": 131
   },
   {
    "zrodlo": "pup",
@@ -5789,7 +7024,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -32
+   "dni_do_konca": -37
   },
   {
    "zrodlo": "pup",
@@ -5819,7 +7054,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -5858,7 +7093,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-06T14:10:42+00:00",
    "status": "zakończony",
-   "dni_do_konca": -37
+   "dni_do_konca": -42
   },
   {
    "zrodlo": "pup",
@@ -5921,7 +7156,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -5957,7 +7192,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -22
+   "dni_do_konca": -27
   },
   {
    "zrodlo": "pup",
@@ -5991,7 +7226,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -34
+   "dni_do_konca": -39
   },
   {
    "zrodlo": "pup",
@@ -6025,7 +7260,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-03T14:03:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -27
+   "dni_do_konca": -32
   },
   {
    "zrodlo": "pup",
@@ -6059,7 +7294,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-13T14:28:48+00:00",
    "status": "zakończony",
-   "dni_do_konca": -37
+   "dni_do_konca": -42
   },
   {
    "zrodlo": "zielonalinia",
@@ -6092,7 +7327,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -23
+   "dni_do_konca": -28
   },
   {
    "zrodlo": "pup",
@@ -6156,7 +7391,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -33
+   "dni_do_konca": -38
   },
   {
    "zrodlo": "pup",
@@ -6184,7 +7419,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -6217,7 +7452,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -6247,7 +7482,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -6277,7 +7512,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -6310,9 +7545,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -33
+   "dni_do_konca": -38
   },
   {
    "zrodlo": "pup",
@@ -6342,7 +7577,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -6376,7 +7611,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -60
+   "dni_do_konca": -65
   },
   {
    "zrodlo": "pup",
@@ -6408,9 +7643,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -39
+   "dni_do_konca": -44
   },
   {
    "zrodlo": "pup",
@@ -6435,14 +7670,14 @@
    ],
    "liczba_miejsc": null,
    "grupy_docelowe": [],
-   "wstrzymany": "",
+   "wstrzymany": "2026-11-27",
    "klucz": "krasnystaw.praca.gov.pl#69783131",
    "zrodla": [
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-11-19T14:20:49+00:00",
-   "status": "prawdopodobnie nieaktualny",
+   "status": "zakończony",
    "dni_do_konca": null
   },
   {
@@ -6471,9 +7706,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -37
+   "dni_do_konca": -42
   },
   {
    "zrodlo": "zielonalinia",
@@ -6596,9 +7831,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -30
+   "dni_do_konca": -35
   },
   {
    "zrodlo": "pup",
@@ -6660,7 +7895,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -6694,9 +7929,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -25
+   "dni_do_konca": -30
   },
   {
    "zrodlo": "pup",
@@ -6724,9 +7959,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -23
+   "dni_do_konca": -28
   },
   {
    "zrodlo": "pup",
@@ -6786,7 +8021,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -6816,7 +8051,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -6846,7 +8081,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -6914,7 +8149,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-19T14:20:49+00:00",
    "status": "zakończony",
-   "dni_do_konca": -41
+   "dni_do_konca": -46
   },
   {
    "zrodlo": "pup",
@@ -7013,7 +8248,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -37
+   "dni_do_konca": -42
   },
   {
    "zrodlo": "pup",
@@ -7043,7 +8278,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -7112,9 +8347,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -24
+   "dni_do_konca": -29
   },
   {
    "zrodlo": "pup",
@@ -7146,7 +8381,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "trwa",
-   "dni_do_konca": 136
+   "dni_do_konca": 131
   },
   {
    "zrodlo": "pup",
@@ -7174,9 +8409,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -37
+   "dni_do_konca": -42
   },
   {
    "zrodlo": "pup",
@@ -7206,7 +8441,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -7236,7 +8471,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -7268,7 +8503,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -7330,7 +8565,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -7360,9 +8595,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -39
+   "dni_do_konca": -44
   },
   {
    "zrodlo": "pup",
@@ -7461,7 +8696,7 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -7498,7 +8733,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-11-06T14:10:42+00:00",
    "status": "zakończony",
-   "dni_do_konca": -41
+   "dni_do_konca": -46
   },
   {
    "zrodlo": "pup",
@@ -7526,7 +8761,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -7586,9 +8821,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -37
+   "dni_do_konca": -42
   },
   {
    "zrodlo": "pup",
@@ -7684,7 +8919,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -39
+   "dni_do_konca": -44
   },
   {
    "zrodlo": "pup",
@@ -7716,9 +8951,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -31
+   "dni_do_konca": -36
   },
   {
    "zrodlo": "pup",
@@ -7752,7 +8987,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -74
+   "dni_do_konca": -79
   },
   {
    "zrodlo": "zielonalinia",
@@ -7787,7 +9022,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -44
+   "dni_do_konca": -49
   },
   {
    "zrodlo": "zielonalinia",
@@ -7823,7 +9058,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -38
+   "dni_do_konca": -43
   },
   {
    "zrodlo": "pup",
@@ -7913,7 +9148,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -7975,7 +9210,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -8035,7 +9270,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -8067,7 +9302,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -8099,9 +9334,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -44
+   "dni_do_konca": -49
   },
   {
    "zrodlo": "pup",
@@ -8132,9 +9367,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -37
+   "dni_do_konca": -42
   },
   {
    "zrodlo": "pup",
@@ -8167,9 +9402,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -34
+   "dni_do_konca": -39
   },
   {
    "zrodlo": "pup",
@@ -8199,9 +9434,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -51
+   "dni_do_konca": -56
   },
   {
    "zrodlo": "zielonalinia",
@@ -8234,7 +9469,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -39
+   "dni_do_konca": -44
   },
   {
    "zrodlo": "pup",
@@ -8330,7 +9565,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -8360,7 +9595,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -8390,7 +9625,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -8420,7 +9655,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -8451,9 +9686,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -46
+   "dni_do_konca": -51
   },
   {
    "zrodlo": "pup",
@@ -8521,7 +9756,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -46
+   "dni_do_konca": -51
   },
   {
    "zrodlo": "pup",
@@ -8583,7 +9818,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -46
+   "dni_do_konca": -51
   },
   {
    "zrodlo": "zielonalinia",
@@ -8612,9 +9847,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -53
+   "dni_do_konca": -58
   },
   {
    "zrodlo": "pup",
@@ -8644,7 +9879,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-06T14:10:42+00:00",
    "status": "zakończony",
-   "dni_do_konca": -54
+   "dni_do_konca": -59
   },
   {
    "zrodlo": "pup",
@@ -8674,7 +9909,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -81
+   "dni_do_konca": -86
   },
   {
    "zrodlo": "pup",
@@ -8702,7 +9937,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -8769,7 +10004,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -54
+   "dni_do_konca": -59
   },
   {
    "zrodlo": "pup",
@@ -8797,7 +10032,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -8829,7 +10064,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -8861,7 +10096,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -51
+   "dni_do_konca": -56
   },
   {
    "zrodlo": "pup",
@@ -8889,7 +10124,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -8950,7 +10185,7 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -8987,7 +10222,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -54
+   "dni_do_konca": -59
   },
   {
    "zrodlo": "pup",
@@ -9015,7 +10250,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -9049,7 +10284,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -52
+   "dni_do_konca": -57
   },
   {
    "zrodlo": "pup",
@@ -9109,7 +10344,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -9142,9 +10377,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -58
+   "dni_do_konca": -63
   },
   {
    "zrodlo": "pup",
@@ -9208,9 +10443,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -53
+   "dni_do_konca": -58
   },
   {
    "zrodlo": "pup",
@@ -9240,9 +10475,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -59
+   "dni_do_konca": -64
   },
   {
    "zrodlo": "pup",
@@ -9272,9 +10507,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -59
+   "dni_do_konca": -64
   },
   {
    "zrodlo": "pup",
@@ -9306,7 +10541,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -53
+   "dni_do_konca": -58
   },
   {
    "zrodlo": "pup",
@@ -9334,7 +10569,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -9396,7 +10631,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-11T14:08:15+00:00",
    "status": "zakończony",
-   "dni_do_konca": -48
+   "dni_do_konca": -53
   },
   {
    "zrodlo": "pup",
@@ -9424,7 +10659,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -9488,7 +10723,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -9520,7 +10755,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -9550,9 +10785,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -39
+   "dni_do_konca": -44
   },
   {
    "zrodlo": "pup",
@@ -9582,7 +10817,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -9646,7 +10881,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -9683,7 +10918,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -58
+   "dni_do_konca": -63
   },
   {
    "zrodlo": "pup",
@@ -9715,7 +10950,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-05T14:31:28+00:00",
    "status": "zakończony",
-   "dni_do_konca": -51
+   "dni_do_konca": -56
   },
   {
    "zrodlo": "pup",
@@ -9743,7 +10978,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -9773,9 +11008,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -53
+   "dni_do_konca": -58
   },
   {
    "zrodlo": "pup",
@@ -9839,7 +11074,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -58
+   "dni_do_konca": -63
   },
   {
    "zrodlo": "pup",
@@ -9869,7 +11104,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -9901,7 +11136,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -9933,7 +11168,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -62
+   "dni_do_konca": -67
   },
   {
    "zrodlo": "pup",
@@ -9963,7 +11198,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -9995,7 +11230,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -54
+   "dni_do_konca": -59
   },
   {
    "zrodlo": "pup",
@@ -10023,9 +11258,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -51
+   "dni_do_konca": -56
   },
   {
    "zrodlo": "pup",
@@ -10091,7 +11326,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -118
+   "dni_do_konca": -123
   },
   {
    "zrodlo": "zielonalinia",
@@ -10120,9 +11355,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -58
+   "dni_do_konca": -63
   },
   {
    "zrodlo": "pup",
@@ -10150,7 +11385,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -10214,7 +11449,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -10314,7 +11549,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -66
+   "dni_do_konca": -71
   },
   {
    "zrodlo": "pup",
@@ -10346,7 +11581,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -10376,7 +11611,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -10444,7 +11679,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -10476,7 +11711,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -10508,7 +11743,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -10540,7 +11775,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -10664,7 +11899,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -10694,7 +11929,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -10757,9 +11992,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -65
+   "dni_do_konca": -70
   },
   {
    "zrodlo": "pup",
@@ -10793,7 +12028,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -10855,7 +12090,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -10887,7 +12122,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -11015,7 +12250,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -11049,7 +12284,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -11117,7 +12352,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -51
+   "dni_do_konca": -56
   },
   {
    "zrodlo": "pup",
@@ -11147,7 +12382,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -11177,7 +12412,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -11237,7 +12472,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -11271,7 +12506,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -11365,7 +12600,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -11431,7 +12666,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -74
+   "dni_do_konca": -79
   },
   {
    "zrodlo": "pup",
@@ -11493,7 +12728,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -11690,7 +12925,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -53
+   "dni_do_konca": -58
   },
   {
    "zrodlo": "pup",
@@ -11754,7 +12989,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-19T14:20:49+00:00",
    "status": "zakończony",
-   "dni_do_konca": -74
+   "dni_do_konca": -79
   },
   {
    "zrodlo": "pup",
@@ -11782,9 +13017,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -65
+   "dni_do_konca": -70
   },
   {
    "zrodlo": "pup",
@@ -11845,9 +13080,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -65
+   "dni_do_konca": -70
   },
   {
    "zrodlo": "pup",
@@ -11877,7 +13112,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -11907,7 +13142,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -11976,7 +13211,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -76
+   "dni_do_konca": -81
   },
   {
    "zrodlo": "pup",
@@ -12008,7 +13243,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -73
+   "dni_do_konca": -78
   },
   {
    "zrodlo": "pup",
@@ -12066,7 +13301,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -12134,9 +13369,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -81
+   "dni_do_konca": -86
   },
   {
    "zrodlo": "pup",
@@ -12228,9 +13463,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -74
+   "dni_do_konca": -79
   },
   {
    "zrodlo": "pup",
@@ -12260,7 +13495,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -12292,7 +13527,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-13T14:28:48+00:00",
    "status": "zakończony",
-   "dni_do_konca": -81
+   "dni_do_konca": -86
   },
   {
    "zrodlo": "pup",
@@ -12322,7 +13557,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -12356,7 +13591,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -74
+   "dni_do_konca": -79
   },
   {
    "zrodlo": "pup",
@@ -12386,7 +13621,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -12418,9 +13653,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -81
+   "dni_do_konca": -86
   },
   {
    "zrodlo": "pup",
@@ -12448,7 +13683,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -12478,7 +13713,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -12538,7 +13773,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -12551,7 +13786,7 @@
    "pup_nazwa": "Powiatowy Urząd Pracy w Lwówku Śląskim",
    "wojewodztwo": "dolnośląskie",
    "tresc": "NABÓR WNIOSKÓW O PRZYZNANIE JEDNORAZOWYCH ŚRODKÓW NA PODJĘCIE DZIAŁALNOŚCI GOSPODARCZEJ DLA OSÓB BEZROBOTNYCH W WIEKU 18-29 LAT Termin składania wniosków od 07.09.2026 do 11.09.2026 r. Urząd dysponuje środkami finansowymi na 3 dofinansowania. Druki wniosków oraz zasady przyznawania środków na rok 2026 do pobrania na stronie internetowej Powiatowego Urzędu Pracy we Lwówku Śląskim: https://lwowekslaski.praca.gov.pl/-/7279610-dofinansowanie-podjecia-dzialalnosci-gospodarczej-dokumenty-do-pobrania Wsparcie finansowane będzie w ramach środków: Programu Funduszy Europejskich dla Dolnego Śląska 2021-2027 projektu „Aktywizacja osób pozostających bez pracy w powiecie lwóweckim III” współfinansowanego z Europejskiego Funduszu Społecznego Plus Informacja: na witrynie internetowej: https://lwowekslaski.praca.gov.pl/dla-bezrobotnych-i-poszukujacych-pracy/formy-wsparcia/dofinansowanie-podjecia-dzialalnosci-gospodarczej telefoniczna dotycząca jednorazowych środków na podjęcie działalności gospodarczej pod numerem: 75 782 42 24 do 26 wew. 259 #FunduszeEU #FunduszeEuropejskie UWAGA! Wnioski będą rozpatrywane w drodze konkursu – o kolejności realizacji wniosków nie decyduje data wpływu do urzędu. O pozytywnym zaopiniowaniu wniosku będzie decydowała ilość osiągniętych punktów. W przypadku gdy wnioski uzyskają taką samą ilość punktów, kryterium rozstrzygającym będzie spełnienie warunków określonych w art. 69 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia. Przypominamy, że przed złożeniem wniosku należy w rozmowie z doradcą ds. zatrudnienia zaplanować dofinansowanie na otwarcie własnej działalności gospodarczej w Indywidualnym Planie Działania.",
-   "url_urzedu": "https://lwowekslaski.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-o-przyznanie-jednorazowych-srodkow-na-podjecie-dzialalnosci-gospodarczej-dla-osob-bezrobotnych-w-wieku-18-29-lat?p_r_p_assetEntryId=68537689",
+   "url_urzedu": "https://lwowekslaski.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-o-przyznanie-jednorazowych-srodkow-na-podjecie-dzialalnosci-gospodarczej2?p_r_p_assetEntryId=68537761",
    "kategoria": "dotacja_dzialalnosc",
    "pewnosc": "wysoka",
    "nabor_od": "2026-09-07",
@@ -12573,9 +13808,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -72
+   "dni_do_konca": -77
   },
   {
    "zrodlo": "pup",
@@ -12637,7 +13872,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -81
+   "dni_do_konca": -86
   },
   {
    "zrodlo": "pup",
@@ -12668,9 +13903,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -86
+   "dni_do_konca": -91
   },
   {
    "zrodlo": "pup",
@@ -12728,7 +13963,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -12758,7 +13993,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -12792,7 +14027,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -80
+   "dni_do_konca": -85
   },
   {
    "zrodlo": "pup",
@@ -12861,7 +14096,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -79
+   "dni_do_konca": -84
   },
   {
    "zrodlo": "zielonalinia",
@@ -12921,7 +14156,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -12953,7 +14188,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -12983,7 +14218,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -13109,7 +14344,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -96
+   "dni_do_konca": -101
   },
   {
    "zrodlo": "pup",
@@ -13167,7 +14402,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -13199,7 +14434,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -13229,7 +14464,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -13259,7 +14494,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -13321,7 +14556,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -65
+   "dni_do_konca": -70
   },
   {
    "zrodlo": "pup",
@@ -13349,7 +14584,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -13381,7 +14616,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -13503,9 +14738,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -88
+   "dni_do_konca": -93
   },
   {
    "zrodlo": "pup",
@@ -13565,7 +14800,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -13629,7 +14864,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -100
+   "dni_do_konca": -105
   },
   {
    "zrodlo": "pup",
@@ -13657,7 +14892,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -13689,7 +14924,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -13719,7 +14954,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -13753,7 +14988,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -13817,7 +15052,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -13847,7 +15082,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -13881,7 +15116,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -13917,7 +15152,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -100
+   "dni_do_konca": -105
   },
   {
    "zrodlo": "zielonalinia",
@@ -13948,9 +15183,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -93
+   "dni_do_konca": -98
   },
   {
    "zrodlo": "pup",
@@ -13982,7 +15217,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-17T14:18:10+00:00",
    "status": "zakończony",
-   "dni_do_konca": -86
+   "dni_do_konca": -91
   },
   {
    "zrodlo": "pup",
@@ -14014,7 +15249,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -14110,9 +15345,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -109
+   "dni_do_konca": -114
   },
   {
    "zrodlo": "pup",
@@ -14298,7 +15533,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -14333,7 +15568,7 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -14365,7 +15600,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -102
+   "dni_do_konca": -107
   },
   {
    "zrodlo": "pup",
@@ -14397,7 +15632,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -14429,7 +15664,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -104
+   "dni_do_konca": -109
   },
   {
    "zrodlo": "pup",
@@ -14493,7 +15728,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -116
+   "dni_do_konca": -121
   },
   {
    "zrodlo": "zielonalinia",
@@ -14526,7 +15761,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -115
+   "dni_do_konca": -120
   },
   {
    "zrodlo": "zielonalinia",
@@ -14591,7 +15826,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-11-03T14:03:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -55
+   "dni_do_konca": -60
   },
   {
    "zrodlo": "zielonalinia",
@@ -14757,7 +15992,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -121
+   "dni_do_konca": -126
   },
   {
    "zrodlo": "zielonalinia",
@@ -14787,7 +16022,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -121
+   "dni_do_konca": -126
   },
   {
    "zrodlo": "pup",
@@ -14817,9 +16052,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -121
+   "dni_do_konca": -126
   },
   {
    "zrodlo": "pup",
@@ -14915,7 +16150,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -122
+   "dni_do_konca": -127
   },
   {
    "zrodlo": "zielonalinia",
@@ -14947,7 +16182,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -135
+   "dni_do_konca": -140
   },
   {
    "zrodlo": "zielonalinia",
@@ -15048,9 +16283,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -135
+   "dni_do_konca": -140
   },
   {
    "zrodlo": "zielonalinia",
@@ -15082,7 +16317,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -143
+   "dni_do_konca": -148
   },
   {
    "zrodlo": "pup",
@@ -15110,9 +16345,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -142
+   "dni_do_konca": -147
   },
   {
    "zrodlo": "zielonalinia",
@@ -15236,7 +16471,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -15268,7 +16503,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -145
+   "dni_do_konca": -150
   },
   {
    "zrodlo": "zielonalinia",
@@ -15300,7 +16535,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -138
+   "dni_do_konca": -143
   },
   {
    "zrodlo": "zielonalinia",
@@ -15363,9 +16598,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -137
+   "dni_do_konca": -142
   },
   {
    "zrodlo": "zielonalinia",
@@ -15494,7 +16729,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -15526,7 +16761,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -156
+   "dni_do_konca": -161
   },
   {
    "zrodlo": "pup",
@@ -15591,7 +16826,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -151
+   "dni_do_konca": -156
   },
   {
    "zrodlo": "zielonalinia",
@@ -15625,7 +16860,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -145
+   "dni_do_konca": -150
   },
   {
    "zrodlo": "zielonalinia",
@@ -15655,7 +16890,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -149
+   "dni_do_konca": -154
   },
   {
    "zrodlo": "zielonalinia",
@@ -15687,7 +16922,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -159
+   "dni_do_konca": -164
   },
   {
    "zrodlo": "zielonalinia",
@@ -15719,7 +16954,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -156
+   "dni_do_konca": -161
   },
   {
    "zrodlo": "zielonalinia",
@@ -15754,7 +16989,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -163
+   "dni_do_konca": -168
   },
   {
    "zrodlo": "zielonalinia",
@@ -15784,7 +17019,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -158
+   "dni_do_konca": -163
   },
   {
    "zrodlo": "zielonalinia",
@@ -15820,9 +17055,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -163
+   "dni_do_konca": -168
   },
   {
    "zrodlo": "zielonalinia",
@@ -15852,7 +17087,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -163
+   "dni_do_konca": -168
   },
   {
    "zrodlo": "zielonalinia",
@@ -15912,7 +17147,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -164
+   "dni_do_konca": -169
   },
   {
    "zrodlo": "zielonalinia",
@@ -15945,7 +17180,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -172
+   "dni_do_konca": -177
   },
   {
    "zrodlo": "zielonalinia",
@@ -15978,7 +17213,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -177
+   "dni_do_konca": -182
   },
   {
    "zrodlo": "pup",
@@ -16044,7 +17279,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -160
+   "dni_do_konca": -165
   },
   {
    "zrodlo": "zielonalinia",
@@ -16108,7 +17343,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -186
+   "dni_do_konca": -191
   },
   {
    "zrodlo": "pup",
@@ -16136,9 +17371,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -184
+   "dni_do_konca": -189
   },
   {
    "zrodlo": "zielonalinia",
@@ -16169,7 +17404,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-11-06T14:10:42+00:00",
    "status": "zakończony",
-   "dni_do_konca": -212
+   "dni_do_konca": -217
   },
   {
    "zrodlo": "zielonalinia",
@@ -16201,7 +17436,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -166
+   "dni_do_konca": -171
   },
   {
    "zrodlo": "zielonalinia",
@@ -16236,7 +17471,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -184
+   "dni_do_konca": -189
   },
   {
    "zrodlo": "zielonalinia",
@@ -16404,7 +17639,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -188
+   "dni_do_konca": -193
   },
   {
    "zrodlo": "zielonalinia",
@@ -16440,7 +17675,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -192
+   "dni_do_konca": -197
   },
   {
    "zrodlo": "zielonalinia",
@@ -16500,7 +17735,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -206
+   "dni_do_konca": -211
   },
   {
    "zrodlo": "zielonalinia",
@@ -16530,7 +17765,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -200
+   "dni_do_konca": -205
   },
   {
    "zrodlo": "zielonalinia",
@@ -16564,7 +17799,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -184
+   "dni_do_konca": -189
   },
   {
    "zrodlo": "pup",
@@ -16592,7 +17827,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -16624,7 +17859,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -206
+   "dni_do_konca": -211
   },
   {
    "zrodlo": "zielonalinia",
@@ -16654,7 +17889,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -191
+   "dni_do_konca": -196
   },
   {
    "zrodlo": "zielonalinia",
@@ -16684,7 +17919,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -208
+   "dni_do_konca": -213
   },
   {
    "zrodlo": "zielonalinia",
@@ -16718,7 +17953,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -207
+   "dni_do_konca": -212
   },
   {
    "zrodlo": "pup",
@@ -16748,7 +17983,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -16784,7 +18019,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -200
+   "dni_do_konca": -205
   },
   {
    "zrodlo": "zielonalinia",
@@ -16816,7 +18051,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -206
+   "dni_do_konca": -211
   },
   {
    "zrodlo": "zielonalinia",
@@ -16846,7 +18081,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -206
+   "dni_do_konca": -211
   },
   {
    "zrodlo": "zielonalinia",
@@ -16910,7 +18145,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -193
+   "dni_do_konca": -198
   },
   {
    "zrodlo": "zielonalinia",
@@ -16942,7 +18177,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -219
+   "dni_do_konca": -224
   },
   {
    "zrodlo": "zielonalinia",
@@ -16972,7 +18207,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -209
+   "dni_do_konca": -214
   },
   {
    "zrodlo": "zielonalinia",
@@ -17004,7 +18239,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -222
+   "dni_do_konca": -227
   },
   {
    "zrodlo": "pup",
@@ -17032,7 +18267,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -17100,7 +18335,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -219
+   "dni_do_konca": -224
   },
   {
    "zrodlo": "zielonalinia",
@@ -17130,7 +18365,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -226
+   "dni_do_konca": -231
   },
   {
    "zrodlo": "zielonalinia",
@@ -17162,7 +18397,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -226
+   "dni_do_konca": -231
   },
   {
    "zrodlo": "zielonalinia",
@@ -17192,7 +18427,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -215
+   "dni_do_konca": -220
   },
   {
    "zrodlo": "zielonalinia",
@@ -17256,7 +18491,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -212
+   "dni_do_konca": -217
   },
   {
    "zrodlo": "zielonalinia",
@@ -17318,7 +18553,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -233
+   "dni_do_konca": -238
   },
   {
    "zrodlo": "pup",
@@ -17348,9 +18583,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -226
+   "dni_do_konca": -231
   },
   {
    "zrodlo": "zielonalinia",
@@ -17384,7 +18619,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -227
+   "dni_do_konca": -232
   },
   {
    "zrodlo": "zielonalinia",
@@ -17416,7 +18651,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -229
+   "dni_do_konca": -234
   },
   {
    "zrodlo": "zielonalinia",
@@ -17448,7 +18683,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -237
+   "dni_do_konca": -242
   },
   {
    "zrodlo": "zielonalinia",
@@ -17515,9 +18750,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -25
+   "dni_do_konca": -30
   },
   {
    "zrodlo": "zielonalinia",
@@ -17554,7 +18789,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -242
+   "dni_do_konca": -247
   },
   {
    "zrodlo": "zielonalinia",
@@ -17591,7 +18826,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -240
+   "dni_do_konca": -245
   },
   {
    "zrodlo": "zielonalinia",
@@ -17653,7 +18888,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -219
+   "dni_do_konca": -224
   },
   {
    "zrodlo": "zielonalinia",
@@ -17687,7 +18922,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -251
+   "dni_do_konca": -256
   },
   {
    "zrodlo": "zielonalinia",
@@ -17724,7 +18959,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -247
+   "dni_do_konca": -252
   },
   {
    "zrodlo": "zielonalinia",
@@ -17760,7 +18995,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -249
+   "dni_do_konca": -254
   },
   {
    "zrodlo": "zielonalinia",
@@ -17827,7 +19062,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -236
+   "dni_do_konca": -241
   },
   {
    "zrodlo": "zielonalinia",
@@ -17863,7 +19098,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -254
+   "dni_do_konca": -259
   },
   {
    "zrodlo": "zielonalinia",
@@ -17892,9 +19127,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -247
+   "dni_do_konca": -252
   },
   {
    "zrodlo": "zielonalinia",
@@ -17990,7 +19225,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -258
+   "dni_do_konca": -263
   },
   {
    "zrodlo": "pup",
@@ -18048,7 +19283,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -18080,7 +19315,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -268
+   "dni_do_konca": -273
   },
   {
    "zrodlo": "zielonalinia",
@@ -18138,9 +19373,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -267
+   "dni_do_konca": -272
   },
   {
    "zrodlo": "zielonalinia",
@@ -18202,7 +19437,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -275
+   "dni_do_konca": -280
   },
   {
    "zrodlo": "zielonalinia",
@@ -18297,7 +19532,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -264
+   "dni_do_konca": -269
   },
   {
    "zrodlo": "pup",
@@ -18325,7 +19560,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -18359,7 +19594,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -263
+   "dni_do_konca": -268
   },
   {
    "zrodlo": "zielonalinia",
@@ -18423,9 +19658,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
-   "dni_do_konca": -272
+   "dni_do_konca": -277
   },
   {
    "zrodlo": "zielonalinia",
@@ -18455,7 +19690,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -278
+   "dni_do_konca": -283
   },
   {
    "zrodlo": "zielonalinia",
@@ -18487,7 +19722,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -282
+   "dni_do_konca": -287
   },
   {
    "zrodlo": "zielonalinia",
@@ -18517,7 +19752,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -282
+   "dni_do_konca": -287
   },
   {
    "zrodlo": "zielonalinia",
@@ -18549,7 +19784,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -305
+   "dni_do_konca": -310
   },
   {
    "zrodlo": "zielonalinia",
@@ -18579,7 +19814,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -282
+   "dni_do_konca": -287
   },
   {
    "zrodlo": "pup",
@@ -18609,7 +19844,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -296
+   "dni_do_konca": -301
   },
   {
    "zrodlo": "zielonalinia",
@@ -18669,7 +19904,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -297
+   "dni_do_konca": -302
   },
   {
    "zrodlo": "zielonalinia",
@@ -18699,7 +19934,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -289
+   "dni_do_konca": -294
   },
   {
    "zrodlo": "zielonalinia",
@@ -18731,7 +19966,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -53
+   "dni_do_konca": -58
   },
   {
    "zrodlo": "zielonalinia",
@@ -18763,7 +19998,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -300
+   "dni_do_konca": -305
   },
   {
    "zrodlo": "zielonalinia",
@@ -18795,7 +20030,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -296
+   "dni_do_konca": -301
   },
   {
    "zrodlo": "pup",
@@ -18823,7 +20058,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-11-22T14:28:45+00:00",
+   "ostatni_raz": "2026-11-27T14:56:59+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   }
