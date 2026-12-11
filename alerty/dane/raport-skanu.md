@@ -1,15 +1,15 @@
-# Raport skanu naborów PUP – 06.12.2026
+# Raport skanu naborów PUP – 11.12.2026
 
-Ostatni skan: 2026-12-06T14:19:02+00:00. Plik danych: `dane/nabory-2026.json`.
+Ostatni skan: 2026-12-11T06:33:15+00:00. Plik danych: `dane/nabory-2026.json`.
 
 ## Podsumowanie
 
-- **Aktywne nabory dziś (trwają, zapowiedziane albo do weryfikacji): 28**
-- Wszystkie wykryte wpisy o naborach na działalność w 2026 r. (w stanie monitora): 661
-- Statusy: zakończony: 335, prawdopodobnie nieaktualny: 175, zakończenie/wyniki: 123, trwa (do wyczerpania środków): 8, do weryfikacji (brak dat): 8, trwa: 6, zapowiedziany: 6
-- Zielona Linia: 26 wpisów z kategorii „Informacje z regionów” od 2026-12-02
-- Strony PUP: sprawdzono 341, poprawnie 341, wpisów na listach 4510; dociągnięte ogłoszenia: 32/40
-- Nowe wpisy w tym skanie: 1, w tym do alertu: 0
+- **Aktywne nabory dziś (trwają, zapowiedziane albo do weryfikacji): 27**
+- Wszystkie wykryte wpisy o naborach na działalność w 2026 r. (w stanie monitora): 680
+- Statusy: zakończony: 353, prawdopodobnie nieaktualny: 173, zakończenie/wyniki: 127, do weryfikacji (brak dat): 12, trwa (do wyczerpania środków): 8, trwa: 4, zapowiedziany: 3
+- Zielona Linia: 55 wpisów z kategorii „Informacje z regionów” od 2026-12-03
+- Strony PUP: sprawdzono 341, poprawnie 341, wpisów na listach 4519; dociągnięte ogłoszenia: 39/40
+- Nowe wpisy w tym skanie: 448, w tym do alertu: 12
 - Zapytania HTTP: 382, błędy: 0, zablokowane przez robots.txt: 0
 
 ## Aktywne nabory dziś
@@ -18,68 +18,66 @@ Ostatni skan: 2026-12-06T14:19:02+00:00. Plik danych: `dane/nabory-2026.json`.
 
 | Urząd | Ogłoszenie | Termin | Ile zostało | Kwota | Źródło | Status | Opublikowano |
 |---|---|---|---|---|---|---|---|
-| Powiatowy Urząd Pracy w Dzierżoniowie | [Dotacje na usługi rozwojowe dla dolnośląskich firm](https://dzierzoniow.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/dotacje-na-uslugi-rozwojowe-dla-dolnoslaskich-firm-1?p_r_p_assetEntryId=70184020) | do 07.04.2027 | zostały 122 dni | – | EFS+ | trwa | 2026-10-19 (pup) |
-| Powiatowy Urząd Pracy w Miliczu | [Informacja o projekcie „Dotacje na usługi rozwojowe dla dolnośląskich firm”](https://milicz.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/informacja-o-projekcie-dotacje-na-uslugi-rozwojowe-dla-dolnoslaskich-firm?p_r_p_assetEntryId=69898561) | do 07.04.2027 | zostały 122 dni | – | EFS+ | trwa | 2026-10-09 (pup) |
+| Powiatowy Urząd Pracy w Dzierżoniowie | [Dotacje na usługi rozwojowe dla dolnośląskich firm](https://dzierzoniow.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/dotacje-na-uslugi-rozwojowe-dla-dolnoslaskich-firm-1?p_r_p_assetEntryId=70184020) | do 07.04.2027 | zostało 117 dni | – | EFS+ | trwa | 2026-10-19 (pup) |
+| Powiatowy Urząd Pracy w Miliczu | [Informacja o projekcie „Dotacje na usługi rozwojowe dla dolnośląskich firm”](https://milicz.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/informacja-o-projekcie-dotacje-na-uslugi-rozwojowe-dla-dolnoslaskich-firm?p_r_p_assetEntryId=69898561) | do 07.04.2027 | zostało 117 dni | – | EFS+ | trwa | 2026-10-09 (pup) |
 | Powiatowy Urząd Pracy w Dzierżoniowie | [Rusza nabór do projektu Fundacji „Manufaktura Inicjatyw”](https://dzierzoniow.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/rusza-nabor-do-projektu-fundacji-manufaktura-inicjatyw?p_r_p_assetEntryId=71560450) | do wyczerpania środków | do wyczerpania środków: liczy się kolejność | – | – | trwa (do wyczerpania środków) | 2026-12-04 (pup) |
 | Powiatowy Urząd Pracy w Kłodzku | [Nabór wniosków dla osób posiadających orzeczenie o stopniu niepełnosprawności,](https://klodzko.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/otwarcie-naboru-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej.-2?p_r_p_assetEntryId=70878666) | od 16.11.2026 do wyczerpania środków | do wyczerpania środków: liczy się kolejność | do 30 000 zł | FP, PFRON | trwa (do wyczerpania środków) | 2026-11-12 (pup) |
 | Powiatowy Urząd Pracy w Oleśnicy | [Ogłoszenie o naborze wniosków o przyznanie jednorazowo środków na podjęcie działalności go](https://olesnica.praca.gov.pl/-/ogloszenie-o-naborze-wnioskow-o-przyznanie-jednorazowo-srodkow-na-podjecie-dzialalnosci-gospodarczej-finansowane-w-ramach-funduszy-europejskich-dla-dolnego-slaska-2021-2027) | do wyczerpania środków | do wyczerpania środków: liczy się kolejność | – | EFS+ | trwa (do wyczerpania środków) | 2026-12-03 (pup) |
-| Powiatowy Urząd Pracy w Ząbkowicach Śląskich | [Nabór wniosków o dofinansowanie podjęcia działalności gospodarczej w ramach EFS+](https://zabkowiceslaskie.praca.gov.pl/-/nabor-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-w-ramach-efs-3) | sprawdź w ogłoszeniu | termin do sprawdzenia w ogłoszeniu | – | EFS+ | do weryfikacji (brak dat) | 2026-11-26 (pup) |
 | Powiatowy Urząd Pracy w Ząbkowicach Śląskich | [Nabór wniosków o dofinansowanie podjęcia działalności gospodarczej w ramach EFS+ - przypom](https://zabkowiceslaskie.praca.gov.pl/-/nabor-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-w-ramach-efs-przypomnienie) | sprawdź w ogłoszeniu | termin do sprawdzenia w ogłoszeniu | – | EFS+ | do weryfikacji (brak dat) | 2026-12-04 (pup) |
-| Powiatowy Urząd Pracy w Ząbkowicach Śląskich | [Nabór wniosków o dofinansowanie podjęcia działalności gospodarczej w ramach rezerwy](https://zabkowiceslaskie.praca.gov.pl/-/nabor-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-w-ramach-rezerwy-1) | sprawdź w ogłoszeniu | termin do sprawdzenia w ogłoszeniu | – | – | do weryfikacji (brak dat) | 2026-11-26 (pup) |
 | Powiatowy Urząd Pracy w Ząbkowicach Śląskich | [Nabór wniosków o dofinansowanie podjęcia działalności gospodarczej w ramach rezerwy - przy](https://zabkowiceslaskie.praca.gov.pl/-/nabor-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-w-ramach-rezerwy-przypomnienie) | sprawdź w ogłoszeniu | termin do sprawdzenia w ogłoszeniu | – | – | do weryfikacji (brak dat) | 2026-12-04 (pup) |
+| Powiatowy Urząd Pracy w Ząbkowicach Śląskich | [Przypomnienie - Powiatowy Urząd Pracy w Ząbkowicach Śląskich przypomina o trwającym od 01.](https://zabkowiceslaskie.praca.gov.pl/-/powiatowy-urzad-pracy-w-zabkowicach-slaskich-przypomina-o-trwajacym-od-01.12.2026-roku-naborze-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-w-ramach-rezerwy) | od 01.12.2026 | termin do sprawdzenia w ogłoszeniu | – | – | do weryfikacji (brak dat) | 2026-12-08 (pup) |
+| Powiatowy Urząd Pracy w Ząbkowicach Śląskich | [Przypomnienie - Powiatowy Urząd Pracy w Ząbkowicach Śląskich przypomina o trwającym od 01.](https://zabkowiceslaskie.praca.gov.pl/-/przypomnienie-powiatowy-urzad-pracy-w-zabkowicach-slaskich-przypomina-o-trwajacym-od-01.12.2026-roku-naborze-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-z-feds) | sprawdź w ogłoszeniu | termin do sprawdzenia w ogłoszeniu | – | EFS+ | do weryfikacji (brak dat) | 2026-12-08 (pup) |
 
-### kujawsko-pomorskie (2)
-
-| Urząd | Ogłoszenie | Termin | Ile zostało | Kwota | Źródło | Status | Opublikowano |
-|---|---|---|---|---|---|---|---|
-| Powiatowy Urząd Pracy w Wąbrzeźnie | [Nabór wniosków o dofinansowanie podjęcia działalności gospodarczej](https://wabrzezno.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/DD5r9QQCXbhs/content/nabor-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-5?p_r_p_assetEntryId=71430155) | 01.12.2026 – 08.12.2026 | zostały 2 dni | do 43 000 zł | EFS+ | trwa | 2026-12-01 (pup) |
-| Powiatowy Urząd Pracy dla Powiatu Toruńskiego | [WSPARCIE BEZ BARIER dotacje na start dla osób z niepełnosprawnościami](https://torun.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/wsparcie-bez-barier-dotacje-na-start-dla-osob-z-niepelnosprawnosciami?p_r_p_assetEntryId=71297118) | 07.12.2026 – 11.12.2026 | start jutro | do 112 500 zł | PFRON | zapowiedziany | 2026-11-26 (pup) |
-
-### lubelskie (3)
+### kujawsko-pomorskie (1)
 
 | Urząd | Ogłoszenie | Termin | Ile zostało | Kwota | Źródło | Status | Opublikowano |
 |---|---|---|---|---|---|---|---|
-| Powiatowy Urząd Pracy w Świdniku | [Wydłużenie naboru wniosków – dotacje EFS PLUS (IV edycja)](https://swidnik.praca.gov.pl/-/wydluzenie-naboru-wnioskow-dotacje-efs-plus-iv-edycja-) | do 07.12.2026 | został 1 dzień (jutro ostatni dzień) | – | EFS+ | trwa | 2026-12-02 (pup) |
-| Powiatowy Urząd Pracy w Rykach | [Komunikat dotyczący drugiego naboru wniosków o dofinansowanie podjęcia działalności gospod](https://ryki.praca.gov.pl/-/komunikat-dotyczacy-drugiego-naboru-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-z-projektu-wspolfinansowanego-z-efs-w-2026-roku) | tylko 08.12.2026 | start za 2 dni | – | EFS+ | zapowiedziany | 2026-12-04 (pup) |
-| Powiatowy Urząd Pracy w Radzyniu Podlaskim | [Nabór wniosków o przyznanie dofinansowania podjęcia działalności gospodarczej ( Rezerwa Fu](https://radzynpodlaski.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-o-przyznanie-dofinansowania-podjecia-dzialalnosci-gospodarczej-rezerwa-funduszu-pracy-bedaca-w-dyspozycji-ministry-rodziny-pracy-i-polityki-spolecznej-?p_r_p_assetEntryId=71486354) | 09.12.2026 – 10.12.2026 | start za 3 dni | pula naboru: 89 550 zł (limit na osobę w ogłoszeniu) | EFS+, FP | zapowiedziany | 2026-12-02 (pup) |
+| Powiatowy Urząd Pracy dla Powiatu Toruńskiego | [WSPARCIE BEZ BARIER dotacje na start dla osób z niepełnosprawnościami](https://torun.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/wsparcie-bez-barier-dotacje-na-start-dla-osob-z-niepelnosprawnosciami?p_r_p_assetEntryId=71297118) | 07.12.2026 – 11.12.2026 | dziś ostatni dzień | do 112 500 zł | PFRON | trwa | 2026-11-26 (pup) |
+
+### lubelskie (1)
+
+| Urząd | Ogłoszenie | Termin | Ile zostało | Kwota | Źródło | Status | Opublikowano |
+|---|---|---|---|---|---|---|---|
+| Powiatowy Urząd Pracy w Radzyniu Podlaskim | [Nabór wniosków o przyznanie dofinansowania podjęcia działalności gospodarczej (EFS PLUS)](https://radzynpodlaski.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-o-przyznanie-dofinansowania-podjecia-dzialalnosci-gospodarczej-efs-plus-3?p_r_p_assetEntryId=71486216) | sprawdź w ogłoszeniu | termin do sprawdzenia w ogłoszeniu | – | EFS+ | do weryfikacji (brak dat) | 2026-12-02 (pup) |
 
 ### lubuskie (1)
 
 | Urząd | Ogłoszenie | Termin | Ile zostało | Kwota | Źródło | Status | Opublikowano |
 |---|---|---|---|---|---|---|---|
-| Powiatowy Urząd Pracy w Żaganiu | [Nabór wniosków o przyznanie dofinansowania podjęcia działalności gospodarczej w ramach śro](https://zagan.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-o-przyznanie-dofinansowania-podjecia-dzialalnosci-gospodarczej-w-ramach-srodkow-efs-1?p_r_p_assetEntryId=71213622) | 07.12.2026 – 09.12.2026 | start jutro | do 32 000 zł | EFS+ | zapowiedziany | 2026-11-24 (pup) |
+| Powiatowy Urząd Pracy w Gorzowie Wielkopolskim | [UWAGA! Posiadamy jeszcze środki na podjęcie działalności gospodarczej](https://gorzow.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-o-przyznanie-srodkow-na-podjecie-dzialalnosci-gospodarczej-dla-osob-do-30-roku-zycia-lub-zamieszkalych-na-terenie-powiatu-ziemskiego?p_r_p_assetEntryId=71710248) | sprawdź w ogłoszeniu | termin do sprawdzenia w ogłoszeniu | do 5 200 zł | – | do weryfikacji (brak dat) | 2026-12-09 (pup) |
 
 ### mazowieckie (2)
 
 | Urząd | Ogłoszenie | Termin | Ile zostało | Kwota | Źródło | Status | Opublikowano |
 |---|---|---|---|---|---|---|---|
-| Powiatowy Urząd Pracy w Nowym Dworze Mazowieckim | [Aktywizacja zawodowa osób bezrobotnych w powiecie nowodworskim (III) EFS+ - NABÓR WNIOSKÓW](https://ndm.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/aktywizacja-zawodowa-osob-bezrobotnych-w-powiecie-nowodworskim-iii-efs-nabor-wnioskow-na-srodki-na-podjecie-dzialalnosci-gospodarczej-1?p_r_p_assetEntryId=71407685) | 16.11.2026 – 07.12.2026 | został 1 dzień (jutro ostatni dzień) | – | EFS+ | trwa | 2026-11-30 (pup) |
-| Powiatowy Urząd Pracy w Zwoleniu | [Wznowienie naboru wniosków o przyznanie dofinansowania działalności gospodarczej](https://zwolen.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/wznowienie-naboru-wnioskow-o-przyznanie-dofinansowania-dzialalnosci-gospodarczej?p_r_p_assetEntryId=71283522) | od 26.11.2026 | termin do sprawdzenia w ogłoszeniu | – | – | do weryfikacji (brak dat) | 2026-11-26 (pup) |
+| Powiatowy Urząd Pracy w Płocku | [Uzupełniający nabór wniosków o przyznanie jednorazowo środków na podjęcie działalności gos](https://plock.praca.gov.pl/-/uzupelniajacy-nabor-wnioskow-o-przyznanie-jednorazowo-srodkow-na-podjecie-dzialalnosci-gospodarczej-dla-1-osoby) | 10.12.2026 – 17.12.2026 | zostało 6 dni | – | FP, EFS+ | trwa | 2026-12-10 (pup) |
+| Powiatowy Urząd Pracy w Nowym Dworze Mazowieckim | [NABÓR WNIOSKÓW na środki na podjęcie działalności gospodarczej - Aktywizacja zawodowa osób](https://ndm.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-na-srodki-na-podjecie-dzialalnosci-gospodarczej-aktywizacja-zawodowa-osob-bezrobotnych-w-powiecie-nowodworskim-iii-efs-?p_r_p_assetEntryId=71633754) | sprawdź w ogłoszeniu | termin do sprawdzenia w ogłoszeniu | – | EFS+ | do weryfikacji (brak dat) | 2026-12-07 (pup) |
 
-### podkarpackie (1)
+### podlaskie (1)
 
 | Urząd | Ogłoszenie | Termin | Ile zostało | Kwota | Źródło | Status | Opublikowano |
 |---|---|---|---|---|---|---|---|
-| Powiatowy Urząd Pracy w Dębicy | [Nabór wniosków na dotacje ze środków Rezerwy Funduszu Pracy](https://debica.praca.gov.pl/-/nabor-wnioskow-na-dotacje-ze-srodkow-rezerwy-funduszu-pracy) | 07.12.2026 – 08.12.2026 | start jutro | do 25 000 zł | FP | zapowiedziany | 2026-12-02 (pup) |
+| Powiatowy Urząd Pracy w Augustowie | [Wznowienie naboru wniosków o dofinansowanie podjęcia działalności gospodarczej](https://augustow.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/wznowienie-naboru-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej?p_r_p_assetEntryId=71754161) | 14.12.2026 – 15.12.2026 | start za 3 dni | – | EFS+ | zapowiedziany | 2026-12-10 (pup) |
 
 ### pomorskie (2)
 
 | Urząd | Ogłoszenie | Termin | Ile zostało | Kwota | Źródło | Status | Opublikowano |
 |---|---|---|---|---|---|---|---|
-| Powiatowy Urząd Pracy w Kartuzach | [Środki PFRON na podjęcie działalności gospodarczej dla osób niepełnosprawnych](https://kartuzy.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/srodki-pfron-na-podjecie-dzialalnosci-gospodarczej-dla-osob-niepelnosprawnych.-2?p_r_p_assetEntryId=71530078) | 07.12.2026 – 08.12.2026 | start jutro | – | PFRON | zapowiedziany | 2026-12-03 (pup) |
 | Powiatowy Urząd Pracy w Kartuzach | [Nabór wniosków o przyznanie jednorazowych środków na podjęcie działalności gospodarczej](https://kartuzy.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-o-przyznanie-jednorazowych-srodkow-na-podjecie-dzialalnosci-gospodarczej?p_r_p_assetEntryId=71210246) | od 16.11.2026 do wyczerpania środków | do wyczerpania środków: liczy się kolejność | – | EFS+, FP | trwa (do wyczerpania środków) | 2026-11-24 (pup) |
+| Powiatowy Urząd Pracy w Kartuzach | [Przedłużamy trwający nabór wniosków o przyznanie środków PFRON na podjęcie działalności go](https://kartuzy.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/przedluzamy-trwajacy-nabor-wnioskow-o-przyznanie-srodkow-pfron-na-podjecie-dzialalnosci-gospodarczej-dla-osob-niepelnosprawnych?p_r_p_assetEntryId=71681770) | od 07.12.2026 do wyczerpania środków | do wyczerpania środków: liczy się kolejność | – | PFRON | trwa (do wyczerpania środków) | 2026-12-08 (pup) |
 
-### warmińsko-mazurskie (1)
+### warmińsko-mazurskie (2)
 
 | Urząd | Ogłoszenie | Termin | Ile zostało | Kwota | Źródło | Status | Opublikowano |
 |---|---|---|---|---|---|---|---|
+| Powiatowy Urząd Pracy w Ostródzie | [OSTATNIA DOTACJA W TYM ROKU](https://ostroda.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/2026.12.08-ostatnia-dotacja-w-tym-roku?p_r_p_assetEntryId=71671543) | 14.12.2026 – 15.12.2026 | start za 3 dni | do 22 300 zł | FP | zapowiedziany | 2026-12-08 (pup) |
 | Powiatowy Urząd Pracy w Elblągu | [Chcesz założyć firmę, ale nie wiesz od czego zacząć? Zapraszamy na poradę.](https://elblag.praca.gov.pl/-/chcesz-zalozyc-firme-ale-nie-wiesz-od-czego-zaczac-zapraszamy-na-porade.) | sprawdź w ogłoszeniu | termin do sprawdzenia w ogłoszeniu | – | – | do weryfikacji (brak dat) | 2026-12-03 (pup) |
 
-### wielkopolskie (1)
+### łódzkie (1)
 
 | Urząd | Ogłoszenie | Termin | Ile zostało | Kwota | Źródło | Status | Opublikowano |
 |---|---|---|---|---|---|---|---|
-| Powiatowy Urząd Pracy w Wągrowcu | [Środki z Funduszu Pracy na podjęcie działalności gospodarczej dla osób bezrobotnych](https://wagrowiec.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/srodki-z-funduszu-pracy-na-podjecie-dzialalnosci-gospodarczej-dla-osob-bezrobotnych-3?p_r_p_assetEntryId=71449177) | 02.12.2026 – 07.12.2026 | został 1 dzień (jutro ostatni dzień) | – | FP | trwa | 2026-12-01 (pup) |
+| Powiatowy Urząd Pracy w Łodzi | [Komunikat PFRON - Jednorazowe środki na podjęcie działalności gospodarczej](https://lodz.praca.gov.pl/-/komunikat-pfron-jednorazowe-srodki-na-podjecie-dzialalnosci-gospodarczej-8) | sprawdź w ogłoszeniu | termin do sprawdzenia w ogłoszeniu | – | PFRON | do weryfikacji (brak dat) | 2026-12-09 (pup) |
 
 ### śląskie (5)
 
@@ -89,13 +87,14 @@ Ostatni skan: 2026-12-06T14:19:02+00:00. Plik danych: `dane/nabory-2026.json`.
 | Powiatowy Urząd Pracy w Sosnowcu | [WŁASNA FIRMA BEZ KREDYTU? SIĘGNIJ PO BEZZWROTNĄ DOTACJĘ](https://sosnowiec.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/wlasna-firma-bez-kredytu-siegnij-po-bezzwrotna-dotacje?p_r_p_assetEntryId=71048539) | do wyczerpania środków | do wyczerpania środków: liczy się kolejność | do 30 000 zł | – | trwa (do wyczerpania środków) | 2026-11-19 (pup) |
 | Powiatowy Urząd Pracy w Sosnowcu | [DOTACJE: NABÓR OTWARTY – SKŁADAJ WNIOSEK! :)](https://sosnowiec.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/dotacje-nabor-otwarty-skladaj-wniosek-?p_r_p_assetEntryId=71254615) | do wyczerpania środków | do wyczerpania środków: liczy się kolejność | – | – | trwa (do wyczerpania środków) | 2026-11-26 (pup) |
 | Powiatowy Urząd Pracy w Sosnowcu | [OSTATNI DZWONEK NA WŁASNY BIZNES W TYM ROKU!](https://sosnowiec.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/1-grudnia.-ostatni-dzwonek-na-wlasny-biznes-w-tym-roku-?p_r_p_assetEntryId=71414873) | ciągły | termin do sprawdzenia w ogłoszeniu | do 30 000 zł | – | trwa (do wyczerpania środków) | 2026-12-01 (pup) |
-| Powiatowy Urząd Pracy w Żywcu | [Nabór wniosków o przyznanie jednorazowo środków na podjęcie działalności gospodarczej prze](https://zywiec.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-o-przyznanie-jednorazowo-srodkow-na-podjecie-dzialalnosci-gospodarczej-przez-osoby-z-niepelnosprawnoscia?p_r_p_assetEntryId=70803154) | do wyczerpania środków | do wyczerpania środków: liczy się kolejność | – | FP, PFRON | trwa (do wyczerpania środków) | 2026-11-09 (pup) |
+| Powiatowy Urząd Pracy w Sosnowcu | [ZBLIŻA SIĘ KONIEC ROKU - TO OSTATNI MOMENT NA WNIOSEK O DOTACJĘ](https://sosnowiec.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/koniec-roku-to-ostatni-moment-na-wniosek-o-dotacje?p_r_p_assetEntryId=71641521) | sprawdź w ogłoszeniu | termin do sprawdzenia w ogłoszeniu | do 30 000 zł | – | do weryfikacji (brak dat) | 2026-12-08 (pup) |
 
-### świętokrzyskie (1)
+### świętokrzyskie (2)
 
 | Urząd | Ogłoszenie | Termin | Ile zostało | Kwota | Źródło | Status | Opublikowano |
 |---|---|---|---|---|---|---|---|
 | Powiatowy Urząd Pracy w Jędrzejowie | [Dodatkowy nabór wniosków o dofinansowanie podjęcia działalności gospodarczej dla ok.4 osób](https://jedrzejow.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/dodatkowy-nabor-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-dla-ok.4-osob-w-ramach-projektu-aktywizacja-zawodowa-osob-bezrobotnych-i-poszukujacych-pracy-w-powiecie-jedrzejowskim-iv-?p_r_p_assetEntryId=71562556) | sprawdź w ogłoszeniu | termin do sprawdzenia w ogłoszeniu | – | EFS+ | do weryfikacji (brak dat) | 2026-12-04 (pup) |
+| Powiatowy Urząd Pracy w Staszowie | [Ogłoszenie o planowanym naborze wniosków na 2027r.](https://staszow.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/ogloszenie-o-planowanym-naborze-wnioskow-na-2027r.?p_r_p_assetEntryId=71674267) | od 01.01.2027 do wyczerpania środków | start za 21 dni | – | FP, EFS+ | zapowiedziany | 2026-12-08 (pup) |
 
 ## Uwagi
 
@@ -108,11 +107,11 @@ Ostatni skan: 2026-12-06T14:19:02+00:00. Plik danych: `dane/nabory-2026.json`.
 
 | Kategoria | Liczba |
 |---|---|
-| inne | 2790 |
-| inne_formy_wsparcia | 1362 |
-| dotacja_dzialalnosc | 245 |
-| zakonczenie_naboru | 78 |
-| spotkanie_informacyjne | 32 |
-| dotacja_dzialalnosc_pfron | 28 |
-| zapowiedz_naboru | 1 |
+| inne | 2857 |
+| inne_formy_wsparcia | 1351 |
+| dotacja_dzialalnosc | 234 |
+| zakonczenie_naboru | 72 |
+| dotacja_dzialalnosc_pfron | 29 |
+| spotkanie_informacyjne | 29 |
+| zapowiedz_naboru | 2 |
 
