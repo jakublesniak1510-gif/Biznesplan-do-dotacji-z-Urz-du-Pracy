@@ -1,10 +1,133 @@
 {
- "wygenerowano": "2026-12-12T06:37:08+00:00",
- "dzis": "2026-12-12",
+ "wygenerowano": "2026-12-16T06:38:56+00:00",
+ "dzis": "2026-12-16",
  "opis": "Nabory wniosków o środki na podjęcie działalności gospodarczej (PUP) wykryte przez monitor alerty/",
- "liczba_wszystkich": 681,
- "liczba_aktywnych_dzis": 25,
+ "liczba_wszystkich": 685,
+ "liczba_aktywnych_dzis": 19,
  "nabory": [
+  {
+   "zrodlo": "zielonalinia",
+   "tytul": "PUP Tomaszów Mazowiecki – Ostatni nabór na dotacje",
+   "url": "https://zielonalinia.gov.pl/pup-tomaszow-mazowiecki-ostatni-nabor-na-dotacje/",
+   "data_publikacji": "2026-12-15",
+   "pup_id": "tomaszowmazowiecki",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Tomaszowie Mazowieckim",
+   "wojewodztwo": "łódzkie",
+   "tresc": "W związku z powstałymi oszczędnościami ogłaszamy uzupełniający nabór wniosków o przyznanie jednorazowo środków na podjęcie działalności gospodarczej. Wsparcie skierowane jest do 2 osób bezrobotnych . Maksymalna kwota dofinansowania wynosi 30 000 zł. Termin naboru: 14 – 18 grudnia 2026 r. Wnioski dostępne są na stronie internetowej Urzędu w zakładce Dokumenty do pobrania. To ostatnia szansa na uzyskanie dofinansowania w tym roku!",
+   "url_urzedu": "https://tomaszowmazowiecki.praca.gov.pl/-/bon-na-zasiedlenie-nabor-ciagle-trwa-",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-12-14",
+   "nabor_do": "2026-12-18",
+   "tryb": "terminowy",
+   "kwota_max_zl": 30000,
+   "kwota_opis": "do 30 000 zł",
+   "zrodla_finansowania": [],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "zl#pup-tomaszow-mazowiecki-ostatni-nabor-na-dotacje",
+   "zrodla": [
+    "pup",
+    "zielonalinia"
+   ],
+   "pierwszy_raz": "2026-12-16T06:30:31+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
+   "status": "trwa",
+   "dni_do_konca": 2
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Informacja o zamknięciu naboru wniosków w sprawie przyznania jednorazowo środków na podjęcie działalności gospodarczej",
+   "url": "https://plonsk.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/informacja-o-zamknieciu-naboru-wnioskow-w-sprawie-przyznania-jednorazowo-srodkow-na-podjecie-dzialalnosci-gospodarczej?p_r_p_assetEntryId=71888421",
+   "data_publikacji": "2026-12-15",
+   "pup_id": "plonsk",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Płońsku",
+   "wojewodztwo": "mazowieckie",
+   "tresc": "Powiatowy Urząd Pracy w Płońsku informuje, iż od dnia 16 grudnia 2026 r. , zamyka nabór wniosków w sprawie przyznania jednorazowo środków na podjęcie działalności gospodarczej w ramach projektu „Aktywizacja zawodowa osób bezrobotnych w powiecie płońskim (III)\" współfinansowanego przez Unię Europejską ze środków Europejskiego Funduszu Społecznego +, w ramach Funduszy Europejskich dla Mazowsza 2021-2027 , Oś priorytetowa VI Fundusze Europejskie dla aktywnego zawodowo Mazowsza, Działanie 6.1 – Aktywizacja zawodowa osób bezrobotny ch. 15.12.2026 r. jest ostatnim dniem przyjmowania wniosków. #FunduszeUE",
+   "url_urzedu": "",
+   "kategoria": "zakonczenie_naboru",
+   "pewnosc": "wysoka",
+   "nabor_od": "2026-12-16",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [
+    "EFS+"
+   ],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "plonsk.praca.gov.pl#71888421",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-12-16T06:30:31+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
+   "status": "zakończony",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "Informacja dotycząca naboru wniosków o przyznanie dofinansowania podjęcia działalności gospodarczej",
+   "url": "https://zakopane.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/informacja-dotyczaca-naboru-wnioskow-o-przyznanie-dofinansowania-podjecia-dzialalnosci-gospodarczej?p_r_p_assetEntryId=71850749",
+   "data_publikacji": "2026-12-14",
+   "pup_id": "zakopane",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Zakopanem",
+   "wojewodztwo": "małopolskie",
+   "tresc": "Powiatowy Urząd Pracy w Zakopanem informuje, że w związku z ograniczonymi środkami na realizację form pomocy w 2027 roku będą organizowane nabory wniosków o przyznanie dofinansowania podjęcia działalności gospodarczej. Informacje o poszczególnych naborach będą publikowane z odpowiednim wyprzedzeniem na stronie internetowej Urzędu.",
+   "url_urzedu": "",
+   "kategoria": "dotacja_dzialalnosc",
+   "pewnosc": "wysoka",
+   "nabor_od": "",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "zakopane.praca.gov.pl#71850749",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-12-16T06:30:31+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
+   "status": "do weryfikacji (brak dat)",
+   "dni_do_konca": null
+  },
+  {
+   "zrodlo": "pup",
+   "tytul": "ZAMKNIĘCIE NABORU WNIOSKÓW NA JEDNORAZOWE ŚRODKI NA PODJĘCIE DZIAŁALNOŚCI GOSPODARCZEJ",
+   "url": "https://swiebodzin.praca.gov.pl/-/zamkniecie-naboru-wnioskow-na-jednorazowe-srodki-na-podjecie-dzialalnosci-gospodarczej",
+   "data_publikacji": "2026-12-14",
+   "pup_id": "swiebodzin",
+   "pup_nazwa": "Powiatowy Urząd Pracy w Świebodzinie",
+   "wojewodztwo": "lubuskie",
+   "tresc": "",
+   "url_urzedu": "",
+   "kategoria": "zakonczenie_naboru",
+   "pewnosc": "wysoka",
+   "nabor_od": "",
+   "nabor_do": "",
+   "tryb": "",
+   "kwota_max_zl": null,
+   "kwota_opis": "",
+   "zrodla_finansowania": [],
+   "liczba_miejsc": null,
+   "grupy_docelowe": [],
+   "wstrzymany": "",
+   "klucz": "https://swiebodzin.praca.gov.pl/-/zamkniecie-naboru-wnioskow-na-jednorazowe-srodki-na-podjecie-dzialalnosci-gospodarczej",
+   "zrodla": [
+    "pup"
+   ],
+   "pierwszy_raz": "2026-12-16T06:30:31+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
+   "status": "zakończony",
+   "dni_do_konca": null
+  },
   {
    "zrodlo": "pup",
    "tytul": "Nabór wniosków w sprawie przyznania środków na podjęcie działalności gospodarczej",
@@ -33,7 +156,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-12T06:30:28+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "do weryfikacji (brak dat)",
    "dni_do_konca": null
   },
@@ -63,9 +186,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-11T06:33:15+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": 3
+   "dni_do_konca": -1
   },
   {
    "zrodlo": "pup",
@@ -98,9 +221,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-11T06:33:15+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "trwa",
-   "dni_do_konca": 5
+   "dni_do_konca": 1
   },
   {
    "zrodlo": "pup",
@@ -128,7 +251,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-11T06:33:15+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -166,9 +289,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-11T06:33:15+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
-   "status": "zapowiedziany",
-   "dni_do_konca": 3
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
+   "status": "zakończony",
+   "dni_do_konca": -1
   },
   {
    "zrodlo": "pup",
@@ -198,9 +321,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-11T06:33:15+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -30
+   "dni_do_konca": -34
   },
   {
    "zrodlo": "pup",
@@ -232,7 +355,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-11T06:33:15+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "do weryfikacji (brak dat)",
    "dni_do_konca": null
   },
@@ -266,7 +389,7 @@
    "pierwszy_raz": "2026-12-11T06:33:15+00:00",
    "ostatni_raz": "2026-12-12T06:30:28+00:00",
    "status": "zakończony",
-   "dni_do_konca": -2
+   "dni_do_konca": -6
   },
   {
    "zrodlo": "pup",
@@ -277,7 +400,7 @@
    "pup_nazwa": "Powiatowy Urząd Pracy w Gorzowie Wielkopolskim",
    "wojewodztwo": "lubuskie",
    "tresc": "Powiatowy Urząd Pracy w Gorzowie Wielkopolskim informuje, że nadal dysponuje środkami finansowymi na podjęcie działalności gospodarczej dla zarejestrowanych osób bezrobotnych. Ze względu na konieczność wydatkowania przyznanych środków finansowych w bieżącym roku, wszystkie formalności związane z przyznaniem dofinansowania i zawarciem umów o przyznanie jednorazowych środków na podjęcie działalności gospodarczej oraz wypłatą środków muszą zostać przeprowadzone jeszcze w grudniu 2026 r. Zainteresowane osoby bezrobotne mogą uzyskać dodatkowe informacje na temat ww. formy wsparcia pod numerem telefonu 95 7360 655 lub kontaktując się ze swoim doradcą klienta ( kontakt telefoniczny lub e- mail) . To ostatnia szansa, aby skorzystać ze wsparcia jeszcze w tym roku. Zasady udzielania środków na podjęcie działalności gospodarczej w 2026 roku: - Termin realizacji: grudzień 2026 r.; - Okres realizacji (prowadzenie działalności gospodarczej) : min. 12 miesięcy; - Przeznaczenie wsparcia: zakup towarów i usług, w szczególności na zakup środków trwałych, urządzeń, maszyn, materiałów, towarów, usług i materiałów reklamowych; - Forma zabezpieczenia: poręczenie (wymagany dochód poręczyciela 5.200 zł brutto miesięcznie) lub blokada środków zgromadzonych na rachunku bankowym. Spełnienie warunków dotyczących możliwości ubiegania się o środki na podjęcie działalności gospodarczej nie oznacza przyznania wnioskowanego wsparcia. Sposób składania wniosków: Preferowaną formą składania wniosków jest forma elektroniczna , wypełnione wnioski wraz z załącznikami można także składać w wersji papierowej, osobiście w siedzibie urzędu . Forma elektroniczna składania wniosków: Wniosek na podjęcie działalności gospodarczej wraz z Formularzem informacji przedstawianych przy ubieganiu się o pomoc de minimis należy pobrać i zapisać na swoim komputerze. Następnie wypełniony wniosek wraz z wymaganymi załącznikami należy przesłać do urzędu przy użyciu certyfikatu kwalifikowanego lub profilu zaufanego przez platformę praca.gov.pl . UWAGA! Dokumenty przesyłane w wersji elektronicznej powinny być wysłane w jednym przesyle tj. jedna wysyłka = wniosek wraz z załącznikami + formularz informacji o pomocy de minimis + dokumenty dotyczące przyszłego miejsca prowadzenia działalności gospodarczej ( wszystkie wymagane załączniki są wyszczególnione na stronie nr 8 wniosku ). Instrukcja - Jak przesłać komplet dokumentów przez portal praca.gov.pl: => klikamy www.praca.gov.pl ==> usługi elektroniczne ==> wnioski o usługi i świadczenia z urzędu ==> wnioski pozostałe ==> pismo do urzędu ==> wybranie adresata wniosku – PUP Gorzów Wielkopolski ==> po wypełnieniu danych w punkcie nr 3 Dane Sprawy uzupełnia się tytuł, np. wniosek na podjęcie działalności gospodarczej a także krótki opis sprawy ==> po przejściu dalej dodaje się załączniki w postaci wypełnionego wniosku na podjęcie działalności gospodarczej, formularza informacji o pomocy de minimis oraz innych załączników wskazanych we wniosku==> kolejny krok to podpisanie wniosku podpisem elektronicznym lub podpisem zaufanym. Instrukcja - Jak założyć konto użytkownika w praca.gov.pl, Instrukcja - Jak założyć Profil Zaufany .",
-   "url_urzedu": "",
+   "url_urzedu": "https://gorzow.praca.gov.pl/strona-glowna/-/asset_publisher/Qat7ebECUfDp/content/nabor-wnioskow-o-przyznanie-srodkow-na-podjecie-dzialalnosci-gospodarczej-dla-osob-do-30-roku-zycia-lub-zamieszkalych-na-terenie-powiatu-ziemskiego?p_r_p_assetEntryId=71710248",
    "kategoria": "dotacja_dzialalnosc",
    "pewnosc": "wysoka",
    "nabor_od": "",
@@ -291,10 +414,11 @@
    "wstrzymany": "",
    "klucz": "gorzow.praca.gov.pl#71710248",
    "zrodla": [
-    "pup"
+    "pup",
+    "zielonalinia"
    ],
    "pierwszy_raz": "2026-12-11T06:33:15+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "do weryfikacji (brak dat)",
    "dni_do_konca": null
   },
@@ -324,7 +448,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-11T06:33:15+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "do weryfikacji (brak dat)",
    "dni_do_konca": null
   },
@@ -356,7 +480,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-11T06:33:15+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "do weryfikacji (brak dat)",
    "dni_do_konca": null
   },
@@ -389,7 +513,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-11T06:33:15+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zapowiedziany",
    "dni_do_konca": null
   },
@@ -419,7 +543,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-11T06:33:15+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "do weryfikacji (brak dat)",
    "dni_do_konca": null
   },
@@ -451,7 +575,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-11T06:33:15+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -483,7 +607,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-11T06:33:15+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -515,9 +639,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-11T06:33:15+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
-   "status": "zapowiedziany",
-   "dni_do_konca": 3
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
+   "status": "zakończony",
+   "dni_do_konca": -1
   },
   {
    "zrodlo": "pup",
@@ -547,9 +671,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-11T06:33:15+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -3
+   "dni_do_konca": -7
   },
   {
    "zrodlo": "pup",
@@ -581,7 +705,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-11T06:33:15+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "trwa (do wyczerpania środków)",
    "dni_do_konca": null
   },
@@ -615,9 +739,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-11T06:33:15+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -3
+   "dni_do_konca": -7
   },
   {
    "zrodlo": "pup",
@@ -647,8 +771,8 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
-   "status": "do weryfikacji (brak dat)",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
+   "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
   {
@@ -677,8 +801,8 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
-   "status": "do weryfikacji (brak dat)",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
+   "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
   {
@@ -707,7 +831,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -743,9 +867,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -4
+   "dni_do_konca": -8
   },
   {
    "zrodlo": "pup",
@@ -773,7 +897,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -811,7 +935,7 @@
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
    "ostatni_raz": "2026-12-12T06:30:28+00:00",
-   "status": "do weryfikacji (brak dat)",
+   "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
   {
@@ -842,7 +966,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "trwa (do wyczerpania środków)",
    "dni_do_konca": null
   },
@@ -879,9 +1003,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -8
+   "dni_do_konca": -12
   },
   {
    "zrodlo": "pup",
@@ -911,7 +1035,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "trwa (do wyczerpania środków)",
    "dni_do_konca": null
   },
@@ -943,7 +1067,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -977,9 +1101,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -4
+   "dni_do_konca": -8
   },
   {
    "zrodlo": "pup",
@@ -1008,7 +1132,7 @@
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
    "ostatni_raz": "2026-12-06T14:19:02+00:00",
-   "status": "do weryfikacji (brak dat)",
+   "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
   {
@@ -1041,9 +1165,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -9
+   "dni_do_konca": -13
   },
   {
    "zrodlo": "pup",
@@ -1073,9 +1197,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -5
+   "dni_do_konca": -9
   },
   {
    "zrodlo": "pup",
@@ -1105,7 +1229,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -1137,8 +1261,8 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-11T06:33:15+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
-   "status": "do weryfikacji (brak dat)",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
+   "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
   {
@@ -1172,9 +1296,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -2
+   "dni_do_konca": -6
   },
   {
    "zrodlo": "pup",
@@ -1202,7 +1326,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -1234,9 +1358,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -24
+   "dni_do_konca": -28
   },
   {
    "zrodlo": "pup",
@@ -1264,9 +1388,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -36
+   "dni_do_konca": -40
   },
   {
    "zrodlo": "pup",
@@ -1298,9 +1422,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -4
+   "dni_do_konca": -8
   },
   {
    "zrodlo": "pup",
@@ -1335,9 +1459,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -5
+   "dni_do_konca": -9
   },
   {
    "zrodlo": "pup",
@@ -1368,9 +1492,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -4
+   "dni_do_konca": -8
   },
   {
    "zrodlo": "pup",
@@ -1404,9 +1528,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -8
+   "dni_do_konca": -12
   },
   {
    "zrodlo": "pup",
@@ -1436,9 +1560,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -10
+   "dni_do_konca": -14
   },
   {
    "zrodlo": "pup",
@@ -1466,7 +1590,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "trwa (do wyczerpania środków)",
    "dni_do_konca": null
   },
@@ -1499,9 +1623,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -8
+   "dni_do_konca": -12
   },
   {
    "zrodlo": "zielonalinia",
@@ -1531,7 +1655,7 @@
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
    "ostatni_raz": "2026-12-05T14:14:16+00:00",
    "status": "zakończony",
-   "dni_do_konca": -8
+   "dni_do_konca": -12
   },
   {
    "zrodlo": "pup",
@@ -1563,7 +1687,7 @@
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
    "ostatni_raz": "2026-12-06T14:19:02+00:00",
    "status": "zakończony",
-   "dni_do_konca": -11
+   "dni_do_konca": -15
   },
   {
    "zrodlo": "pup",
@@ -1593,7 +1717,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -1630,7 +1754,7 @@
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
    "ostatni_raz": "2026-12-06T14:19:02+00:00",
    "status": "zakończony",
-   "dni_do_konca": -12
+   "dni_do_konca": -16
   },
   {
    "zrodlo": "pup",
@@ -1662,9 +1786,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -5
+   "dni_do_konca": -9
   },
   {
    "zrodlo": "pup",
@@ -1695,7 +1819,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -1727,7 +1851,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -1759,7 +1883,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -1791,7 +1915,7 @@
    "pierwszy_raz": "2026-12-04T14:42:06+00:00",
    "ostatni_raz": "2026-12-12T06:30:28+00:00",
    "status": "zakończony",
-   "dni_do_konca": -11
+   "dni_do_konca": -15
   },
   {
    "zrodlo": "pup",
@@ -1856,7 +1980,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -1888,7 +2012,7 @@
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
    "ostatni_raz": "2026-12-04T14:42:06+00:00",
    "status": "zakończony",
-   "dni_do_konca": -12
+   "dni_do_konca": -16
   },
   {
    "zrodlo": "pup",
@@ -1918,7 +2042,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -1948,7 +2072,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -2044,9 +2168,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -1
+   "dni_do_konca": -5
   },
   {
    "zrodlo": "pup",
@@ -2079,9 +2203,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -8
+   "dni_do_konca": -12
   },
   {
    "zrodlo": "pup",
@@ -2111,9 +2235,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -10
+   "dni_do_konca": -14
   },
   {
    "zrodlo": "pup",
@@ -2141,7 +2265,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "trwa (do wyczerpania środków)",
    "dni_do_konca": null
   },
@@ -2177,9 +2301,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -9
+   "dni_do_konca": -13
   },
   {
    "zrodlo": "pup",
@@ -2209,9 +2333,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -11
+   "dni_do_konca": -15
   },
   {
    "zrodlo": "pup",
@@ -2239,7 +2363,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -2269,9 +2393,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -9
+   "dni_do_konca": -13
   },
   {
    "zrodlo": "pup",
@@ -2301,7 +2425,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -2333,7 +2457,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -2365,7 +2489,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -2432,9 +2556,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -16
+   "dni_do_konca": -20
   },
   {
    "zrodlo": "pup",
@@ -2469,9 +2593,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -11
+   "dni_do_konca": -15
   },
   {
    "zrodlo": "pup",
@@ -2504,9 +2628,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -12
+   "dni_do_konca": -16
   },
   {
    "zrodlo": "pup",
@@ -2536,9 +2660,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -345
+   "dni_do_konca": -349
   },
   {
    "zrodlo": "pup",
@@ -2575,9 +2699,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -12
+   "dni_do_konca": -16
   },
   {
    "zrodlo": "pup",
@@ -2607,7 +2731,7 @@
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
    "ostatni_raz": "2026-12-06T14:19:02+00:00",
    "status": "zakończony",
-   "dni_do_konca": -11
+   "dni_do_konca": -15
   },
   {
    "zrodlo": "pup",
@@ -2641,9 +2765,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -3
+   "dni_do_konca": -7
   },
   {
    "zrodlo": "pup",
@@ -2673,7 +2797,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -2703,7 +2827,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -2735,9 +2859,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -17
+   "dni_do_konca": -21
   },
   {
    "zrodlo": "pup",
@@ -2765,7 +2889,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -2862,7 +2986,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -2894,7 +3018,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -2926,7 +3050,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -2956,7 +3080,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -2988,7 +3112,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -3020,7 +3144,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -3050,7 +3174,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -3082,7 +3206,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-21T14:33:50+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -3148,7 +3272,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-21T14:33:50+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -3180,9 +3304,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-21T14:33:50+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -22
+   "dni_do_konca": -26
   },
   {
    "zrodlo": "pup",
@@ -3210,7 +3334,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-21T14:33:50+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -3242,7 +3366,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-21T14:33:50+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -3272,7 +3396,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "trwa (do wyczerpania środków)",
    "dni_do_konca": null
   },
@@ -3338,9 +3462,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -127
+   "dni_do_konca": -131
   },
   {
    "zrodlo": "pup",
@@ -3372,7 +3496,7 @@
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
    "ostatni_raz": "2026-11-29T14:08:17+00:00",
    "status": "zakończony",
-   "dni_do_konca": -18
+   "dni_do_konca": -22
   },
   {
    "zrodlo": "pup",
@@ -3404,9 +3528,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -10
+   "dni_do_konca": -14
   },
   {
    "zrodlo": "pup",
@@ -3475,7 +3599,7 @@
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
    "ostatni_raz": "2026-11-29T14:08:17+00:00",
    "status": "zakończony",
-   "dni_do_konca": -22
+   "dni_do_konca": -26
   },
   {
    "zrodlo": "pup",
@@ -3509,7 +3633,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -3539,7 +3663,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -3573,7 +3697,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -3607,7 +3731,7 @@
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
    "ostatni_raz": "2026-12-12T06:30:28+00:00",
    "status": "zakończony",
-   "dni_do_konca": -15
+   "dni_do_konca": -19
   },
   {
    "zrodlo": "pup",
@@ -3637,9 +3761,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -24
+   "dni_do_konca": -28
   },
   {
    "zrodlo": "pup",
@@ -3671,9 +3795,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-19T14:20:49+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -19
+   "dni_do_konca": -23
   },
   {
    "zrodlo": "pup",
@@ -3701,7 +3825,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -3738,9 +3862,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -24
+   "dni_do_konca": -28
   },
   {
    "zrodlo": "pup",
@@ -3770,9 +3894,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -24
+   "dni_do_konca": -28
   },
   {
    "zrodlo": "pup",
@@ -3803,7 +3927,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -3833,9 +3957,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -40
+   "dni_do_konca": -44
   },
   {
    "zrodlo": "pup",
@@ -3865,9 +3989,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -24
+   "dni_do_konca": -28
   },
   {
    "zrodlo": "pup",
@@ -3900,9 +4024,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -17
+   "dni_do_konca": -21
   },
   {
    "zrodlo": "pup",
@@ -3936,7 +4060,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -3973,7 +4097,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -4008,9 +4132,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -17
+   "dni_do_konca": -21
   },
   {
    "zrodlo": "pup",
@@ -4040,9 +4164,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -26
+   "dni_do_konca": -30
   },
   {
    "zrodlo": "pup",
@@ -4076,7 +4200,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -4106,7 +4230,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -4178,7 +4302,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -4245,9 +4369,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -12
+   "dni_do_konca": -16
   },
   {
    "zrodlo": "pup",
@@ -4275,7 +4399,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-17T14:18:10+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -4307,7 +4431,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-27T14:56:59+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -4345,9 +4469,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -25
+   "dni_do_konca": -29
   },
   {
    "zrodlo": "pup",
@@ -4375,9 +4499,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -22
+   "dni_do_konca": -26
   },
   {
    "zrodlo": "pup",
@@ -4413,7 +4537,7 @@
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
    "ostatni_raz": "2026-12-06T14:19:02+00:00",
    "status": "zakończony",
-   "dni_do_konca": -15
+   "dni_do_konca": -19
   },
   {
    "zrodlo": "pup",
@@ -4477,7 +4601,7 @@
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
    "ostatni_raz": "2026-11-17T14:18:10+00:00",
    "status": "zakończony",
-   "dni_do_konca": -22
+   "dni_do_konca": -26
   },
   {
    "zrodlo": "pup",
@@ -4509,7 +4633,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -4539,7 +4663,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -4570,9 +4694,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -15
+   "dni_do_konca": -19
   },
   {
    "zrodlo": "pup",
@@ -4606,8 +4730,8 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
-   "status": "trwa (do wyczerpania środków)",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
+   "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
   {
@@ -4641,9 +4765,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -24
+   "dni_do_konca": -28
   },
   {
    "zrodlo": "pup",
@@ -4707,7 +4831,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-13T14:28:48+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -4778,7 +4902,7 @@
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -22
+   "dni_do_konca": -26
   },
   {
    "zrodlo": "pup",
@@ -4808,9 +4932,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -30
+   "dni_do_konca": -34
   },
   {
    "zrodlo": "pup",
@@ -4842,7 +4966,7 @@
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
    "ostatni_raz": "2026-12-11T06:33:15+00:00",
    "status": "zakończony",
-   "dni_do_konca": -29
+   "dni_do_konca": -33
   },
   {
    "zrodlo": "pup",
@@ -4902,7 +5026,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -4935,9 +5059,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -12
+   "dni_do_konca": -16
   },
   {
    "zrodlo": "pup",
@@ -4969,9 +5093,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -24
+   "dni_do_konca": -28
   },
   {
    "zrodlo": "pup",
@@ -5001,7 +5125,7 @@
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
    "ostatni_raz": "2026-11-29T14:08:17+00:00",
    "status": "zakończony",
-   "dni_do_konca": -20
+   "dni_do_konca": -24
   },
   {
    "zrodlo": "pup",
@@ -5033,7 +5157,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -5068,7 +5192,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -5168,9 +5292,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -22
+   "dni_do_konca": -26
   },
   {
    "zrodlo": "pup",
@@ -5198,7 +5322,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -5228,9 +5352,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -23
+   "dni_do_konca": -27
   },
   {
    "zrodlo": "pup",
@@ -5267,9 +5391,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -30
+   "dni_do_konca": -34
   },
   {
    "zrodlo": "pup",
@@ -5304,9 +5428,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -29
+   "dni_do_konca": -33
   },
   {
    "zrodlo": "pup",
@@ -5428,9 +5552,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-06T14:10:42+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -29
+   "dni_do_konca": -33
   },
   {
    "zrodlo": "pup",
@@ -5462,7 +5586,7 @@
    "pierwszy_raz": "2026-11-06T14:10:42+00:00",
    "ostatni_raz": "2026-12-12T06:30:28+00:00",
    "status": "zakończony",
-   "dni_do_konca": -54
+   "dni_do_konca": -58
   },
   {
    "zrodlo": "pup",
@@ -5490,7 +5614,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-06T14:10:42+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -5522,9 +5646,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-06T14:10:42+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -29
+   "dni_do_konca": -33
   },
   {
    "zrodlo": "pup",
@@ -5556,7 +5680,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-06T14:10:42+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -5650,9 +5774,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-05T14:31:28+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -32
+   "dni_do_konca": -36
   },
   {
    "zrodlo": "pup",
@@ -5690,7 +5814,7 @@
    "pierwszy_raz": "2026-11-05T14:31:28+00:00",
    "ostatni_raz": "2026-11-29T14:08:17+00:00",
    "status": "zakończony",
-   "dni_do_konca": -30
+   "dni_do_konca": -34
   },
   {
    "zrodlo": "pup",
@@ -5722,7 +5846,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-05T14:31:28+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -5762,7 +5886,7 @@
    "pierwszy_raz": "2026-11-04T14:23:29+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -24
+   "dni_do_konca": -28
   },
   {
    "zrodlo": "pup",
@@ -5792,9 +5916,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-04T14:23:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -110
+   "dni_do_konca": -114
   },
   {
    "zrodlo": "pup",
@@ -5830,9 +5954,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-11-04T14:23:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -117
+   "dni_do_konca": -121
   },
   {
    "zrodlo": "pup",
@@ -5860,9 +5984,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-05T14:31:28+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -38
+   "dni_do_konca": -42
   },
   {
    "zrodlo": "pup",
@@ -5894,7 +6018,7 @@
    "pierwszy_raz": "2026-11-04T14:23:29+00:00",
    "ostatni_raz": "2026-11-29T14:08:17+00:00",
    "status": "zakończony",
-   "dni_do_konca": -29
+   "dni_do_konca": -33
   },
   {
    "zrodlo": "pup",
@@ -5922,9 +6046,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-04T14:23:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -29
+   "dni_do_konca": -33
   },
   {
    "zrodlo": "zielonalinia",
@@ -5964,7 +6088,7 @@
    "pierwszy_raz": "2026-11-04T14:23:29+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -30
+   "dni_do_konca": -34
   },
   {
    "zrodlo": "pup",
@@ -5994,9 +6118,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-04T14:23:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -36
+   "dni_do_konca": -40
   },
   {
    "zrodlo": "pup",
@@ -6026,9 +6150,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-10T14:46:54+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -32
+   "dni_do_konca": -36
   },
   {
    "zrodlo": "pup",
@@ -6064,9 +6188,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-04T14:23:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -32
+   "dni_do_konca": -36
   },
   {
    "zrodlo": "zielonalinia",
@@ -6096,7 +6220,7 @@
    "pierwszy_raz": "2026-11-04T14:23:29+00:00",
    "ostatni_raz": "2026-11-13T14:28:48+00:00",
    "status": "zakończony",
-   "dni_do_konca": -32
+   "dni_do_konca": -36
   },
   {
    "zrodlo": "pup",
@@ -6130,7 +6254,7 @@
    "pierwszy_raz": "2026-11-05T14:31:28+00:00",
    "ostatni_raz": "2026-12-12T06:30:28+00:00",
    "status": "zakończony",
-   "dni_do_konca": -44
+   "dni_do_konca": -48
   },
   {
    "zrodlo": "pup",
@@ -6161,9 +6285,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-04T14:23:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -29
+   "dni_do_konca": -33
   },
   {
    "zrodlo": "zielonalinia",
@@ -6200,9 +6324,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -32
+   "dni_do_konca": -36
   },
   {
    "zrodlo": "pup",
@@ -6234,9 +6358,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -25
+   "dni_do_konca": -29
   },
   {
    "zrodlo": "pup",
@@ -6268,9 +6392,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -36
+   "dni_do_konca": -40
   },
   {
    "zrodlo": "pup",
@@ -6300,7 +6424,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -6363,7 +6487,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -6400,9 +6524,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -23
+   "dni_do_konca": -27
   },
   {
    "zrodlo": "pup",
@@ -6433,7 +6557,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -6500,9 +6624,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -45
+   "dni_do_konca": -49
   },
   {
    "zrodlo": "pup",
@@ -6568,7 +6692,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -25
+   "dni_do_konca": -29
   },
   {
    "zrodlo": "pup",
@@ -6633,7 +6757,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -6671,9 +6795,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -38
+   "dni_do_konca": -42
   },
   {
    "zrodlo": "pup",
@@ -6735,9 +6859,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -30
+   "dni_do_konca": -34
   },
   {
    "zrodlo": "pup",
@@ -6773,7 +6897,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-11-10T14:46:54+00:00",
    "status": "zakończony",
-   "dni_do_konca": -32
+   "dni_do_konca": -36
   },
   {
    "zrodlo": "pup",
@@ -6803,9 +6927,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -50
+   "dni_do_konca": -54
   },
   {
    "zrodlo": "pup",
@@ -6835,9 +6959,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -71
+   "dni_do_konca": -75
   },
   {
    "zrodlo": "zielonalinia",
@@ -6867,7 +6991,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-11-03T14:03:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -36
+   "dni_do_konca": -40
   },
   {
    "zrodlo": "pup",
@@ -6895,7 +7019,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -6929,7 +7053,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -6962,9 +7086,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -22
+   "dni_do_konca": -26
   },
   {
    "zrodlo": "pup",
@@ -6998,7 +7122,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -32
+   "dni_do_konca": -36
   },
   {
    "zrodlo": "pup",
@@ -7029,9 +7153,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -40
+   "dni_do_konca": -44
   },
   {
    "zrodlo": "pup",
@@ -7060,9 +7184,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -33
+   "dni_do_konca": -37
   },
   {
    "zrodlo": "pup",
@@ -7094,7 +7218,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -7159,7 +7283,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -7221,7 +7345,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -7255,7 +7379,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-12-06T14:19:02+00:00",
    "status": "zakończony",
-   "dni_do_konca": -40
+   "dni_do_konca": -44
   },
   {
    "zrodlo": "pup",
@@ -7289,7 +7413,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-11-29T14:08:17+00:00",
    "status": "zakończony",
-   "dni_do_konca": -61
+   "dni_do_konca": -65
   },
   {
    "zrodlo": "pup",
@@ -7352,7 +7476,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-12-06T14:19:02+00:00",
    "status": "zakończony",
-   "dni_do_konca": -43
+   "dni_do_konca": -47
   },
   {
    "zrodlo": "pup",
@@ -7380,9 +7504,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -22
+   "dni_do_konca": -26
   },
   {
    "zrodlo": "pup",
@@ -7412,7 +7536,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -7442,7 +7566,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -7474,7 +7598,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -7504,7 +7628,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -7569,9 +7693,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -43
+   "dni_do_konca": -47
   },
   {
    "zrodlo": "zielonalinia",
@@ -7602,7 +7726,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-11-11T14:08:15+00:00",
    "status": "zakończony",
-   "dni_do_konca": -36
+   "dni_do_konca": -40
   },
   {
    "zrodlo": "pup",
@@ -7694,9 +7818,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -43
+   "dni_do_konca": -47
   },
   {
    "zrodlo": "pup",
@@ -7788,7 +7912,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-11-17T14:18:10+00:00",
    "status": "zakończony",
-   "dni_do_konca": -43
+   "dni_do_konca": -47
   },
   {
    "zrodlo": "pup",
@@ -7912,7 +8036,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-11-13T14:28:48+00:00",
    "status": "zakończony",
-   "dni_do_konca": -50
+   "dni_do_konca": -54
   },
   {
    "zrodlo": "pup",
@@ -7942,9 +8066,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -45
+   "dni_do_konca": -49
   },
   {
    "zrodlo": "pup",
@@ -7972,7 +8096,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -8002,9 +8126,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -36
+   "dni_do_konca": -40
   },
   {
    "zrodlo": "zielonalinia",
@@ -8033,9 +8157,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -43
+   "dni_do_konca": -47
   },
   {
    "zrodlo": "pup",
@@ -8127,7 +8251,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -8159,7 +8283,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -8191,7 +8315,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -51
+   "dni_do_konca": -55
   },
   {
    "zrodlo": "pup",
@@ -8223,7 +8347,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-11-29T14:08:17+00:00",
    "status": "zakończony",
-   "dni_do_konca": -45
+   "dni_do_konca": -49
   },
   {
    "zrodlo": "pup",
@@ -8347,7 +8471,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -8377,7 +8501,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -8409,7 +8533,7 @@
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -43
+   "dni_do_konca": -47
   },
   {
    "zrodlo": "pup",
@@ -8467,7 +8591,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -8501,7 +8625,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -8533,7 +8657,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -8573,9 +8697,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -45
+   "dni_do_konca": -49
   },
   {
    "zrodlo": "pup",
@@ -8603,7 +8727,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -8635,7 +8759,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -8674,7 +8798,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -50
+   "dni_do_konca": -54
   },
   {
    "zrodlo": "pup",
@@ -8705,9 +8829,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -44
+   "dni_do_konca": -48
   },
   {
    "zrodlo": "pup",
@@ -8739,7 +8863,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-12-06T14:19:02+00:00",
    "status": "zakończony",
-   "dni_do_konca": -25
+   "dni_do_konca": -29
   },
   {
    "zrodlo": "zielonalinia",
@@ -8772,7 +8896,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-06T14:10:42+00:00",
    "status": "zakończony",
-   "dni_do_konca": -54
+   "dni_do_konca": -58
   },
   {
    "zrodlo": "pup",
@@ -8802,9 +8926,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -43
+   "dni_do_konca": -47
   },
   {
    "zrodlo": "pup",
@@ -8836,7 +8960,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-05T14:31:28+00:00",
    "status": "trwa",
-   "dni_do_konca": 116
+   "dni_do_konca": 112
   },
   {
    "zrodlo": "pup",
@@ -8870,7 +8994,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -52
+   "dni_do_konca": -56
   },
   {
    "zrodlo": "pup",
@@ -8900,7 +9024,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-11-03T14:03:31+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -8939,7 +9063,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-06T14:10:42+00:00",
    "status": "zakończony",
-   "dni_do_konca": -57
+   "dni_do_konca": -61
   },
   {
    "zrodlo": "pup",
@@ -9038,7 +9162,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -42
+   "dni_do_konca": -46
   },
   {
    "zrodlo": "pup",
@@ -9072,7 +9196,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -54
+   "dni_do_konca": -58
   },
   {
    "zrodlo": "pup",
@@ -9106,7 +9230,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-03T14:03:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -47
+   "dni_do_konca": -51
   },
   {
    "zrodlo": "pup",
@@ -9140,7 +9264,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-13T14:28:48+00:00",
    "status": "zakończony",
-   "dni_do_konca": -57
+   "dni_do_konca": -61
   },
   {
    "zrodlo": "zielonalinia",
@@ -9173,7 +9297,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -43
+   "dni_do_konca": -47
   },
   {
    "zrodlo": "pup",
@@ -9237,7 +9361,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -53
+   "dni_do_konca": -57
   },
   {
    "zrodlo": "pup",
@@ -9265,7 +9389,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -9298,7 +9422,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -9328,7 +9452,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -9391,9 +9515,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -53
+   "dni_do_konca": -57
   },
   {
    "zrodlo": "pup",
@@ -9417,14 +9541,14 @@
    ],
    "liczba_miejsc": null,
    "grupy_docelowe": [],
-   "wstrzymany": "",
+   "wstrzymany": "2026-12-14",
    "klucz": "https://swiebodzin.praca.gov.pl/-/konkurs-na-dotacje-wspolfinansowany-ze-srodkow-europejskiego-funduszu-spolecznego-plus-efs-2",
    "zrodla": [
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
-   "status": "prawdopodobnie nieaktualny",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
+   "status": "zakończony",
    "dni_do_konca": null
   },
   {
@@ -9457,7 +9581,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -80
+   "dni_do_konca": -84
   },
   {
    "zrodlo": "pup",
@@ -9489,9 +9613,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -59
+   "dni_do_konca": -63
   },
   {
    "zrodlo": "pup",
@@ -9552,9 +9676,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -57
+   "dni_do_konca": -61
   },
   {
    "zrodlo": "zielonalinia",
@@ -9677,9 +9801,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -50
+   "dni_do_konca": -54
   },
   {
    "zrodlo": "pup",
@@ -9777,7 +9901,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-12-06T14:19:02+00:00",
    "status": "zakończony",
-   "dni_do_konca": -45
+   "dni_do_konca": -49
   },
   {
    "zrodlo": "pup",
@@ -9807,7 +9931,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-11-29T14:08:17+00:00",
    "status": "zakończony",
-   "dni_do_konca": -43
+   "dni_do_konca": -47
   },
   {
    "zrodlo": "pup",
@@ -9867,7 +9991,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -9897,7 +10021,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -9927,7 +10051,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -9995,7 +10119,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-19T14:20:49+00:00",
    "status": "zakończony",
-   "dni_do_konca": -61
+   "dni_do_konca": -65
   },
   {
    "zrodlo": "pup",
@@ -10094,7 +10218,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -57
+   "dni_do_konca": -61
   },
   {
    "zrodlo": "pup",
@@ -10193,9 +10317,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -44
+   "dni_do_konca": -48
   },
   {
    "zrodlo": "pup",
@@ -10227,7 +10351,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "trwa",
-   "dni_do_konca": 116
+   "dni_do_konca": 112
   },
   {
    "zrodlo": "pup",
@@ -10255,9 +10379,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -57
+   "dni_do_konca": -61
   },
   {
    "zrodlo": "pup",
@@ -10287,7 +10411,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -10317,7 +10441,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -10349,7 +10473,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -10411,7 +10535,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -10441,9 +10565,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -59
+   "dni_do_konca": -63
   },
   {
    "zrodlo": "pup",
@@ -10579,7 +10703,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-11-06T14:10:42+00:00",
    "status": "zakończony",
-   "dni_do_konca": -61
+   "dni_do_konca": -65
   },
   {
    "zrodlo": "pup",
@@ -10667,9 +10791,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -57
+   "dni_do_konca": -61
   },
   {
    "zrodlo": "pup",
@@ -10765,7 +10889,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -59
+   "dni_do_konca": -63
   },
   {
    "zrodlo": "pup",
@@ -10797,9 +10921,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -51
+   "dni_do_konca": -55
   },
   {
    "zrodlo": "pup",
@@ -10833,7 +10957,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -94
+   "dni_do_konca": -98
   },
   {
    "zrodlo": "zielonalinia",
@@ -10868,7 +10992,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -64
+   "dni_do_konca": -68
   },
   {
    "zrodlo": "zielonalinia",
@@ -10904,7 +11028,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -58
+   "dni_do_konca": -62
   },
   {
    "zrodlo": "pup",
@@ -11056,7 +11180,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -11116,7 +11240,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -11148,7 +11272,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -11180,9 +11304,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -64
+   "dni_do_konca": -68
   },
   {
    "zrodlo": "pup",
@@ -11215,7 +11339,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-12-06T14:19:02+00:00",
    "status": "zakończony",
-   "dni_do_konca": -57
+   "dni_do_konca": -61
   },
   {
    "zrodlo": "pup",
@@ -11248,9 +11372,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -54
+   "dni_do_konca": -58
   },
   {
    "zrodlo": "pup",
@@ -11282,7 +11406,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-29T14:08:17+00:00",
    "status": "zakończony",
-   "dni_do_konca": -71
+   "dni_do_konca": -75
   },
   {
    "zrodlo": "zielonalinia",
@@ -11315,7 +11439,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -59
+   "dni_do_konca": -63
   },
   {
    "zrodlo": "pup",
@@ -11411,7 +11535,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -11441,7 +11565,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -11471,7 +11595,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -11501,7 +11625,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -11534,7 +11658,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-11-29T14:08:17+00:00",
    "status": "zakończony",
-   "dni_do_konca": -66
+   "dni_do_konca": -70
   },
   {
    "zrodlo": "pup",
@@ -11602,7 +11726,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -66
+   "dni_do_konca": -70
   },
   {
    "zrodlo": "pup",
@@ -11664,7 +11788,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -66
+   "dni_do_konca": -70
   },
   {
    "zrodlo": "zielonalinia",
@@ -11693,9 +11817,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -73
+   "dni_do_konca": -77
   },
   {
    "zrodlo": "pup",
@@ -11725,7 +11849,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-06T14:10:42+00:00",
    "status": "zakończony",
-   "dni_do_konca": -74
+   "dni_do_konca": -78
   },
   {
    "zrodlo": "pup",
@@ -11755,7 +11879,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -101
+   "dni_do_konca": -105
   },
   {
    "zrodlo": "pup",
@@ -11783,7 +11907,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -11850,7 +11974,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -74
+   "dni_do_konca": -78
   },
   {
    "zrodlo": "pup",
@@ -11878,7 +12002,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -11904,14 +12028,14 @@
    ],
    "liczba_miejsc": null,
    "grupy_docelowe": [],
-   "wstrzymany": "",
+   "wstrzymany": "2026-12-14",
    "klucz": "https://swiebodzin.praca.gov.pl/-/konkurs-na-dotacje-wspolfinansowany-ze-srodkow-europejskiego-funduszu-spolecznego-plus-efs-1",
    "zrodla": [
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
-   "status": "prawdopodobnie nieaktualny",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
+   "status": "zakończony",
    "dni_do_konca": null
   },
   {
@@ -11942,7 +12066,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -71
+   "dni_do_konca": -75
   },
   {
    "zrodlo": "pup",
@@ -11970,7 +12094,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -12031,7 +12155,7 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -12068,7 +12192,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -74
+   "dni_do_konca": -78
   },
   {
    "zrodlo": "pup",
@@ -12096,7 +12220,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -12130,7 +12254,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -72
+   "dni_do_konca": -76
   },
   {
    "zrodlo": "pup",
@@ -12190,7 +12314,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -12225,7 +12349,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-11-29T14:08:17+00:00",
    "status": "zakończony",
-   "dni_do_konca": -78
+   "dni_do_konca": -82
   },
   {
    "zrodlo": "pup",
@@ -12289,9 +12413,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -73
+   "dni_do_konca": -77
   },
   {
    "zrodlo": "pup",
@@ -12321,9 +12445,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -79
+   "dni_do_konca": -83
   },
   {
    "zrodlo": "pup",
@@ -12353,9 +12477,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -79
+   "dni_do_konca": -83
   },
   {
    "zrodlo": "pup",
@@ -12387,7 +12511,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -73
+   "dni_do_konca": -77
   },
   {
    "zrodlo": "pup",
@@ -12415,7 +12539,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -12477,7 +12601,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-11T14:08:15+00:00",
    "status": "zakończony",
-   "dni_do_konca": -68
+   "dni_do_konca": -72
   },
   {
    "zrodlo": "pup",
@@ -12505,7 +12629,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -12569,7 +12693,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -12601,7 +12725,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -12631,9 +12755,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -59
+   "dni_do_konca": -63
   },
   {
    "zrodlo": "pup",
@@ -12727,7 +12851,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -12764,7 +12888,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -78
+   "dni_do_konca": -82
   },
   {
    "zrodlo": "pup",
@@ -12796,7 +12920,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-05T14:31:28+00:00",
    "status": "zakończony",
-   "dni_do_konca": -71
+   "dni_do_konca": -75
   },
   {
    "zrodlo": "pup",
@@ -12824,7 +12948,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -12854,9 +12978,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -73
+   "dni_do_konca": -77
   },
   {
    "zrodlo": "pup",
@@ -12920,7 +13044,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -78
+   "dni_do_konca": -82
   },
   {
    "zrodlo": "pup",
@@ -12950,7 +13074,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -12982,7 +13106,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -13014,7 +13138,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -82
+   "dni_do_konca": -86
   },
   {
    "zrodlo": "pup",
@@ -13044,7 +13168,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -13076,7 +13200,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -74
+   "dni_do_konca": -78
   },
   {
    "zrodlo": "pup",
@@ -13104,9 +13228,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -71
+   "dni_do_konca": -75
   },
   {
    "zrodlo": "pup",
@@ -13172,7 +13296,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -138
+   "dni_do_konca": -142
   },
   {
    "zrodlo": "zielonalinia",
@@ -13201,9 +13325,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-11-29T14:08:17+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -78
+   "dni_do_konca": -82
   },
   {
    "zrodlo": "pup",
@@ -13231,7 +13355,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -13395,7 +13519,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-22T14:28:45+00:00",
    "status": "zakończony",
-   "dni_do_konca": -86
+   "dni_do_konca": -90
   },
   {
    "zrodlo": "pup",
@@ -13427,7 +13551,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -13457,7 +13581,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -13525,7 +13649,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -13557,7 +13681,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -13745,7 +13869,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -13775,7 +13899,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -13838,9 +13962,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -85
+   "dni_do_konca": -89
   },
   {
    "zrodlo": "pup",
@@ -13874,7 +13998,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -14096,7 +14220,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -14130,7 +14254,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -14164,7 +14288,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -14198,7 +14322,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -71
+   "dni_do_konca": -75
   },
   {
    "zrodlo": "pup",
@@ -14228,7 +14352,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -14318,7 +14442,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -14352,7 +14476,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -14512,7 +14636,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -94
+   "dni_do_konca": -98
   },
   {
    "zrodlo": "pup",
@@ -14574,7 +14698,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -14746,8 +14870,8 @@
    "pup_id": "dabrowagornicza",
    "pup_nazwa": "Powiatowy Urząd Pracy w Dąbrowie Górniczej",
    "wojewodztwo": "śląskie",
-   "tresc": "W dniach 28-30 września 2026 r. Powiatowy Urząd Pracy w Dąbrowie Górniczej przeprowadzi nabór wniosków o dofinansowanie podjęcia działalności gospodarczej. O wsparcie mogą ubiegać się osoby bezrobotne zarejestrowane w tamtejszym PUP, w szczególności: osoby młode (18-29 lat), w szczególności: z grupy NEET, samotnie wychowujące dzieci, opuszczające pieczę zastępczą, pochodzenia migranckiego, osoby znajdujące się w najtrudniejszej sytuacji na rynku pracy, tj.: kobiety, w wieku 50 lat i więcej, osoby z niepełnosprawnościami (OzN), długotrwale bezrobotne, o niskich kwalifikacjach. Szczegółowe informacje, w tym wymagane dokumenty, znajdują się na stronie urzędu.",
-   "url_urzedu": "https://dabrowagornicza.praca.gov.pl/-/nabor-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-fesl-ii-1",
+   "tresc": "Nabór wniosków o dofinansowanie podjęcia działalności gospodarczej w ramach projektu „Aktywizacja osób bezrobotnych zarejestrowanych w Powiatowym Urzędzie Pracy w Dąbrowie Górniczej II” współfinansowanego przez Unię Europejską ze środków Europejskiego Funduszu Społecznego Plus w ramach regionalnego programu Fundusze Europejskie dla Śląskiego 2021-2027 prowadzony był w dniach 28-30 września 2026 r. Wnioski złożyły 72 osoby (26 kobiet i 46 mężczyzn), w tym 25 osób do 30 roku życia (10 kobiet i 15 mężczyzn) oraz 47 osób powyżej 30 roku życia (16 kobiet i 31 mężczyzn). Łączna kwota wnioskowanego dofinansowania wyniosła 3 257 689,81zł. Pozytywnie rozpatrzyliśmy wnioski 23 osób (12 kobiet i 11 mężczyzn), jedna osoba została zrekrutowana do projektu w ramach działań zaradczo naprawczych. Dofinansowanie otrzymało 9 osób do 30 roku życia (5 kobiet i 4 mężczyzn) i 14 osób powyżej 30 roku życia (7 kobiet i 7 mężczyzn). Na rozpoczęcie działalności gospodarczej w ramach tego naboru przyznaliśmy łącznie 1 007 866,67 zł. Kto otrzymał wsparcie? (Struktura wg PKD) Dofinansowanie trafiło do Wnioskodawców reprezentujących różnorodne sektory gospodarki. Największym sukcesem cieszyły się następujące branże (według sekcji PKD) 96.22.Z Działalność w zakresie pielęgnacji urody i pozostała działalność kosmetyczna (makijaż permanentny brwi i usta, epilacja laserowa, laserowe usuwania tatuażu i makijazu, peeling węglowy, itp.), 82.10.Z Działalność związana z administracyjną obsługą biura, włączając działalność wspomagającą, 43.35.Z Wykonywanie pozostałych robót budowlanych wykończeniowych, 43.22.Z Wykonywanie instalacji wodno-kanalizacyjnych, cieplnych i klimatyzacyjnych, 33.11.Z Naprawa i konserwacja metalowych wyrobów gotowych, 47.71.Z Sprzedaż detaliczna odzieży, 43.33.Z Posadzkarstwo; tapetowanie i oblicowywanie ścian, 81.21.Z Niespecjalistyczne sprzątanie budynków, 56.11.Z Restauracje (pizzeria), 73.11.Z Działalność agencji reklamowych, 69.20.B Doradztwo podatkowe, 71.11.Z Działalność w zakresie architektury, 86.99.D Działalność w zakresie pozostałej opieki zdrowotnej (mobilne usługi podologiczne), 59.11.Z Działalność związana z produkcją filmów, nagrań wideo i programów telewizyjnych, 74.13.Z Działalność w zakresie projektowania wnętrz, 95.31.A Naprawa mechaniczna i serwisowa pojazdów silnikowych, z wyłączeniem motocykli, 96.99.Z Pozostała działalność usługowa, gdzie indziej niesklasyfikowana (usługi groomerskie). Gratulujemy wszystkim, którzy zdobyli dofinansowanie i życzymy sukcesów w prowadzeniu własnej firmy!",
+   "url_urzedu": "https://dabrowagornicza.praca.gov.pl/-/podsumowanie-naboru-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-fesl-ii-1",
    "kategoria": "dotacja_dzialalnosc",
    "pewnosc": "wysoka",
    "nabor_od": "2026-09-28",
@@ -14755,23 +14879,27 @@
    "tryb": "terminowy",
    "kwota_max_zl": null,
    "kwota_opis": "",
-   "zrodla_finansowania": [],
+   "zrodla_finansowania": [
+    "EFS+"
+   ],
    "liczba_miejsc": null,
    "grupy_docelowe": [
+    "30+",
     "do 30 lat",
-    "kobiety",
     "długotrwale bezrobotni",
+    "kobiety",
     "osoby z niepełnosprawnością"
    ],
    "wstrzymany": "",
    "klucz": "zl#pup-dabrowa-gornicza-nabor-wnioskow-o-dofinansowanie-podjecia-dzialalnosci-gospodarczej-2",
    "zrodla": [
+    "pup",
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-10-14T20:49:27+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -73
+   "dni_do_konca": -77
   },
   {
    "zrodlo": "pup",
@@ -14835,7 +14963,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-19T14:20:49+00:00",
    "status": "zakończony",
-   "dni_do_konca": -94
+   "dni_do_konca": -98
   },
   {
    "zrodlo": "pup",
@@ -14863,9 +14991,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -85
+   "dni_do_konca": -89
   },
   {
    "zrodlo": "pup",
@@ -14926,9 +15054,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -85
+   "dni_do_konca": -89
   },
   {
    "zrodlo": "pup",
@@ -14958,7 +15086,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -14988,7 +15116,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -15057,7 +15185,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -96
+   "dni_do_konca": -100
   },
   {
    "zrodlo": "pup",
@@ -15089,7 +15217,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -93
+   "dni_do_konca": -97
   },
   {
    "zrodlo": "pup",
@@ -15147,7 +15275,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -15215,9 +15343,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -101
+   "dni_do_konca": -105
   },
   {
    "zrodlo": "pup",
@@ -15309,9 +15437,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -94
+   "dni_do_konca": -98
   },
   {
    "zrodlo": "pup",
@@ -15341,7 +15469,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -15373,7 +15501,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-13T14:28:48+00:00",
    "status": "zakończony",
-   "dni_do_konca": -101
+   "dni_do_konca": -105
   },
   {
    "zrodlo": "pup",
@@ -15437,7 +15565,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -94
+   "dni_do_konca": -98
   },
   {
    "zrodlo": "pup",
@@ -15467,7 +15595,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -15499,9 +15627,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -101
+   "dni_do_konca": -105
   },
   {
    "zrodlo": "pup",
@@ -15529,7 +15657,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -15619,7 +15747,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -15656,7 +15784,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-12-12T06:30:28+00:00",
    "status": "zakończony",
-   "dni_do_konca": -92
+   "dni_do_konca": -96
   },
   {
    "zrodlo": "pup",
@@ -15718,7 +15846,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -101
+   "dni_do_konca": -105
   },
   {
    "zrodlo": "pup",
@@ -15749,9 +15877,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -106
+   "dni_do_konca": -110
   },
   {
    "zrodlo": "pup",
@@ -15809,7 +15937,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -15839,7 +15967,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -15873,7 +16001,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -100
+   "dni_do_konca": -104
   },
   {
    "zrodlo": "pup",
@@ -15942,7 +16070,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -99
+   "dni_do_konca": -103
   },
   {
    "zrodlo": "zielonalinia",
@@ -16002,7 +16130,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -16034,7 +16162,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -16064,7 +16192,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -16190,7 +16318,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -116
+   "dni_do_konca": -120
   },
   {
    "zrodlo": "pup",
@@ -16248,7 +16376,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -16280,7 +16408,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -16340,7 +16468,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -16402,7 +16530,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -85
+   "dni_do_konca": -89
   },
   {
    "zrodlo": "pup",
@@ -16430,7 +16558,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -16586,7 +16714,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-12-12T06:30:28+00:00",
    "status": "zakończony",
-   "dni_do_konca": -108
+   "dni_do_konca": -112
   },
   {
    "zrodlo": "pup",
@@ -16710,7 +16838,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -120
+   "dni_do_konca": -124
   },
   {
    "zrodlo": "pup",
@@ -16738,7 +16866,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -16770,7 +16898,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -16800,7 +16928,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -16834,7 +16962,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -16962,7 +17090,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -16998,7 +17126,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -120
+   "dni_do_konca": -124
   },
   {
    "zrodlo": "zielonalinia",
@@ -17029,9 +17157,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -113
+   "dni_do_konca": -117
   },
   {
    "zrodlo": "pup",
@@ -17063,7 +17191,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-11-17T14:18:10+00:00",
    "status": "zakończony",
-   "dni_do_konca": -106
+   "dni_do_konca": -110
   },
   {
    "zrodlo": "pup",
@@ -17095,7 +17223,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -17191,9 +17319,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -129
+   "dni_do_konca": -133
   },
   {
    "zrodlo": "pup",
@@ -17414,7 +17542,7 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -17446,7 +17574,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -122
+   "dni_do_konca": -126
   },
   {
    "zrodlo": "pup",
@@ -17478,7 +17606,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -17510,7 +17638,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -124
+   "dni_do_konca": -128
   },
   {
    "zrodlo": "pup",
@@ -17574,7 +17702,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -136
+   "dni_do_konca": -140
   },
   {
    "zrodlo": "zielonalinia",
@@ -17607,7 +17735,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -135
+   "dni_do_konca": -139
   },
   {
    "zrodlo": "zielonalinia",
@@ -17672,7 +17800,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-11-03T14:03:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -75
+   "dni_do_konca": -79
   },
   {
    "zrodlo": "zielonalinia",
@@ -17838,7 +17966,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -141
+   "dni_do_konca": -145
   },
   {
    "zrodlo": "zielonalinia",
@@ -17868,7 +17996,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -141
+   "dni_do_konca": -145
   },
   {
    "zrodlo": "pup",
@@ -17898,9 +18026,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -141
+   "dni_do_konca": -145
   },
   {
    "zrodlo": "pup",
@@ -17996,7 +18124,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -142
+   "dni_do_konca": -146
   },
   {
    "zrodlo": "zielonalinia",
@@ -18028,7 +18156,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -155
+   "dni_do_konca": -159
   },
   {
    "zrodlo": "zielonalinia",
@@ -18131,7 +18259,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-12-06T14:19:02+00:00",
    "status": "zakończony",
-   "dni_do_konca": -155
+   "dni_do_konca": -159
   },
   {
    "zrodlo": "zielonalinia",
@@ -18163,7 +18291,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -163
+   "dni_do_konca": -167
   },
   {
    "zrodlo": "pup",
@@ -18191,9 +18319,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -162
+   "dni_do_konca": -166
   },
   {
    "zrodlo": "zielonalinia",
@@ -18349,7 +18477,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -165
+   "dni_do_konca": -169
   },
   {
    "zrodlo": "zielonalinia",
@@ -18381,7 +18509,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -158
+   "dni_do_konca": -162
   },
   {
    "zrodlo": "zielonalinia",
@@ -18444,9 +18572,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -157
+   "dni_do_konca": -161
   },
   {
    "zrodlo": "zielonalinia",
@@ -18575,7 +18703,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -18607,7 +18735,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -176
+   "dni_do_konca": -180
   },
   {
    "zrodlo": "pup",
@@ -18672,7 +18800,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -171
+   "dni_do_konca": -175
   },
   {
    "zrodlo": "zielonalinia",
@@ -18706,7 +18834,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -165
+   "dni_do_konca": -169
   },
   {
    "zrodlo": "zielonalinia",
@@ -18736,7 +18864,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -169
+   "dni_do_konca": -173
   },
   {
    "zrodlo": "zielonalinia",
@@ -18768,7 +18896,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -179
+   "dni_do_konca": -183
   },
   {
    "zrodlo": "zielonalinia",
@@ -18800,7 +18928,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -176
+   "dni_do_konca": -180
   },
   {
    "zrodlo": "zielonalinia",
@@ -18835,7 +18963,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -183
+   "dni_do_konca": -187
   },
   {
    "zrodlo": "zielonalinia",
@@ -18865,7 +18993,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -178
+   "dni_do_konca": -182
   },
   {
    "zrodlo": "zielonalinia",
@@ -18903,7 +19031,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-11-29T14:08:17+00:00",
    "status": "zakończony",
-   "dni_do_konca": -183
+   "dni_do_konca": -187
   },
   {
    "zrodlo": "zielonalinia",
@@ -18933,7 +19061,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -183
+   "dni_do_konca": -187
   },
   {
    "zrodlo": "zielonalinia",
@@ -18993,7 +19121,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -184
+   "dni_do_konca": -188
   },
   {
    "zrodlo": "zielonalinia",
@@ -19026,7 +19154,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -192
+   "dni_do_konca": -196
   },
   {
    "zrodlo": "zielonalinia",
@@ -19059,7 +19187,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -197
+   "dni_do_konca": -201
   },
   {
    "zrodlo": "pup",
@@ -19125,7 +19253,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -180
+   "dni_do_konca": -184
   },
   {
    "zrodlo": "zielonalinia",
@@ -19189,7 +19317,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -206
+   "dni_do_konca": -210
   },
   {
    "zrodlo": "pup",
@@ -19219,7 +19347,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-12-06T14:19:02+00:00",
    "status": "zakończony",
-   "dni_do_konca": -204
+   "dni_do_konca": -208
   },
   {
    "zrodlo": "zielonalinia",
@@ -19250,7 +19378,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-11-06T14:10:42+00:00",
    "status": "zakończony",
-   "dni_do_konca": -232
+   "dni_do_konca": -236
   },
   {
    "zrodlo": "zielonalinia",
@@ -19282,7 +19410,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -186
+   "dni_do_konca": -190
   },
   {
    "zrodlo": "zielonalinia",
@@ -19317,7 +19445,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -204
+   "dni_do_konca": -208
   },
   {
    "zrodlo": "zielonalinia",
@@ -19485,7 +19613,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -208
+   "dni_do_konca": -212
   },
   {
    "zrodlo": "zielonalinia",
@@ -19521,7 +19649,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -212
+   "dni_do_konca": -216
   },
   {
    "zrodlo": "zielonalinia",
@@ -19581,7 +19709,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -226
+   "dni_do_konca": -230
   },
   {
    "zrodlo": "zielonalinia",
@@ -19611,7 +19739,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -220
+   "dni_do_konca": -224
   },
   {
    "zrodlo": "zielonalinia",
@@ -19645,7 +19773,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -204
+   "dni_do_konca": -208
   },
   {
    "zrodlo": "pup",
@@ -19673,7 +19801,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -19705,7 +19833,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -226
+   "dni_do_konca": -230
   },
   {
    "zrodlo": "zielonalinia",
@@ -19735,7 +19863,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -211
+   "dni_do_konca": -215
   },
   {
    "zrodlo": "zielonalinia",
@@ -19765,7 +19893,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -228
+   "dni_do_konca": -232
   },
   {
    "zrodlo": "zielonalinia",
@@ -19799,7 +19927,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -227
+   "dni_do_konca": -231
   },
   {
    "zrodlo": "pup",
@@ -19829,7 +19957,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -19865,7 +19993,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -220
+   "dni_do_konca": -224
   },
   {
    "zrodlo": "zielonalinia",
@@ -19897,7 +20025,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -226
+   "dni_do_konca": -230
   },
   {
    "zrodlo": "zielonalinia",
@@ -19927,7 +20055,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -226
+   "dni_do_konca": -230
   },
   {
    "zrodlo": "zielonalinia",
@@ -19991,7 +20119,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -213
+   "dni_do_konca": -217
   },
   {
    "zrodlo": "zielonalinia",
@@ -20023,7 +20151,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -239
+   "dni_do_konca": -243
   },
   {
    "zrodlo": "zielonalinia",
@@ -20053,7 +20181,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -229
+   "dni_do_konca": -233
   },
   {
    "zrodlo": "zielonalinia",
@@ -20085,7 +20213,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -242
+   "dni_do_konca": -246
   },
   {
    "zrodlo": "pup",
@@ -20113,7 +20241,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   },
@@ -20181,7 +20309,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -239
+   "dni_do_konca": -243
   },
   {
    "zrodlo": "zielonalinia",
@@ -20211,7 +20339,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -246
+   "dni_do_konca": -250
   },
   {
    "zrodlo": "zielonalinia",
@@ -20243,7 +20371,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -246
+   "dni_do_konca": -250
   },
   {
    "zrodlo": "zielonalinia",
@@ -20273,7 +20401,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -235
+   "dni_do_konca": -239
   },
   {
    "zrodlo": "zielonalinia",
@@ -20337,7 +20465,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -232
+   "dni_do_konca": -236
   },
   {
    "zrodlo": "zielonalinia",
@@ -20399,7 +20527,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -253
+   "dni_do_konca": -257
   },
   {
    "zrodlo": "pup",
@@ -20429,9 +20557,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -246
+   "dni_do_konca": -250
   },
   {
    "zrodlo": "zielonalinia",
@@ -20465,7 +20593,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -247
+   "dni_do_konca": -251
   },
   {
    "zrodlo": "zielonalinia",
@@ -20497,7 +20625,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -249
+   "dni_do_konca": -253
   },
   {
    "zrodlo": "zielonalinia",
@@ -20529,7 +20657,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -257
+   "dni_do_konca": -261
   },
   {
    "zrodlo": "zielonalinia",
@@ -20596,9 +20724,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -45
+   "dni_do_konca": -49
   },
   {
    "zrodlo": "zielonalinia",
@@ -20635,7 +20763,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -262
+   "dni_do_konca": -266
   },
   {
    "zrodlo": "zielonalinia",
@@ -20672,7 +20800,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -260
+   "dni_do_konca": -264
   },
   {
    "zrodlo": "zielonalinia",
@@ -20734,7 +20862,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -239
+   "dni_do_konca": -243
   },
   {
    "zrodlo": "zielonalinia",
@@ -20768,7 +20896,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -271
+   "dni_do_konca": -275
   },
   {
    "zrodlo": "zielonalinia",
@@ -20805,7 +20933,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -267
+   "dni_do_konca": -271
   },
   {
    "zrodlo": "zielonalinia",
@@ -20841,7 +20969,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -269
+   "dni_do_konca": -273
   },
   {
    "zrodlo": "zielonalinia",
@@ -20908,7 +21036,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -256
+   "dni_do_konca": -260
   },
   {
    "zrodlo": "zielonalinia",
@@ -20944,7 +21072,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -274
+   "dni_do_konca": -278
   },
   {
    "zrodlo": "zielonalinia",
@@ -20973,9 +21101,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -267
+   "dni_do_konca": -271
   },
   {
    "zrodlo": "zielonalinia",
@@ -21071,7 +21199,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -278
+   "dni_do_konca": -282
   },
   {
    "zrodlo": "pup",
@@ -21129,7 +21257,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -21161,7 +21289,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -288
+   "dni_do_konca": -292
   },
   {
    "zrodlo": "zielonalinia",
@@ -21219,9 +21347,9 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -287
+   "dni_do_konca": -291
   },
   {
    "zrodlo": "zielonalinia",
@@ -21283,7 +21411,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -295
+   "dni_do_konca": -299
   },
   {
    "zrodlo": "zielonalinia",
@@ -21378,7 +21506,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -284
+   "dni_do_konca": -288
   },
   {
    "zrodlo": "pup",
@@ -21406,7 +21534,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "prawdopodobnie nieaktualny",
    "dni_do_konca": null
   },
@@ -21440,7 +21568,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -283
+   "dni_do_konca": -287
   },
   {
    "zrodlo": "zielonalinia",
@@ -21504,9 +21632,9 @@
     "zielonalinia"
    ],
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
-   "dni_do_konca": -292
+   "dni_do_konca": -296
   },
   {
    "zrodlo": "zielonalinia",
@@ -21536,7 +21664,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -298
+   "dni_do_konca": -302
   },
   {
    "zrodlo": "zielonalinia",
@@ -21568,7 +21696,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -302
+   "dni_do_konca": -306
   },
   {
    "zrodlo": "zielonalinia",
@@ -21598,7 +21726,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -302
+   "dni_do_konca": -306
   },
   {
    "zrodlo": "zielonalinia",
@@ -21630,7 +21758,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -325
+   "dni_do_konca": -329
   },
   {
    "zrodlo": "zielonalinia",
@@ -21660,7 +21788,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -302
+   "dni_do_konca": -306
   },
   {
    "zrodlo": "pup",
@@ -21690,7 +21818,7 @@
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
    "ostatni_raz": "2026-10-19T13:00:29+00:00",
    "status": "zakończony",
-   "dni_do_konca": -316
+   "dni_do_konca": -320
   },
   {
    "zrodlo": "zielonalinia",
@@ -21750,7 +21878,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -317
+   "dni_do_konca": -321
   },
   {
    "zrodlo": "zielonalinia",
@@ -21780,7 +21908,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -309
+   "dni_do_konca": -313
   },
   {
    "zrodlo": "zielonalinia",
@@ -21812,7 +21940,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -73
+   "dni_do_konca": -77
   },
   {
    "zrodlo": "zielonalinia",
@@ -21844,7 +21972,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -320
+   "dni_do_konca": -324
   },
   {
    "zrodlo": "zielonalinia",
@@ -21876,7 +22004,7 @@
    "pierwszy_raz": "2026-10-14T20:49:27+00:00",
    "ostatni_raz": "2026-10-14T20:49:27+00:00",
    "status": "zakończony",
-   "dni_do_konca": -316
+   "dni_do_konca": -320
   },
   {
    "zrodlo": "pup",
@@ -21904,7 +22032,7 @@
     "pup"
    ],
    "pierwszy_raz": "2026-10-19T13:00:29+00:00",
-   "ostatni_raz": "2026-12-12T06:30:28+00:00",
+   "ostatni_raz": "2026-12-16T06:30:31+00:00",
    "status": "zakończony",
    "dni_do_konca": null
   }
