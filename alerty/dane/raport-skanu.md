@@ -1,16 +1,16 @@
 # Raport skanu naborów PUP – 16.12.2026
 
-Ostatni skan: 2026-12-16T06:30:31+00:00. Plik danych: `dane/nabory-2026.json`.
+Ostatni skan: 2026-12-16T06:57:55+00:00. Plik danych: `dane/nabory-2026.json`.
 
 ## Podsumowanie
 
 - **Aktywne nabory dziś (trwają, zapowiedziane albo do weryfikacji): 19**
 - Wszystkie wykryte wpisy o naborach na działalność w 2026 r. (w stanie monitora): 685
 - Statusy: zakończony: 359, prawdopodobnie nieaktualny: 178, zakończenie/wyniki: 129, trwa (do wyczerpania środków): 7, do weryfikacji (brak dat): 7, trwa: 4, zapowiedziany: 1
-- Zielona Linia: 44 wpisów z kategorii „Informacje z regionów” od 2026-12-09
+- Zielona Linia: 20 wpisów z kategorii „Informacje z regionów” od 2026-12-13
 - Strony PUP: sprawdzono 341, poprawnie 341, wpisów na listach 4517; dociągnięte ogłoszenia: 38/40
-- Nowe wpisy w tym skanie: 189, w tym do alertu: 2
-- Zapytania HTTP: 724, błędy: 0, zablokowane przez robots.txt: 0
+- Nowe wpisy w tym skanie: 2, w tym do alertu: 0
+- Zapytania HTTP: 382, błędy: 0, zablokowane przez robots.txt: 0
 
 ## Aktywne nabory dziś
 
@@ -89,8 +89,8 @@ Ostatni skan: 2026-12-16T06:30:31+00:00. Plik danych: `dane/nabory-2026.json`.
 
 | Kategoria | Liczba |
 |---|---|
-| inne | 2856 |
-| inne_formy_wsparcia | 1352 |
+| inne | 2843 |
+| inne_formy_wsparcia | 1341 |
 | dotacja_dzialalnosc | 224 |
 | zakonczenie_naboru | 71 |
 | dotacja_dzialalnosc_pfron | 29 |
